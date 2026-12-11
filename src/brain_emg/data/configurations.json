@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "force_MVC": "experimental; model drive is not human MVC",
+  "configurations": {
+    "native_baseline": {
+      "profile": "baseline_v0571",
+      "external_tonic": null,
+      "tonic": 2.0222794960174553,
+      "role": "native reference, not the controlled benchmark"
+    },
+    "native_c216": {
+      "profile": "c216_research",
+      "external_tonic": null,
+      "tonic": 2.4,
+      "role": "frozen candidate native operating point"
+    },
+    "benchmark_baseline": {
+      "profile": "baseline_v0571",
+      "external_tonic": 3.9272683629380705,
+      "tonic": 3.9272683629380705,
+      "role": "external drive control; fully recruited benchmark"
+    },
+    "benchmark_c216": {
+      "profile": "c216_research",
+      "external_tonic": 4.099447202166065,
+      "tonic": 4.099447202166065,
+      "role": "external drive control; fully recruited benchmark"
+    }
+  },
+  "external_comparator": {
+    "name": "MyoGen72",
+    "external_rate_Hz": 380.0,
+    "source_commit": "825ef3ae80241bffd1d26198ccb13d2e4f8c32a7",
+    "code_vendored": false,
+    "role": "archived comparator; not a third independent V4 architecture"
+  }
+}

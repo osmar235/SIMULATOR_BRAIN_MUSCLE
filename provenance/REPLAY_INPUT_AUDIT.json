@@ -1,0 +1,16 @@
+[
+  {
+    "bundle": "replay_matched",
+    "saved_table_rows": 240,
+    "manifest_files_checked": 14,
+    "recipe_path_contracts": "PASS",
+    "statistical_execution": false
+  },
+  {
+    "bundle": "replay_observed",
+    "saved_table_rows": 1152,
+    "manifest_files_checked": 38,
+    "recipe_path_contracts": "PASS",
+    "statistical_execution": false
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "scope": "Byte/AST comparison only; no scientific execution",
+  "unchanged_core_assets": [
+    {
+      "target": "src/brain_emg/simulation.py",
+      "unchanged_sha256": "9d02663e487d0c221e65694b35f7e9b4faa12dd09c69c210b5ae21df167ace07"
+    },
+    {
+      "target": "src/brain_emg/sources.py",
+      "unchanged_sha256": "26dd2f4909975963431123ad25796498cd5f0f51a3161b54aa882f2653539d75"
+    },
+    {
+      "target": "src/brain_emg/analysis.py",
+      "unchanged_sha256": "300ce75ed7c49a51f9c12392014a85aff61975c1b9dd8e222d9d555f507a0e03"
+    },
+    {
+      "target": "src/brain_emg/comparison.py",
+      "unchanged_sha256": "ced12ace61dff93d194937dd982f55984322b3b3f740d257bd1130184fe9b7f7"
+    },
+    {
+      "target": "src/brain_emg/wavelet.py",
+      "unchanged_sha256": "6a8ecdacbb10ec7f1666859c4a264c5852e7503268f67ba44eb041fb17a28117"
+    },
+    {
+      "target": "src/brain_emg/_vendor/legacy_wavelet.py",
+      "unchanged_sha256": "cf4d536b4f3894e94bbfa725dec8f01aa041ae9182d8d4d7b3b01d243f6ec0c5"
+    },
+    {
+      "target": "src/brain_emg/_frozen/kernels.py",
+      "unchanged_sha256": "d70df5825803fb765c2949748e7f1ded7cc3de60c83b9895129ac85dce26264d"
+    },
+    {
+      "target": "src/brain_emg/_frozen/v4_core.py",
+      "unchanged_sha256": "9e349c8d7652a731d6c8f7eb90a3c20a86b0a25a957d044687001c626de0624f"
+    },
+    {
+      "target": "src/brain_emg/_frozen/v4_m1.py",
+      "unchanged_sha256": "590452d74cf243f85adff7d39c97839715f3587f579a29ea09fb631b0eedcd2f"
+    },
+    {
+      "target": "src/brain_emg/_frozen/v4_cst.py",
+      "unchanged_sha256": "ccbaad7791c3ff9a63e60e856e6b8a2a4964d59839e8568e87aeade179900e3a"
+    },
+    {
+      "target": "src/brain_emg/_frozen/v4_c6_2_pmrf_neural_mass.py",
+      "unchanged_sha256": "eb6098ca3583bf23f30ac8cee7a8afcb758b3b073e816d4c7975c6faf15860a1"
+    },
+    {
+      "target": "src/brain_emg/data/c216_selection.json",
+      "unchanged_sha256": "7e4b16ada717c99a8a3b1a97e55d1d5eb04f79096a36392e2be7d4ff3b5c1da7"
+    },
+    {
+      "target": "src/brain_emg/data/kernel_bank_a.npz",
+      "unchanged_sha256": "4733b68200ecee4886be84f0a556eb9dd276bb9a1d09f828757751ea21482f85"
+    }
+  ],
+  "physical_function_and_class_AST_unchanged": true,
+  "two_compartment_AST_unchanged": true,
+  "matched_functions_AST_unchanged": [
+    "bins",
+    "centers",
+    "allcenters",
+    "coefficients",
+    "msc"
+  ],
+  "weights_change": "metadata loader only; identical numerical expressions",
+  "matched_source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/engine.py",
+  "matched_source_sha256": "ccecccbf16abc6a732ad614d486abf44a7b24fa3b8444ee9f58ff52eeb815bc2",
+  "new_wrapper_scope": "120 s / 500 Hz archived domain, no inference; not executed in installation tests"
+}

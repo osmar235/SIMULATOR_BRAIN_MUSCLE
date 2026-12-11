@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "private_path_or_credential_pattern_hits": 0,
+  "human_records_bundled": false,
+  "comparator_source_or_binaries_bundled": false,
+  "scope": "Allowlisted synthetic/source inputs, selected text-pattern checks and syntax parsing; not a universal security/rights audit"
+}

@@ -1,0 +1,23 @@
+# Matched Fourier/Morlet resolution and averaging — 6 December 2026
+
+## Scope
+Saved EMG–EMG interference records only, tones20/40 Hz, same30 evaluation seeds and CAL801–803, same4.5/9/18/48/108 useful-second windows, saved120s records and existing guards. Original5–180Hz EMG filtering preserved. Baseline,c216,original estimates,drafts and archives immutable. No neural forward simulation or physiological fitting. This follows the EMG–EMG estimator diagnostic; it does not repeat EEG–EMG,rectification,AR1 or time-frequency significant-area metrics.
+
+## What is matched
+Reference Fourier: periodic Hann500 samples at500Hz,1-second epochs, integer-Hz bins. Match equivalent noise bandwidth (ENBW) exactly to the Hann1s value computed as fs*sum(w^2)/sum(w)^2. Gaussian sigma is solved deterministically from this equality, not from CAL/evaluation results. Gaussian time support is ±6sigma with existing guards; report residual FWHM and time-energy-RMS differences rather than claiming identical shapes.
+
+Morlet matched bank: psi_f(t)=exp(i2*pi*f*t)*exp(-t^2/(2*sigma^2)), with negligible analytic DC correction and exact centre frequency. Fixed absolute bandwidth means number of cycles w0(f)=2*pi*f*sigma varies with frequency. This is an explicitly custom, fixed-resolution Morlet bank, NOT the original constant-Q Morlet6 CWT or a new physiological model. No across-scale smoothing. A Gaussian-window Fourier transform with the same kernel is algebraically identical; it is an implementation control, not an independent winner or hypothesis-test method.
+
+Identical segment centres and equal averaging weights: useful-time centres0.5,1.5,...; at4.5s append4.0 (same final half overlap as original). For both estimators average the complex cross-spectra and auto-spectra ACROSS THESE SEGMENTS FIRST, then compute magnitude-squared coherence. Both use the same number and times of spectral averages. Report effective number of averages under white noise from the taper correlation Gram matrix; require difference<1%. Verify with independent white-coefficient Monte Carlo. Intrinsic window shape/time resolution is not exactly identical; quantify it. Extra Gaussian support is transform guard only, never extra averaged centres.
+
+## Summaries and conditions
+Focused integer binsf-1,f,f+1. Broad13..29Hz at20 and30..49Hz at40. Same equal-bin mean for Hann and matched Morlet. Conditions baseline,2.5% and5% reductions, independent-private-noise zero-change repeat, and disconnected target (left baselineON/right savedOFF). CompleteOFF descriptive only. Tone phase,private streams,neural parameters and MUAPs unchanged. Do not use different-seed stable-tone phases as a null.
+
+CAL cross-pairs (six different-seed sourceON/targetOFF pairs per condition/method/window/scope) characterize null scores only. They do not set Gaussian sigma,adjust any thresholds,standardize the paired contrasts or enter evaluation inference. No localpixel significant-area threshold is constructed in this comparison; changing the order of spectral averaging changes the estimand.
+
+## Inference
+One NEW Holm240 family at.05.2frequencies x5windows x2scopes: eachcell has2methods x4outcomes (positive association ON-disconnected,positive baseline-loss2.5,positive baseline-loss5,two-sided baseline-sham) =8; plus4two-sided direct Hann-minus-Morlet paired effect contrasts =12/cell,20cells =240. No between-frequency interaction tests or per-frequency-pixel tests. Exact2^30 sign enumeration conditional on joint symmetry of30 seed rows;5000paired bootstrap pointwise CIs. Historic Holm400/1300/2808 unchanged. This is exploratory estimator comparison, not new-sample physiological confirmation. Seeds/pixels/windows do not become human participants.
+
+## Checks
+Before evaluation: preserve all upstream manifests/input hashes; freeze code/protocol; deterministic ENBW match; frequency-labelled pure-tone checks; independent direct-transform versus convolution Morlet control; effective-average matching and fixed-seed white null simulations; CAL-only parity of Hann versus saved Fourier in all windows; no parameters chosen using evaluation.
+After evaluation: compare Hann scores to saved original values in every seed/condition/window/scope; check Gaussian-Fourier/Morlet coefficient equivalence; independently rebuild240 effect vectors/exact p/Holm; reconstruct selected coefficients from original records; verify all source/protected hashes; inspect scientific figures; test extracted statistical replay and figure reconstruction. Save coefficient caches locally,include hashes/recipes and small score replay in ZIP. Update checkpoint without changing draft/candidate.

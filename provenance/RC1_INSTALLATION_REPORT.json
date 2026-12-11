@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-10",
+  "status": "PASS_INSTALLATION_ONLY",
+  "package_version": "0.4.0rc1",
+  "environment": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "isolated_environment": true,
+    "import_location": "Lib/site-packages/brain_emg/__init__.py",
+    "versions": {
+      "brain-emg-research": "0.4.0rc1",
+      "numpy": "2.4.3",
+      "scipy": "1.17.1",
+      "numba": "0.65.1",
+      "llvmlite": "0.47.0",
+      "pycwt": "0.5.0b0",
+      "matplotlib": "3.10.8",
+      "pip": "25.3",
+      "setuptools": "70.2.0",
+      "wheel": "0.48.0"
+    }
+  },
+  "steps": [
+    {
+      "step": "01_clean_dependencies",
+      "exit_code": 0,
+      "elapsed_s": 16.875
+    },
+    {
+      "step": "02_dependency_check",
+      "exit_code": 0,
+      "elapsed_s": 0.321
+    },
+    {
+      "step": "03_build_wheel",
+      "exit_code": 0,
+      "elapsed_s": 2.044
+    },
+    {
+      "step": "04_build_sdist",
+      "exit_code": 0,
+      "elapsed_s": 0.886
+    },
+    {
+      "step": "05_install_wheel",
+      "exit_code": 0,
+      "elapsed_s": 0.65
+    },
+    {
+      "step": "06_pip_check_wheel",
+      "exit_code": 0,
+      "elapsed_s": 0.29
+    },
+    {
+      "step": "07_unittest_wheel",
+      "exit_code": 0,
+      "elapsed_s": 2.419
+    },
+    {
+      "step": "08_cli_verify",
+      "exit_code": 0,
+      "elapsed_s": 0.936
+    },
+    {
+      "step": "09_cli_configurations",
+      "exit_code": 0,
+      "elapsed_s": 0.917
+    },
+    {
+      "step": "10_cli_results",
+      "exit_code": 0,
+      "elapsed_s": 0.918
+    },
+    {
+      "step": "11_console_entrypoint",
+      "exit_code": 0,
+      "elapsed_s": 13.129
+    },
+    {
+      "step": "12_example_readonly",
+      "exit_code": 0,
+      "elapsed_s": 1.314
+    },
+    {
+      "step": "13_isolated_import_probe",
+      "exit_code": 0,
+      "elapsed_s": 1.124
+    },
+    {
+      "step": "14_freeze",
+      "exit_code": 0,
+      "elapsed_s": 0.327
+    },
+    {
+      "step": "15_remove_wheel",
+      "exit_code": 0,
+      "elapsed_s": 0.694
+    },
+    {
+      "step": "16_install_sdist",
+      "exit_code": 0,
+      "elapsed_s": 2.307
+    },
+    {
+      "step": "17_pip_check_sdist",
+      "exit_code": 0,
+      "elapsed_s": 0.377
+    },
+    {
+      "step": "18_unittest_sdist",
+      "exit_code": 0,
+      "elapsed_s": 1.176
+    },
+    {
+      "step": "19_source_cli_verify",
+      "exit_code": 0,
+      "elapsed_s": 1.077
+    }
+  ],
+  "tests_per_installation": 7,
+  "artifacts_tested": [
+    "wheel",
+    "sdist"
+  ],
+  "dependency_installation": "fresh venv, no system-site packages, wheels resolved/downloaded and installed from a separate local wheelhouse",
+  "scientific_execution": {
+    "new_neural_simulations": 0,
+    "coherence_or_CWT_computations": 0,
+    "surrogate_or_Monte_Carlo": 0,
+    "inference_or_bootstrap": 0,
+    "human_records_opened": false
+  },
+  "numeric_trajectory_parity_this_release": "not rerun; original implementation/resource hashes preserved",
+  "scope_limit": "Windows x64/Python 3.14.3 only; historical campaign not executed",
+  "public_upload": false,
+  "license": "complete V4 declaration pending; existing component notices retained"
+}

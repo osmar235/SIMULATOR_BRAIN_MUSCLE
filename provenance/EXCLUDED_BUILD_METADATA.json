@@ -1,0 +1,40 @@
+{
+  "reason": "Historical generated egg-info is build output, not frozen scientific source; final artifacts regenerate their own metadata",
+  "records": [
+    {
+      "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg_research.egg-info/dependency_links.txt",
+      "target": "src/brain_emg_research.egg-info/dependency_links.txt",
+      "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "target_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "change": "none"
+    },
+    {
+      "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg_research.egg-info/PKG-INFO",
+      "target": "src/brain_emg_research.egg-info/PKG-INFO",
+      "source_sha256": "27c8dd6fd00b0ea9c9a0153310c1cafb1d860a30e5846963668f45050c057c24",
+      "target_sha256": "27c8dd6fd00b0ea9c9a0153310c1cafb1d860a30e5846963668f45050c057c24",
+      "change": "none"
+    },
+    {
+      "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg_research.egg-info/requires.txt",
+      "target": "src/brain_emg_research.egg-info/requires.txt",
+      "source_sha256": "790fbe27d6b5c7b18134db7d54533cbd72d969bd37fa15e38a73a45ee10f8977",
+      "target_sha256": "790fbe27d6b5c7b18134db7d54533cbd72d969bd37fa15e38a73a45ee10f8977",
+      "change": "none"
+    },
+    {
+      "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg_research.egg-info/SOURCES.txt",
+      "target": "src/brain_emg_research.egg-info/SOURCES.txt",
+      "source_sha256": "a0f3bbb96424a0392ddcd6c9da79f1a8561db90a28ffad011b78b0fb6ae0d482",
+      "target_sha256": "a0f3bbb96424a0392ddcd6c9da79f1a8561db90a28ffad011b78b0fb6ae0d482",
+      "change": "none"
+    },
+    {
+      "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg_research.egg-info/top_level.txt",
+      "target": "src/brain_emg_research.egg-info/top_level.txt",
+      "source_sha256": "70f1de5b664d09939ecddf7bd81cfa5089d329f8dd7964de632953699aa5dcf6",
+      "target_sha256": "70f1de5b664d09939ecddf7bd81cfa5089d329f8dd7964de632953699aa5dcf6",
+      "change": "none"
+    }
+  ]
+}

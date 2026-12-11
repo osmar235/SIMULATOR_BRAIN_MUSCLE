@@ -1,0 +1,51 @@
+[
+  {
+    "source": "v4_core.py",
+    "source_sha256": "c4dba8a44ed9b7e0a20ca9e3c539445ee5b838a6383860a691bc79d55d6b17d8",
+    "target": "src/brain_emg/_frozen/v4_core.py",
+    "target_sha256": "9e349c8d7652a731d6c8f7eb90a3c20a86b0a25a957d044687001c626de0624f",
+    "change": "package-relative imports only"
+  },
+  {
+    "source": "v4_m1.py",
+    "source_sha256": "13a47a5cc5d5b65ab888a7f96bb7f87cb0ec8c6d510ea87ad1211a97b5630f59",
+    "target": "src/brain_emg/_frozen/v4_m1.py",
+    "target_sha256": "590452d74cf243f85adff7d39c97839715f3587f579a29ea09fb631b0eedcd2f",
+    "change": "package-relative imports only"
+  },
+  {
+    "source": "v4_cst.py",
+    "source_sha256": "64309d0148205a8bb39e8d4a6834f35be42167fe8ecab25b4d21775932e382a4",
+    "target": "src/brain_emg/_frozen/v4_cst.py",
+    "target_sha256": "ccbaad7791c3ff9a63e60e856e6b8a2a4964d59839e8568e87aeade179900e3a",
+    "change": "package-relative imports only"
+  },
+  {
+    "source": "v4_c6_2_pmrf_neural_mass.py",
+    "source_sha256": "0a54ee533a504645e744316e1eaa7b2dca0a40d2a8241e80ee00a856dbcc95d7",
+    "target": "src/brain_emg/_frozen/v4_c6_2_pmrf_neural_mass.py",
+    "target_sha256": "eb6098ca3583bf23f30ac8cee7a8afcb758b3b073e816d4c7975c6faf15860a1",
+    "change": "package-relative imports only"
+  },
+  {
+    "source": "V4_FDI_V4_NOISE_REVIEW_2026-12-03/kernels.py",
+    "source_sha256": "d70df5825803fb765c2949748e7f1ded7cc3de60c83b9895129ac85dce26264d",
+    "target": "src/brain_emg/_frozen/kernels.py",
+    "target_sha256": "d70df5825803fb765c2949748e7f1ded7cc3de60c83b9895129ac85dce26264d",
+    "change": "none"
+  },
+  {
+    "source": "C7_3_research_dataset_20261130/KERNEL_BANK_A.npz",
+    "source_sha256": "4733b68200ecee4886be84f0a556eb9dd276bb9a1d09f828757751ea21482f85",
+    "target": "src/brain_emg/data/kernel_bank_a.npz",
+    "target_sha256": "4733b68200ecee4886be84f0a556eb9dd276bb9a1d09f828757751ea21482f85",
+    "change": "none"
+  },
+  {
+    "source": "V4_FDI_V4_NOISE_REVIEW_2026-12-03/FROZEN_SELECTION.json",
+    "source_sha256": "0cb94f5d5daa762731f9a8bca834a274ae352201b4acabd4780d7ae69f3af189",
+    "target": "src/brain_emg/data/c216_selection.json",
+    "target_sha256": "7e4b16ada717c99a8a3b1a97e55d1d5eb04f79096a36392e2be7d4ff3b5c1da7",
+    "change": "model parameters and thresholds only; human-derived fit summaries omitted"
+  }
+]

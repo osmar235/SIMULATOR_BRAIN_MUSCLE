@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-10",
+  "status": "PASS_WHEEL_INSTALLATION_ONLY",
+  "package_version": "0.4.0rc2",
+  "license": "MIT",
+  "license_authorization": "provenance/LICENSE_APPROVAL.json",
+  "environment": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "isolated_environment": true,
+    "import_location": "Lib/site-packages/brain_emg/__init__.py",
+    "versions": {
+      "brain-emg-research": "0.4.0rc2",
+      "numpy": "2.4.3",
+      "scipy": "1.17.1",
+      "numba": "0.65.1",
+      "llvmlite": "0.47.0",
+      "pycwt": "0.5.0b0",
+      "matplotlib": "3.10.8",
+      "pip": "25.3",
+      "setuptools": "70.2.0",
+      "wheel": "0.48.0"
+    },
+    "dependency_license_metadata": {
+      "numpy": {
+        "version": "2.4.3",
+        "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "license_field_excerpt": "",
+        "license_files": [
+          "LICENSE.txt",
+          "numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "numpy/_core/src/highway/LICENSE",
+          "numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+          "numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "numpy/_core/src/umath/svml/LICENSE",
+          "numpy/fft/pocketfft/LICENSE.md",
+          "numpy/linalg/lapack_lite/LICENSE.txt",
+          "numpy/ma/LICENSE",
+          "numpy/random/LICENSE.md",
+          "numpy/random/src/distributions/LICENSE.md",
+          "numpy/random/src/mt19937/LICENSE.md",
+          "numpy/random/src/pcg64/LICENSE.md",
+          "numpy/random/src/philox/LICENSE.md",
+          "numpy/random/src/sfc64/LICENSE.md",
+          "numpy/random/src/splitmix64/LICENSE.md"
+        ]
+      },
+      "scipy": {
+        "version": "1.17.1",
+        "license_expression": null,
+        "license_field_excerpt": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that th",
+        "license_files": null
+      },
+      "numba": {
+        "version": "0.65.1",
+        "license_expression": null,
+        "license_field_excerpt": "BSD",
+        "license_files": [
+          "LICENSE",
+          "LICENSES.third-party"
+        ]
+      },
+      "llvmlite": {
+        "version": "0.47.0",
+        "license_expression": "BSD-2-Clause AND Apache-2.0 WITH LLVM-exception",
+        "license_field_excerpt": "",
+        "license_files": [
+          "LICENSE",
+          "LICENSE.thirdparty"
+        ]
+      },
+      "pycwt": {
+        "version": "0.5.0b0",
+        "license_expression": "BSD-3-Clause",
+        "license_field_excerpt": "",
+        "license_files": [
+          "LICENSE"
+        ]
+      }
+    }
+  },
+  "wheel_installation_steps": [
+    {
+      "step": "01_clean_dependencies",
+      "exit_code": 0,
+      "elapsed_s": 20.983
+    },
+    {
+      "step": "02_dependency_check",
+      "exit_code": 0,
+      "elapsed_s": 0.349
+    },
+    {
+      "step": "03_build_wheel",
+      "exit_code": 0,
+      "elapsed_s": 2.875
+    },
+    {
+      "step": "04_install_wheel",
+      "exit_code": 0,
+      "elapsed_s": 0.737
+    },
+    {
+      "step": "05_wheel_check",
+      "exit_code": 0,
+      "elapsed_s": 0.32
+    },
+    {
+      "step": "06_wheel_tests",
+      "exit_code": 0,
+      "elapsed_s": 2.453
+    },
+    {
+      "step": "07_readonly_verify",
+      "exit_code": 0,
+      "elapsed_s": 0.886
+    },
+    {
+      "step": "08_console_version",
+      "exit_code": 0,
+      "elapsed_s": 6.495
+    },
+    {
+      "step": "09_configurations",
+      "exit_code": 0,
+      "elapsed_s": 1.005
+    },
+    {
+      "step": "10_readonly_results",
+      "exit_code": 0,
+      "elapsed_s": 0.897
+    },
+    {
+      "step": "11_readonly_example",
+      "exit_code": 0,
+      "elapsed_s": 0.917
+    },
+    {
+      "step": "12_environment_probe",
+      "exit_code": 0,
+      "elapsed_s": 0.896
+    },
+    {
+      "step": "13_dependency_lock",
+      "exit_code": 0,
+      "elapsed_s": 0.294
+    }
+  ],
+  "tests_per_artifact": 8,
+  "installed_integrity": {
+    "status": "PASS",
+    "files_checked": 59,
+    "license_notices_checked": 4,
+    "python": "3.14.3",
+    "versions": {
+      "brain-emg-research": "0.4.0rc2",
+      "numpy": "2.4.3",
+      "scipy": "1.17.1",
+      "numba": "0.65.1",
+      "llvmlite": "0.47.0",
+      "pycwt": "0.5.0b0"
+    },
+    "scientific_execution": false,
+    "force_MVC": "experimental",
+    "license": "MIT",
+    "license_status": "author-authorized MIT; existing component notices preserved"
+  },
+  "scientific_execution": false,
+  "new_scientific_analyses": 0,
+  "baseline_c216_preserved": true,
+  "rc1_preserved": true,
+  "public_upload": false,
+  "scope": "Windows x64/Python 3.14.3; no trajectory parity, statistical replay or campaign run in this revision",
+  "final_source_installation_report": "companion rc2 archive receipt outside the source distribution"
+}

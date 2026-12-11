@@ -1,0 +1,72 @@
+[
+  {
+    "source": "V4_FDI_V4_NOISE_REVIEW_2026-12-03/CONCLUSION.md",
+    "sha256": "cf3e120d322b7d910358039ca1477bbad77d4760bd5ea44f93a866d6cca38f90",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "V4_FDI_V4_NOISE_REVIEW_2026-12-03/common.py",
+    "sha256": "67af6c789ad38b3826ab21e7c2ec56538cb647372ad8e2cfa4eedb000917977e",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "V4_EEG_OBSERVER_CALIBRATION_2026-12-01/PROTOCOL.md",
+    "sha256": "72526a86691b8747b3dc6e923b0cc40318bf5b3fc08308f37fc68174def53b0f",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/simulation.py",
+    "sha256": "9d02663e487d0c221e65694b35f7e9b4faa12dd09c69c210b5ae21df167ace07",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "V4_FDI_V4_NOISE_REVIEW_2026-12-03/kernels.py",
+    "sha256": "d70df5825803fb765c2949748e7f1ded7cc3de60c83b9895129ac85dce26264d",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "V4_C617_RUN_KIT/run_v4_C6_17_physical_montage.py",
+    "sha256": "5f6dbea9a113dab87ca3de57f9bbe0e3e348235c7f3c015d809f4231757f53ce",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "V4_C617_RUN_KIT/v4_c5_19_finite_fiber_source.py",
+    "sha256": "92685d1737f1c225e18051f391b7aa82ecc97fc0c5580df33ca656420390cc2d",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "V4_C617_RUN_KIT/v4_c5_29_finite_contacts.py",
+    "sha256": "4832add37d8bb12fb8a956ea56ddb6d4ae2b361fb576b73286e8cf35b7ac4944",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "V4_FOURIER_WAVELET_COMMON_NULL_2026-12-05/analysis.py",
+    "sha256": "a9f273f8633d8ab6d0ec430f4e06a80bb01d3841d916be8de6591a828c46b5b8",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "V4_WAVELET_BOUNDARY_N30_2026-12-05/experiment.py",
+    "sha256": "26a47419e5377f95a238cc7549a5a06f4918a21fee7cf4cb4dab67f687334acc",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "V4_PURE_TONES_2026-12-05/scoring.py",
+    "sha256": "4ec5ed1ba8eeea3b781d265e6e8ae112406899b93f0bf87738aeb9469dd2f952",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "V4_WAVELET20_GAMMA40_2026-12-06/diagnostic.py",
+    "sha256": "47779093f2352111a4d1b087398544963fb6f8f63321444181a15eed6c274a42",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/engine.py",
+    "sha256": "ccecccbf16abc6a732ad614d486abf44a7b24fa3b8444ee9f58ff52eeb815bc2",
+    "role": "read-only source for operational description"
+  },
+  {
+    "source": "C7_2_GATE_E_RUN_KIT_2026-10-27/c7_2_e_two_compartment_observer.py",
+    "sha256": "9f81bcab63037a213c98ad4a4d7db13604b28a91c8b8b8f77da4039388b62528",
+    "role": "read-only source for operational description"
+  }
+]

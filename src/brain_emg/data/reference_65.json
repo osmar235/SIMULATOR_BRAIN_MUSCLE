@@ -1,0 +1,18 @@
+{
+  "baseline_v0571": {
+    "source_archive": "V4_PMRF_FACTORIAL_2026-12-02/V4_65_both.npz",
+    "source_archive_sha256": "6289bca7d258a9dfadd59e870d001f27fd67b52e8db1a3d9455e2a6f3f003e2f",
+    "spikes_sha256": "a63312e3acae68d5faaf0531871656782d97448fac6b1b8a53d65b144adaf2ce",
+    "seed": 65,
+    "duration_s": 30,
+    "condition": "both"
+  },
+  "c216_research": {
+    "source_archive": "V4_FDI_V4_NOISE_REVIEW_2026-12-03/evaluation/full_65_pool9101.npz",
+    "source_archive_sha256": "37f62fe96e09f66db7ba1a357ecda96615db16e0574b3e02923a26cec0fa6903",
+    "spikes_sha256": "6e327e0c046a40f986ba79ca2778775136ae5c8a0e75f8313da76da2faa77a1b",
+    "seed": 65,
+    "duration_s": 30,
+    "condition": "both"
+  }
+}

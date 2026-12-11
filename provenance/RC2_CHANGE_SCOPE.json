@@ -1,0 +1,12 @@
+{
+  "revision": "0.4.0rc2",
+  "previous": "0.4.0rc1",
+  "package_code_changes": [
+    "src/brain_emg/cli.py",
+    "src/brain_emg/verification.py",
+    "src/brain_emg/__init__.py"
+  ],
+  "scientific_implementation_and_resources": "byte-identical to rc1; includes frozen baseline, c216 and all archived synthetic evidence",
+  "scientific_execution": false,
+  "scope": "MIT declaration, version/verification metadata, documentation and packaging checks only"
+}

@@ -1,0 +1,273 @@
+{
+  "summary": {
+    "status": "COMPLETE",
+    "evaluation_seeds": 30,
+    "CAL": [
+      801,
+      802,
+      803
+    ],
+    "tones_Hz": [
+      20,
+      40
+    ],
+    "methods": [
+      "Fourier_Hann",
+      "Morlet_matched"
+    ],
+    "tests": 240,
+    "zero_tests": 40,
+    "zero_corrected": 0,
+    "zero_nominal": 0,
+    "new_neural_simulations": 0,
+    "physiological_parameter_fits": 0,
+    "human_records_opened": false,
+    "area_recomputed": false,
+    "new_family": "Holm240; historic corrections preserved"
+  },
+  "matching": {
+    "target_ENBW_Hz": 1.5,
+    "gaussian_ENBW_Hz": 1.5000000000000004,
+    "gaussian_sigma_s": 0.18806319519685974,
+    "gaussian_truncation_sigma": 6,
+    "Morlet_w0_at20": 23.632718097643114,
+    "Morlet_w0_at40": 47.26543619528623,
+    "parameter_choice": "deterministic Hann ENBW, not evaluation or CAL fit"
+  },
+  "effective_averaging": [
+    {
+      "effective_s": 4.5,
+      "spectral_averages": 5,
+      "K_eff_Hann": 4.945054945054945,
+      "K_eff_Gaussian": 4.94231020798719,
+      "relative_K_eff_difference": -0.0005550468292571489,
+      "white_null_mean_Hann": 0.19950979526949383,
+      "white_null_mean_Gaussian": 0.19925459320937877,
+      "white_null_mean_difference": 0.00025520206011506457,
+      "white_null_difference_MC_SE": 0.0003895003608941183,
+      "white_MC_pairs": 4096
+    },
+    {
+      "effective_s": 9,
+      "spectral_averages": 9,
+      "K_eff_Hann": 9.0,
+      "K_eff_Gaussian": 8.999988400906084,
+      "relative_K_eff_difference": -1.2887882129398854e-06,
+      "white_null_mean_Hann": 0.11065983706029464,
+      "white_null_mean_Gaussian": 0.11053340827018457,
+      "white_null_mean_difference": 0.00012642879011007534,
+      "white_null_difference_MC_SE": 0.00022016492503509216,
+      "white_MC_pairs": 4096
+    },
+    {
+      "effective_s": 18,
+      "spectral_averages": 18,
+      "K_eff_Hann": 18.0,
+      "K_eff_Gaussian": 17.99997535192741,
+      "relative_K_eff_difference": -1.369337366065161e-06,
+      "white_null_mean_Hann": 0.05487011843317882,
+      "white_null_mean_Gaussian": 0.054972738335516955,
+      "white_null_mean_difference": -0.00010261990233812376,
+      "white_null_difference_MC_SE": 0.00011066215802604222,
+      "white_MC_pairs": 4096
+    },
+    {
+      "effective_s": 48,
+      "spectral_averages": 48,
+      "K_eff_Hann": 48.0,
+      "K_eff_Gaussian": 47.99993185533215,
+      "relative_K_eff_difference": -1.4196805802058066e-06,
+      "white_null_mean_Hann": 0.02114980692742478,
+      "white_null_mean_Gaussian": 0.021204947660861544,
+      "white_null_mean_difference": -5.514073343676364e-05,
+      "white_null_difference_MC_SE": 4.4351143311291155e-05,
+      "white_MC_pairs": 4096
+    },
+    {
+      "effective_s": 108,
+      "spectral_averages": 108,
+      "K_eff_Hann": 108.0,
+      "K_eff_Gaussian": 107.99984486214177,
+      "relative_K_eff_difference": -1.436461650270202e-06,
+      "white_null_mean_Hann": 0.009488364110207696,
+      "white_null_mean_Gaussian": 0.009462880763806317,
+      "white_null_mean_difference": 2.548334640138085e-05,
+      "white_null_difference_MC_SE": 2.002367369638218e-05,
+      "white_MC_pairs": 4096
+    }
+  ],
+  "first_windows": [
+    [
+      20,
+      "focused",
+      "Fourier_Hann",
+      "4.5 s",
+      "18 s",
+      "108 s"
+    ],
+    [
+      20,
+      "focused",
+      "Morlet_matched",
+      "4.5 s",
+      "18 s",
+      "108 s"
+    ],
+    [
+      20,
+      "broad",
+      "Fourier_Hann",
+      "4.5 s",
+      "108 s",
+      "n\u00e3o detectada"
+    ],
+    [
+      20,
+      "broad",
+      "Morlet_matched",
+      "4.5 s",
+      "108 s",
+      "n\u00e3o detectada"
+    ],
+    [
+      40,
+      "focused",
+      "Fourier_Hann",
+      "4.5 s",
+      "48 s",
+      "108 s"
+    ],
+    [
+      40,
+      "focused",
+      "Morlet_matched",
+      "4.5 s",
+      "48 s",
+      "108 s"
+    ],
+    [
+      40,
+      "broad",
+      "Fourier_Hann",
+      "4.5 s",
+      "48 s",
+      "n\u00e3o detectada"
+    ],
+    [
+      40,
+      "broad",
+      "Morlet_matched",
+      "4.5 s",
+      "48 s",
+      "n\u00e3o detectada"
+    ]
+  ],
+  "effects108s": [
+    [
+      20,
+      "focused",
+      "Fourier_Hann",
+      "0.778983",
+      "0.009200",
+      "0.769783"
+    ],
+    [
+      20,
+      "focused",
+      "Morlet_matched",
+      "0.777279",
+      "0.009082",
+      "0.768197"
+    ],
+    [
+      20,
+      "broad",
+      "Fourier_Hann",
+      "0.145489",
+      "0.009945",
+      "0.135544"
+    ],
+    [
+      20,
+      "broad",
+      "Morlet_matched",
+      "0.146612",
+      "0.010145",
+      "0.136466"
+    ],
+    [
+      40,
+      "focused",
+      "Fourier_Hann",
+      "0.538690",
+      "0.010275",
+      "0.528415"
+    ],
+    [
+      40,
+      "focused",
+      "Morlet_matched",
+      "0.536988",
+      "0.010414",
+      "0.526574"
+    ],
+    [
+      40,
+      "broad",
+      "Fourier_Hann",
+      "0.089195",
+      "0.010098",
+      "0.079097"
+    ],
+    [
+      40,
+      "broad",
+      "Morlet_matched",
+      "0.088879",
+      "0.010107",
+      "0.078772"
+    ]
+  ],
+  "decision_agreement_count": 80,
+  "decision_pairs": 80,
+  "corrected_direct_contrasts": [
+    {
+      "frequency_Hz": "20",
+      "effective_s": "108",
+      "scope": "focused",
+      "method": "Fourier_Hann_minus_Morlet_matched",
+      "kind": "direct_method",
+      "condition": "association",
+      "alternative": "two-sided",
+      "n_seeds": "30",
+      "mean": "0.0015858690716134105",
+      "ci025": "0.0008973472214414439",
+      "ci975": "0.0021949735529435935",
+      "positive_seeds": "25",
+      "p_exact": "9.863823652267456e-05",
+      "p_Holm240": "0.01814943552017212",
+      "reject": "True",
+      "family": "new_Holm240"
+    },
+    {
+      "frequency_Hz": "40",
+      "effective_s": "108",
+      "scope": "focused",
+      "method": "Fourier_Hann_minus_Morlet_matched",
+      "kind": "direct_method",
+      "condition": "association",
+      "alternative": "two-sided",
+      "n_seeds": "30",
+      "mean": "0.0018402846936027247",
+      "ci025": "0.0010743391230957982",
+      "ci975": "0.002576359642160931",
+      "positive_seeds": "26",
+      "p_exact": "7.503479719161987e-05",
+      "p_Holm240": "0.013956472277641296",
+      "reject": "True",
+      "family": "new_Holm240"
+    }
+  ],
+  "exact_kernel_control_is_by_design_not_independent_validation": true,
+  "fixed_resolution_Morlet_bank_not_original_Morlet 6_CWT": true
+}

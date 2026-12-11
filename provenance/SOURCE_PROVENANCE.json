@@ -1,0 +1,1325 @@
+[
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/analysis.py",
+    "target": "src/brain_emg/analysis.py",
+    "source_sha256": "300ce75ed7c49a51f9c12392014a85aff61975c1b9dd8e222d9d555f507a0e03",
+    "target_sha256": "300ce75ed7c49a51f9c12392014a85aff61975c1b9dd8e222d9d555f507a0e03",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/comparison.py",
+    "target": "src/brain_emg/comparison.py",
+    "source_sha256": "ced12ace61dff93d194937dd982f55984322b3b3f740d257bd1130184fe9b7f7",
+    "target_sha256": "ced12ace61dff93d194937dd982f55984322b3b3f740d257bd1130184fe9b7f7",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/simulation.py",
+    "target": "src/brain_emg/simulation.py",
+    "source_sha256": "9d02663e487d0c221e65694b35f7e9b4faa12dd09c69c210b5ae21df167ace07",
+    "target_sha256": "9d02663e487d0c221e65694b35f7e9b4faa12dd09c69c210b5ae21df167ace07",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/sources.py",
+    "target": "src/brain_emg/sources.py",
+    "source_sha256": "26dd2f4909975963431123ad25796498cd5f0f51a3161b54aa882f2653539d75",
+    "target_sha256": "26dd2f4909975963431123ad25796498cd5f0f51a3161b54aa882f2653539d75",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/wavelet.py",
+    "target": "src/brain_emg/wavelet.py",
+    "source_sha256": "6a8ecdacbb10ec7f1666859c4a264c5852e7503268f67ba44eb041fb17a28117",
+    "target_sha256": "6a8ecdacbb10ec7f1666859c4a264c5852e7503268f67ba44eb041fb17a28117",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/__init__.py",
+    "target": "src/brain_emg/__init__.py",
+    "source_sha256": "185ead458e98434bb4bf147e4a0be6575e8bd29057205b97240a30e081368cbb",
+    "target_sha256": "0d5a79e129225cdcdbaa7e92144495694fb9ac0e91566ba5476975773463d9b9",
+    "change": "distribution rc2 version and configuration exports; original scientific function modules unchanged"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/data/c216_selection.json",
+    "target": "src/brain_emg/data/c216_selection.json",
+    "source_sha256": "7e4b16ada717c99a8a3b1a97e55d1d5eb04f79096a36392e2be7d4ff3b5c1da7",
+    "target_sha256": "7e4b16ada717c99a8a3b1a97e55d1d5eb04f79096a36392e2be7d4ff3b5c1da7",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/data/kernel_bank_a.npz",
+    "target": "src/brain_emg/data/kernel_bank_a.npz",
+    "source_sha256": "4733b68200ecee4886be84f0a556eb9dd276bb9a1d09f828757751ea21482f85",
+    "target_sha256": "4733b68200ecee4886be84f0a556eb9dd276bb9a1d09f828757751ea21482f85",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/data/reference_65.json",
+    "target": "src/brain_emg/data/reference_65.json",
+    "source_sha256": "51eb261527ec28ce9be768e6d16b6932d96bf57a04fe66de8b790c893f345404",
+    "target_sha256": "51eb261527ec28ce9be768e6d16b6932d96bf57a04fe66de8b790c893f345404",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/data/reference_baseline_v0571_65.npz",
+    "target": "src/brain_emg/data/reference_baseline_v0571_65.npz",
+    "source_sha256": "7fcad68875805455eceb7ca0b0d65dae497f7675d224f60769582dbcd31b0180",
+    "target_sha256": "7fcad68875805455eceb7ca0b0d65dae497f7675d224f60769582dbcd31b0180",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/data/reference_c216_research_65.npz",
+    "target": "src/brain_emg/data/reference_c216_research_65.npz",
+    "source_sha256": "853b15651c3706cc13f94d10b70b6ea0be69e2eb13814f8d1483e67a8e9a0da9",
+    "target_sha256": "853b15651c3706cc13f94d10b70b6ea0be69e2eb13814f8d1483e67a8e9a0da9",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/_frozen/kernels.py",
+    "target": "src/brain_emg/_frozen/kernels.py",
+    "source_sha256": "d70df5825803fb765c2949748e7f1ded7cc3de60c83b9895129ac85dce26264d",
+    "target_sha256": "d70df5825803fb765c2949748e7f1ded7cc3de60c83b9895129ac85dce26264d",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/_frozen/v4_c6_2_pmrf_neural_mass.py",
+    "target": "src/brain_emg/_frozen/v4_c6_2_pmrf_neural_mass.py",
+    "source_sha256": "eb6098ca3583bf23f30ac8cee7a8afcb758b3b073e816d4c7975c6faf15860a1",
+    "target_sha256": "eb6098ca3583bf23f30ac8cee7a8afcb758b3b073e816d4c7975c6faf15860a1",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/_frozen/v4_core.py",
+    "target": "src/brain_emg/_frozen/v4_core.py",
+    "source_sha256": "9e349c8d7652a731d6c8f7eb90a3c20a86b0a25a957d044687001c626de0624f",
+    "target_sha256": "9e349c8d7652a731d6c8f7eb90a3c20a86b0a25a957d044687001c626de0624f",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/_frozen/v4_cst.py",
+    "target": "src/brain_emg/_frozen/v4_cst.py",
+    "source_sha256": "ccbaad7791c3ff9a63e60e856e6b8a2a4964d59839e8568e87aeade179900e3a",
+    "target_sha256": "ccbaad7791c3ff9a63e60e856e6b8a2a4964d59839e8568e87aeade179900e3a",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/_frozen/v4_m1.py",
+    "target": "src/brain_emg/_frozen/v4_m1.py",
+    "source_sha256": "590452d74cf243f85adff7d39c97839715f3587f579a29ea09fb631b0eedcd2f",
+    "target_sha256": "590452d74cf243f85adff7d39c97839715f3587f579a29ea09fb631b0eedcd2f",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/_frozen/__init__.py",
+    "target": "src/brain_emg/_frozen/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/_vendor/legacy_wavelet.py",
+    "target": "src/brain_emg/_vendor/legacy_wavelet.py",
+    "source_sha256": "cf4d536b4f3894e94bbfa725dec8f01aa041ae9182d8d4d7b3b01d243f6ec0c5",
+    "target_sha256": "cf4d536b4f3894e94bbfa725dec8f01aa041ae9182d8d4d7b3b01d243f6ec0c5",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/_vendor/__init__.py",
+    "target": "src/brain_emg/_vendor/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "target_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/LICENSE_LEGACY_EMG.txt",
+    "target": "licenses/LICENSE_LEGACY_EMG.txt",
+    "source_sha256": "41fe075c5d753548383ca7bfae0b266dbdd8fd292dca3cb2433e29252fbda386",
+    "target_sha256": "41fe075c5d753548383ca7bfae0b266dbdd8fd292dca3cb2433e29252fbda386",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/LICENSE_WAVELET_EMGSIM.txt",
+    "target": "licenses/LICENSE_WAVELET_EMGSIM.txt",
+    "source_sha256": "cc630a788c95dde03adedf32d546eac8ad3e07914ee75fab84afe5868d5f9350",
+    "target_sha256": "cc630a788c95dde03adedf32d546eac8ad3e07914ee75fab84afe5868d5f9350",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/WAVELET_ORIGIN.json",
+    "target": "licenses/WAVELET_ORIGIN.json",
+    "source_sha256": "0ccde446065d6dfe76a9b8359e5de9f9e5488118dffaf27e688df23711529fd5",
+    "target_sha256": "0ccde446065d6dfe76a9b8359e5de9f9e5488118dffaf27e688df23711529fd5",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/SOURCE_PROVENANCE.json",
+    "target": "provenance/ORIGINAL_CORE_PROVENANCE.json",
+    "source_sha256": "1e6edbd27ae5371b9e2b0ab03f49f5db4cc211b5681584c6f6775206533a1361",
+    "target_sha256": "1e6edbd27ae5371b9e2b0ab03f49f5db4cc211b5681584c6f6775206533a1361",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/references/refs_v0_4.bib",
+    "target": "references.bib",
+    "source_sha256": "01ed2dd4927e429400dd64505a6cbf287e6bf6e0204efa2e3ae54c8f19572234",
+    "target_sha256": "01ed2dd4927e429400dd64505a6cbf287e6bf6e0204efa2e3ae54c8f19572234",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/provenance/METHOD_SOURCES.json",
+    "target": "provenance/DRAFT_METHOD_SOURCES.json",
+    "source_sha256": "73e62cad165f7d137e11ccf54acef675858d71b3ba3816a6b0dcf945dc08a077",
+    "target_sha256": "73e62cad165f7d137e11ccf54acef675858d71b3ba3816a6b0dcf945dc08a077",
+    "change": "none"
+  },
+  {
+    "source": "V4_C617_RUN_KIT/v4_c5_19_finite_fiber_source.py",
+    "target": "src/brain_emg/_frozen/finite_fiber.py",
+    "source_sha256": "92685d1737f1c225e18051f391b7aa82ecc97fc0c5580df33ca656420390cc2d",
+    "target_sha256": "92685d1737f1c225e18051f391b7aa82ecc97fc0c5580df33ca656420390cc2d",
+    "change": "none"
+  },
+  {
+    "source": "V4_C617_RUN_KIT/v4_c5_29_finite_contacts.py",
+    "target": "src/brain_emg/_frozen/finite_contacts.py",
+    "source_sha256": "4832add37d8bb12fb8a956ea56ddb6d4ae2b361fb576b73286e8cf35b7ac4944",
+    "target_sha256": "a7719aa8715cd66bfca517cab2a34c3a56ed36a5fe1a2c2f8f6a9ec9dfda4acf",
+    "change": "one package-relative import only"
+  },
+  {
+    "source": "C7_2_GATE_E_RUN_KIT_2026-10-27/c7_2_e_two_compartment_observer.py",
+    "source_sha256": "9f81bcab63037a213c98ad4a4d7db13604b28a91c8b8b8f77da4039388b62528",
+    "target": "src/brain_emg/_frozen/eeg_compartment.py",
+    "target_sha256": "ebb58a239833b8f4eea74b0a463a912976bb5f2108cacf76e503de3d5c98a2ae",
+    "change": "FS, PARAMS, SCENARIOS and two_compartment extracted with unchanged source segments; no CLI or data readers"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/benchmark_key.json",
+    "target": "src/brain_emg/data/evidence/benchmark_key.json",
+    "source_sha256": "5bce9a96aaeefb9dd1a1855b2779acbd7f592b1e72f1ca5415d3566cfe59ef54",
+    "target_sha256": "5bce9a96aaeefb9dd1a1855b2779acbd7f592b1e72f1ca5415d3566cfe59ef54",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/observer_summary.json",
+    "target": "src/brain_emg/data/evidence/observer_summary.json",
+    "source_sha256": "fa8a511b1fe26ae7285f582066cf8de4a133198dfde57ce211f27e35c9b601f5",
+    "target_sha256": "fa8a511b1fe26ae7285f582066cf8de4a133198dfde57ce211f27e35c9b601f5",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/observer_key.json",
+    "target": "src/brain_emg/data/evidence/observer_key.json",
+    "source_sha256": "bdf6bfb18b329586b729e3f560a23d59bbb8f87ca808b2030d8bc25a0c36d3e5",
+    "target_sha256": "bdf6bfb18b329586b729e3f560a23d59bbb8f87ca808b2030d8bc25a0c36d3e5",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/observed_figure_inputs.npz",
+    "target": "src/brain_emg/data/evidence/observed_figure_inputs.npz",
+    "source_sha256": "2861ae767b1a9eb02ff5b305195890a25d33cf06dafd066d836d6a0b425c6a9e",
+    "target_sha256": "2861ae767b1a9eb02ff5b305195890a25d33cf06dafd066d836d6a0b425c6a9e",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/observed_minimum.csv",
+    "target": "src/brain_emg/data/evidence/observed_minimum.csv",
+    "source_sha256": "087a734faed09ad17f800355aebee0d3d148e1d5147fa3f5f2c468785bff1ef4",
+    "target_sha256": "087a734faed09ad17f800355aebee0d3d148e1d5147fa3f5f2c468785bff1ef4",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/observed_tests.csv",
+    "target": "src/brain_emg/data/evidence/observed_tests.csv",
+    "source_sha256": "aed9415b570fcf86c0bff4cba05a9c49eb65397fa12d86d3d13e358100fa5391",
+    "target_sha256": "aed9415b570fcf86c0bff4cba05a9c49eb65397fa12d86d3d13e358100fa5391",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/matched_ledger.json",
+    "target": "src/brain_emg/data/evidence/matched_ledger.json",
+    "source_sha256": "ddebf168a2f61e617b1614f5fe84cfe6790a722cd42b46c518dd0d555b3e534c",
+    "target_sha256": "ddebf168a2f61e617b1614f5fe84cfe6790a722cd42b46c518dd0d555b3e534c",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/matched_tests.csv",
+    "target": "src/brain_emg/data/evidence/matched_tests.csv",
+    "source_sha256": "b4c791fbcd560141497d27e1a2ca5e52f147a847bf209ab3f6983a289d4a67c4",
+    "target_sha256": "b4c791fbcd560141497d27e1a2ca5e52f147a847bf209ab3f6983a289d4a67c4",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/matched_legacy.npz",
+    "target": "src/brain_emg/data/evidence/matched_legacy.npz",
+    "source_sha256": "5ecd3a231688a24ec6d0d6cc0e417e01f1612e2cd2ec2a70ff2055cd4059ee03",
+    "target_sha256": "5ecd3a231688a24ec6d0d6cc0e417e01f1612e2cd2ec2a70ff2055cd4059ee03",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/matched_20_110.npz",
+    "target": "src/brain_emg/data/evidence/matched_20_110.npz",
+    "source_sha256": "bc1e3b3df8684d44acaa69d3b8df9dbfc511aa5f3fc4af4df6ddb73c568cbe02",
+    "target_sha256": "bc1e3b3df8684d44acaa69d3b8df9dbfc511aa5f3fc4af4df6ddb73c568cbe02",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/matched_40_110.npz",
+    "target": "src/brain_emg/data/evidence/matched_40_110.npz",
+    "source_sha256": "783f5b788afca1e66313d3523558bfe2d9f046120f9a7d3f5bc8ed5584aa5a85",
+    "target_sha256": "783f5b788afca1e66313d3523558bfe2d9f046120f9a7d3f5bc8ed5584aa5a85",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/matching.json",
+    "target": "src/brain_emg/data/evidence/matching.json",
+    "source_sha256": "cdfa7de336a92fabe8f04ff65e72a88ab13e1d6fa292d42947e3765197789095",
+    "target_sha256": "cdfa7de336a92fabe8f04ff65e72a88ab13e1d6fa292d42947e3765197789095",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/matching_qc.json",
+    "target": "src/brain_emg/data/evidence/matching_qc.json",
+    "source_sha256": "fc820b11b71eac353461ecc9aa193c0be97e769096709ed80598092e7787611f",
+    "target_sha256": "fc820b11b71eac353461ecc9aa193c0be97e769096709ed80598092e7787611f",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/tones_conclusion.md",
+    "target": "src/brain_emg/data/evidence/tones_conclusion.md",
+    "source_sha256": "7ad168e84b43867ed3b65d4db36deed8d77fbcd86582c9a7bc14be907d5a02ba",
+    "target_sha256": "7ad168e84b43867ed3b65d4db36deed8d77fbcd86582c9a7bc14be907d5a02ba",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/wavelet20_gamma40_conclusion.md",
+    "target": "src/brain_emg/data/evidence/wavelet20_gamma40_conclusion.md",
+    "source_sha256": "580ee4fa524be9237ed6a4742a70e7ed6e9f4302fe617271555d97ce03a07e72",
+    "target_sha256": "580ee4fa524be9237ed6a4742a70e7ed6e9f4302fe617271555d97ce03a07e72",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/gamma40_smoothing_conclusion.md",
+    "target": "src/brain_emg/data/evidence/gamma40_smoothing_conclusion.md",
+    "source_sha256": "0df45d10c7c196693ee0953146f5b479e3e3aa522a9093e83c334767a33c7dc9",
+    "target_sha256": "0df45d10c7c196693ee0953146f5b479e3e3aa522a9093e83c334767a33c7dc9",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/inputs/evidence/matched_conclusion.md",
+    "target": "src/brain_emg/data/evidence/matched_conclusion.md",
+    "source_sha256": "5e0cb16f2aa24386359248991cdea0aa6674f860fc2dc89fa20544fab1d020d9",
+    "target_sha256": "5e0cb16f2aa24386359248991cdea0aa6674f860fc2dc89fa20544fab1d020d9",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/evidence/benchmark_TRANSFER.csv",
+    "target": "src/brain_emg/data/evidence/benchmark_TRANSFER.csv",
+    "source_sha256": "2500007c67b879345482de6089a1aa25fc23eb381a8cdcf920222ac1ebf772aa",
+    "target_sha256": "2500007c67b879345482de6089a1aa25fc23eb381a8cdcf920222ac1ebf772aa",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/evidence/benchmark_FEATURES.csv",
+    "target": "src/brain_emg/data/evidence/benchmark_FEATURES.csv",
+    "source_sha256": "82dd2d19fd7addec636e09d4fdaf09303ecc4bfe1e1d80f5941e9789c365f1f9",
+    "target_sha256": "82dd2d19fd7addec636e09d4fdaf09303ecc4bfe1e1d80f5941e9789c365f1f9",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/evidence/benchmark_KEY_RESULTS.json",
+    "target": "src/brain_emg/data/evidence/benchmark_KEY_RESULTS.json",
+    "source_sha256": "5bce9a96aaeefb9dd1a1855b2779acbd7f592b1e72f1ca5415d3566cfe59ef54",
+    "target_sha256": "5bce9a96aaeefb9dd1a1855b2779acbd7f592b1e72f1ca5415d3566cfe59ef54",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/evidence/benchmark_NULL_FAMILY_CALIBRATION.csv",
+    "target": "src/brain_emg/data/evidence/benchmark_NULL_FAMILY_CALIBRATION.csv",
+    "source_sha256": "a4df2e1d5a7e2379d440b0f963935b7dcadb63202bfc00f6bc07b94f2eaa40b9",
+    "target_sha256": "a4df2e1d5a7e2379d440b0f963935b7dcadb63202bfc00f6bc07b94f2eaa40b9",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/evidence/observer_TRANSFER.csv",
+    "target": "src/brain_emg/data/evidence/observer_TRANSFER.csv",
+    "source_sha256": "d09764c81af2d35e01c702ccab53dbdddfd2cdfd1569fb39958f4cd4ed6c8be8",
+    "target_sha256": "d09764c81af2d35e01c702ccab53dbdddfd2cdfd1569fb39958f4cd4ed6c8be8",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/evidence/observer_KEY_RESULTS.json",
+    "target": "src/brain_emg/data/evidence/observer_KEY_RESULTS.json",
+    "source_sha256": "bdf6bfb18b329586b729e3f560a23d59bbb8f87ca808b2030d8bc25a0c36d3e5",
+    "target_sha256": "bdf6bfb18b329586b729e3f560a23d59bbb8f87ca808b2030d8bc25a0c36d3e5",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/evidence/observer_NULL_FAMILY_CALIBRATION.csv",
+    "target": "src/brain_emg/data/evidence/observer_NULL_FAMILY_CALIBRATION.csv",
+    "source_sha256": "e2ecd083ff961d62e23379fd8e7c40ad4f247be2cf5b7fe4d163093aec7acbdc",
+    "target_sha256": "e2ecd083ff961d62e23379fd8e7c40ad4f247be2cf5b7fe4d163093aec7acbdc",
+    "change": "none"
+  },
+  {
+    "source": "V4_PURE_TONES_2026-12-05/ALL_2808_TESTS.csv",
+    "target": "src/brain_emg/data/evidence/v4_pure_tones_all_2808_tests.csv",
+    "source_sha256": "47a52c1cfe20aea7ae678b5178e9c6e03ecbf484115b9d0885c8f6306fa41630",
+    "target_sha256": "47a52c1cfe20aea7ae678b5178e9c6e03ecbf484115b9d0885c8f6306fa41630",
+    "change": "none"
+  },
+  {
+    "source": "V4_WAVELET20_GAMMA40_2026-12-06/ALL_1300_TESTS.csv",
+    "target": "src/brain_emg/data/evidence/v4_wavelet20_gamma40_all_1300_tests.csv",
+    "source_sha256": "bc317549f0d6a0d785f0a3b5d22f5480f8dc0635b2db3b6e4c9d4e37273fdc0c",
+    "target_sha256": "bc317549f0d6a0d785f0a3b5d22f5480f8dc0635b2db3b6e4c9d4e37273fdc0c",
+    "change": "none"
+  },
+  {
+    "source": "V4_GAMMA40_SMOOTHING_2026-12-06/ALL_400_TESTS.csv",
+    "target": "src/brain_emg/data/evidence/v4_gamma40_smoothing_all_400_tests.csv",
+    "source_sha256": "a1fcedc3f8560a996f64f1baf3278c5399ffedb1ae656c8e58cff3460ecd81fa",
+    "target_sha256": "a1fcedc3f8560a996f64f1baf3278c5399ffedb1ae656c8e58cff3460ecd81fa",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/manuscript/MANUSCRIPT_v0_4.html",
+    "target": "paper/manuscript/MANUSCRIPT_v0_4.html",
+    "source_sha256": "d2490a193398256e48a86aab5c09665b802a11ba3e1bfe69d09f590e1fd9e511",
+    "target_sha256": "d2490a193398256e48a86aab5c09665b802a11ba3e1bfe69d09f590e1fd9e511",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/manuscript/SUPPLEMENT_v0_4.html",
+    "target": "paper/manuscript/SUPPLEMENT_v0_4.html",
+    "source_sha256": "59b8d6710ea1545d214102cce9018f00689109da44761cb5e11cb6707a6dad72",
+    "target_sha256": "59b8d6710ea1545d214102cce9018f00689109da44761cb5e11cb6707a6dad72",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/manuscript/MANUSCRIPT_v0_4.md",
+    "target": "paper/manuscript/MANUSCRIPT_v0_4.md",
+    "source_sha256": "25c98d01d7aee1f82920fc33dea216c32bba5552f6c06c347721d160b692c19e",
+    "target_sha256": "25c98d01d7aee1f82920fc33dea216c32bba5552f6c06c347721d160b692c19e",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/manuscript/SUPPLEMENT_v0_4.md",
+    "target": "paper/manuscript/SUPPLEMENT_v0_4.md",
+    "source_sha256": "962603c5d68550ab7bf69a78fea6a48f95048c1e22ea1171b7aa40bb565ccb97",
+    "target_sha256": "962603c5d68550ab7bf69a78fea6a48f95048c1e22ea1171b7aa40bb565ccb97",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/manuscript/SUPPLEMENTARY_METHODS_v0_4.md",
+    "target": "paper/manuscript/SUPPLEMENTARY_METHODS_v0_4.md",
+    "source_sha256": "8c940ff90b42f846df99441a699c6b81da22d54d4bd4501a47245b6785636414",
+    "target_sha256": "8c940ff90b42f846df99441a699c6b81da22d54d4bd4501a47245b6785636414",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/manuscript/style.css",
+    "target": "paper/manuscript/style.css",
+    "source_sha256": "06eb39f59aa42750019cf5ec54a5b5bf0609ca2ade02151cb91b791672e7c7d2",
+    "target_sha256": "06eb39f59aa42750019cf5ec54a5b5bf0609ca2ade02151cb91b791672e7c7d2",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/captions.json",
+    "target": "paper/figures/captions.json",
+    "source_sha256": "15560666a8a07880555442797060dcf89f89aa7835b77e4a6117238ae71edb92",
+    "target_sha256": "15560666a8a07880555442797060dcf89f89aa7835b77e4a6117238ae71edb92",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/FIGURE_SELECTION.md",
+    "target": "paper/figures/FIGURE_SELECTION.md",
+    "source_sha256": "a26f79163f781242112b6a793a99a0e8dee3d54db7a8f5277f04cd3c4326e495",
+    "target_sha256": "a26f79163f781242112b6a793a99a0e8dee3d54db7a8f5277f04cd3c4326e495",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/SUPPLEMENT_SELECTION.json",
+    "target": "paper/figures/SUPPLEMENT_SELECTION.json",
+    "source_sha256": "afa398051052229f4a1b429bdb9f70de6920bf5aa38d99200fc889d5b94bf402",
+    "target_sha256": "afa398051052229f4a1b429bdb9f70de6920bf5aa38d99200fc889d5b94bf402",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/main/Figure1_architecture_signals.png",
+    "target": "paper/figures/main/Figure1_architecture_signals.png",
+    "source_sha256": "3480b18dba4dff0939c3a8a73f14a6bb559ad81d1f4410afa21fc5b24599b8d6",
+    "target_sha256": "3480b18dba4dff0939c3a8a73f14a6bb559ad81d1f4410afa21fc5b24599b8d6",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/main/Figure1_architecture_signals.svg",
+    "target": "paper/figures/main/Figure1_architecture_signals.svg",
+    "source_sha256": "e80d1c26494dbc7604f9b769ae6937f35bbf3aeeb31af8af2620d74a7c6b57f6",
+    "target_sha256": "e80d1c26494dbc7604f9b769ae6937f35bbf3aeeb31af8af2620d74a7c6b57f6",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/main/Figure2_source_detection.png",
+    "target": "paper/figures/main/Figure2_source_detection.png",
+    "source_sha256": "62b40980ffc89238549fb939330d077e143f820b8292189564c607cdc21a4402",
+    "target_sha256": "62b40980ffc89238549fb939330d077e143f820b8292189564c607cdc21a4402",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/main/Figure2_source_detection.svg",
+    "target": "paper/figures/main/Figure2_source_detection.svg",
+    "source_sha256": "0ed4f8403de18945306c97ed76879ad96467f65d2d4a61bc055bc91c5d711b32",
+    "target_sha256": "0ed4f8403de18945306c97ed76879ad96467f65d2d4a61bc055bc91c5d711b32",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/main/Figure3_observer_rectification.png",
+    "target": "paper/figures/main/Figure3_observer_rectification.png",
+    "source_sha256": "ab9a27b8506d69f0c6463d36e7b128782976551431dbec746d066506855992ce",
+    "target_sha256": "ab9a27b8506d69f0c6463d36e7b128782976551431dbec746d066506855992ce",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/main/Figure3_observer_rectification.svg",
+    "target": "paper/figures/main/Figure3_observer_rectification.svg",
+    "source_sha256": "60c1fab1f3229b49dfcc96353cf2860e9602264486000a04ec478d0e1fe4174b",
+    "target_sha256": "60c1fab1f3229b49dfcc96353cf2860e9602264486000a04ec478d0e1fe4174b",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/main/Figure4_observed_sensitivity.png",
+    "target": "paper/figures/main/Figure4_observed_sensitivity.png",
+    "source_sha256": "c125f13205bc53ad9e06f945fdaf509ab989352171191b8f6a3e20d15e289e9c",
+    "target_sha256": "c125f13205bc53ad9e06f945fdaf509ab989352171191b8f6a3e20d15e289e9c",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/main/Figure4_observed_sensitivity.svg",
+    "target": "paper/figures/main/Figure4_observed_sensitivity.svg",
+    "source_sha256": "bd29035bc6e283f8645b04c5423325fe27ee5bbb2006be8ac34c88819c5f9443",
+    "target_sha256": "bd29035bc6e283f8645b04c5423325fe27ee5bbb2006be8ac34c88819c5f9443",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/main/Figure5_matched_estimators.png",
+    "target": "paper/figures/main/Figure5_matched_estimators.png",
+    "source_sha256": "b41c8388c9aab821002ebf836f2ee18a4c1aa63fe8601ed6e009828b8d731448",
+    "target_sha256": "b41c8388c9aab821002ebf836f2ee18a4c1aa63fe8601ed6e009828b8d731448",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/main/Figure5_matched_estimators.svg",
+    "target": "paper/figures/main/Figure5_matched_estimators.svg",
+    "source_sha256": "0fd05a8cce83106d25066b8aee40d271640bc69f3b4840bf05560659fa30d8e7",
+    "target_sha256": "0fd05a8cce83106d25066b8aee40d271640bc69f3b4840bf05560659fa30d8e7",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S10_matched_decisions.png",
+    "target": "paper/figures/supplement/S10_matched_decisions.png",
+    "source_sha256": "f74757604e2c7b9f8aca9f4c9abe8914b7e09ee8d760a22ab579c02038bb190c",
+    "target_sha256": "f74757604e2c7b9f8aca9f4c9abe8914b7e09ee8d760a22ab579c02038bb190c",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S10_matched_decisions.svg",
+    "target": "paper/figures/supplement/S10_matched_decisions.svg",
+    "source_sha256": "2d0f127527e73434bd7ba17e18ec29859596c77b1471c215c8187330aab85784",
+    "target_sha256": "2d0f127527e73434bd7ba17e18ec29859596c77b1471c215c8187330aab85784",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S11_direct_methods.png",
+    "target": "paper/figures/supplement/S11_direct_methods.png",
+    "source_sha256": "a88aa770c00c7e90b92a5a6a268396681e652880cb6008a0d450fdfa021edd9a",
+    "target_sha256": "a88aa770c00c7e90b92a5a6a268396681e652880cb6008a0d450fdfa021edd9a",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S11_direct_methods.svg",
+    "target": "paper/figures/supplement/S11_direct_methods.svg",
+    "source_sha256": "e25130fa854b9628a6faf961cc182fcfb8da28477682ee2df21d826222b0caa2",
+    "target_sha256": "e25130fa854b9628a6faf961cc182fcfb8da28477682ee2df21d826222b0caa2",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S12_averaging_controls.png",
+    "target": "paper/figures/supplement/S12_averaging_controls.png",
+    "source_sha256": "b812f0873fbcf33d7b6ddfa4d060f48df3b7f181dc01a36f089eac520ba8c4fb",
+    "target_sha256": "b812f0873fbcf33d7b6ddfa4d060f48df3b7f181dc01a36f089eac520ba8c4fb",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S12_averaging_controls.svg",
+    "target": "paper/figures/supplement/S12_averaging_controls.svg",
+    "source_sha256": "fcbfb167f208fbd743d1375a9613134b90f690209f3deb18dd93827d26417693",
+    "target_sha256": "fcbfb167f208fbd743d1375a9613134b90f690209f3deb18dd93827d26417693",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S1_operating_controls.png",
+    "target": "paper/figures/supplement/S1_operating_controls.png",
+    "source_sha256": "fec9a13249248db5db7912af0fdf20264bf6d944d33afaa1ac55f1eaa558ce02",
+    "target_sha256": "fec9a13249248db5db7912af0fdf20264bf6d944d33afaa1ac55f1eaa558ce02",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S2_duration_PMRF.png",
+    "target": "paper/figures/supplement/S2_duration_PMRF.png",
+    "source_sha256": "5d31375fd8a4aa168a8b550ce15c86628f3bf59375a9e5b8d0b6532c5de994b3",
+    "target_sha256": "5d31375fd8a4aa168a8b550ce15c86628f3bf59375a9e5b8d0b6532c5de994b3",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S3_observed_association.png",
+    "target": "paper/figures/supplement/S3_observed_association.png",
+    "source_sha256": "9ba810b351122d5c65a5d9ea0f55abe498a8b9bcb9213c53055aab09b12d884c",
+    "target_sha256": "9ba810b351122d5c65a5d9ea0f55abe498a8b9bcb9213c53055aab09b12d884c",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S3_observed_association.svg",
+    "target": "paper/figures/supplement/S3_observed_association.svg",
+    "source_sha256": "6a1f5ea50f085673f7cc92cbc6c27240990d8352bcff6f6be672f88d18847300",
+    "target_sha256": "6a1f5ea50f085673f7cc92cbc6c27240990d8352bcff6f6be672f88d18847300",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S4_null_pixel_coverage.png",
+    "target": "paper/figures/supplement/S4_null_pixel_coverage.png",
+    "source_sha256": "495690bbb1a7614803227004bd9e67569457e82f6358e87ce89c053d19f3a2f3",
+    "target_sha256": "495690bbb1a7614803227004bd9e67569457e82f6358e87ce89c053d19f3a2f3",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S4_null_pixel_coverage.svg",
+    "target": "paper/figures/supplement/S4_null_pixel_coverage.svg",
+    "source_sha256": "7cb8fb6ca566157442fc575702aa1d75012dcc1af10982d015725b0e1a608c23",
+    "target_sha256": "7cb8fb6ca566157442fc575702aa1d75012dcc1af10982d015725b0e1a608c23",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S5_tone_association.png",
+    "target": "paper/figures/supplement/S5_tone_association.png",
+    "source_sha256": "e2dd377af016b7f4b265c80c98e81faa29c90234bc0b414d3cdb99806530cd62",
+    "target_sha256": "e2dd377af016b7f4b265c80c98e81faa29c90234bc0b414d3cdb99806530cd62",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S5_tone_association.svg",
+    "target": "paper/figures/supplement/S5_tone_association.svg",
+    "source_sha256": "a300de367d82f5a8b7a4de37ceef2aec75f881408da802b307662eb8274f5fdf",
+    "target_sha256": "a300de367d82f5a8b7a4de37ceef2aec75f881408da802b307662eb8274f5fdf",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S6_tone_scope.png",
+    "target": "paper/figures/supplement/S6_tone_scope.png",
+    "source_sha256": "39c8d1f18b85a623802bc3c558c9e879d9dd5e1d1010e80b3b0ffd698e9a22c2",
+    "target_sha256": "39c8d1f18b85a623802bc3c558c9e879d9dd5e1d1010e80b3b0ffd698e9a22c2",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S6_tone_scope.svg",
+    "target": "paper/figures/supplement/S6_tone_scope.svg",
+    "source_sha256": "905cca98d6672c9821187c7d2304b4aa4a95900e94e3f0e984f24638df8e5d17",
+    "target_sha256": "905cca98d6672c9821187c7d2304b4aa4a95900e94e3f0e984f24638df8e5d17",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S7_20Hz_smoothing.png",
+    "target": "paper/figures/supplement/S7_20Hz_smoothing.png",
+    "source_sha256": "1b7a64745e512d678374dcf4075d3538ef01adbf889407b1ba953f6145b7cdca",
+    "target_sha256": "1b7a64745e512d678374dcf4075d3538ef01adbf889407b1ba953f6145b7cdca",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S7_20Hz_smoothing.svg",
+    "target": "paper/figures/supplement/S7_20Hz_smoothing.svg",
+    "source_sha256": "547049f19bac22683b964b8b233c83e3974fd15b41bd04cfe7a8f2e6777db0c8",
+    "target_sha256": "547049f19bac22683b964b8b233c83e3974fd15b41bd04cfe7a8f2e6777db0c8",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S8_40Hz_smoothing.png",
+    "target": "paper/figures/supplement/S8_40Hz_smoothing.png",
+    "source_sha256": "e51beeecde42ba2ce48db974ecf33d211c75c06e19cecfa2bc7667f194c1ce79",
+    "target_sha256": "e51beeecde42ba2ce48db974ecf33d211c75c06e19cecfa2bc7667f194c1ce79",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S8_40Hz_smoothing.svg",
+    "target": "paper/figures/supplement/S8_40Hz_smoothing.svg",
+    "source_sha256": "646fa2404c2c9c181dcb178260d350b93d89bac6356ba6f8d416a5a81fdf8fe1",
+    "target_sha256": "646fa2404c2c9c181dcb178260d350b93d89bac6356ba6f8d416a5a81fdf8fe1",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S9_matched_resolution.png",
+    "target": "paper/figures/supplement/S9_matched_resolution.png",
+    "source_sha256": "3f6e9afe7dc143daf7bef0c803f66c3249453812f3faff3ab5f2c0017e9b9e1d",
+    "target_sha256": "3f6e9afe7dc143daf7bef0c803f66c3249453812f3faff3ab5f2c0017e9b9e1d",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/figures/supplement/S9_matched_resolution.svg",
+    "target": "paper/figures/supplement/S9_matched_resolution.svg",
+    "source_sha256": "bb68904144bfed474945c94c4420fd1b2a17f97a938bfc60aea112a062e6edb7",
+    "target_sha256": "bb68904144bfed474945c94c4420fd1b2a17f97a938bfc60aea112a062e6edb7",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/references/REFS_STATUS_ARTICLES.md",
+    "target": "paper/references/REFS_STATUS_ARTICLES.md",
+    "source_sha256": "88784ec2791a5d699506e38929817c172ecfdf1cf2f56cce42e9e2ffed62ca2a",
+    "target_sha256": "88784ec2791a5d699506e38929817c172ecfdf1cf2f56cce42e9e2ffed62ca2a",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/references/REFERENCE_VERIFICATION.md",
+    "target": "paper/references/REFERENCE_VERIFICATION.md",
+    "source_sha256": "ff35aadc05636c92d280d946b102496e93a84fe9139d3bc33181016455a0f612",
+    "target_sha256": "ff35aadc05636c92d280d946b102496e93a84fe9139d3bc33181016455a0f612",
+    "change": "none"
+  },
+  {
+    "source": "V4_INTEGRATED_DRAFT_v0_4_2026-12-10/references/refs_v0_4.bib",
+    "target": "paper/references/refs_v0_4.bib",
+    "source_sha256": "01ed2dd4927e429400dd64505a6cbf287e6bf6e0204efa2e3ae54c8f19572234",
+    "target_sha256": "01ed2dd4927e429400dd64505a6cbf287e6bf6e0204efa2e3ae54c8f19572234",
+    "change": "none"
+  },
+  {
+    "source": "C7_2_GATE_E_RUN_KIT_2026-10-27/c7_2_e_two_compartment_observer.py",
+    "target": "research/historical_recipes/C7_2_GATE_E_RUN_KIT_2026-10-27/c7_2_e_two_compartment_observer.py",
+    "source_sha256": "9f81bcab63037a213c98ad4a4d7db13604b28a91c8b8b8f77da4039388b62528",
+    "target_sha256": "9f81bcab63037a213c98ad4a4d7db13604b28a91c8b8b8f77da4039388b62528",
+    "change": "none"
+  },
+  {
+    "source": "V4_C617_RUN_KIT/run_v4_C6_17_physical_montage.py",
+    "target": "research/historical_recipes/V4_C617_RUN_KIT/run_v4_C6_17_physical_montage.py",
+    "source_sha256": "5f6dbea9a113dab87ca3de57f9bbe0e3e348235c7f3c015d809f4231757f53ce",
+    "target_sha256": "5f6dbea9a113dab87ca3de57f9bbe0e3e348235c7f3c015d809f4231757f53ce",
+    "change": "none"
+  },
+  {
+    "source": "V4_C617_RUN_KIT/v4_c5_19_finite_fiber_source.py",
+    "target": "research/historical_recipes/V4_C617_RUN_KIT/v4_c5_19_finite_fiber_source.py",
+    "source_sha256": "92685d1737f1c225e18051f391b7aa82ecc97fc0c5580df33ca656420390cc2d",
+    "target_sha256": "92685d1737f1c225e18051f391b7aa82ecc97fc0c5580df33ca656420390cc2d",
+    "change": "none"
+  },
+  {
+    "source": "V4_C617_RUN_KIT/v4_c5_29_finite_contacts.py",
+    "target": "research/historical_recipes/V4_C617_RUN_KIT/v4_c5_29_finite_contacts.py",
+    "source_sha256": "4832add37d8bb12fb8a956ea56ddb6d4ae2b361fb576b73286e8cf35b7ac4944",
+    "target_sha256": "4832add37d8bb12fb8a956ea56ddb6d4ae2b361fb576b73286e8cf35b7ac4944",
+    "change": "none"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/experiment.py",
+    "target": "research/historical_recipes/V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/experiment.py",
+    "source_sha256": "d683e00f9ed07e5ecc0aa1c4ffed92ed1231be32c887daa39deec0ddb38991e2",
+    "target_sha256": "d683e00f9ed07e5ecc0aa1c4ffed92ed1231be32c887daa39deec0ddb38991e2",
+    "change": "none"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/inference.py",
+    "target": "research/historical_recipes/V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/inference.py",
+    "source_sha256": "9ca5343030e75ee00f50d5825016b77a9c8ce81113633686099a0cd84e77c211",
+    "target_sha256": "9ca5343030e75ee00f50d5825016b77a9c8ce81113633686099a0cd84e77c211",
+    "change": "none"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scoring.py",
+    "target": "research/historical_recipes/V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scoring.py",
+    "source_sha256": "a3a41a7073786c03c03cbe21ab517dcc72fcab1cab67c67a10dea16a7bcd400b",
+    "target_sha256": "a3a41a7073786c03c03cbe21ab517dcc72fcab1cab67c67a10dea16a7bcd400b",
+    "change": "none"
+  },
+  {
+    "source": "V4_EEG_OBSERVER_CALIBRATION_2026-12-01/PROTOCOL.md",
+    "target": "research/historical_recipes/V4_EEG_OBSERVER_CALIBRATION_2026-12-01/PROTOCOL.md",
+    "source_sha256": "72526a86691b8747b3dc6e923b0cc40318bf5b3fc08308f37fc68174def53b0f",
+    "target_sha256": "72526a86691b8747b3dc6e923b0cc40318bf5b3fc08308f37fc68174def53b0f",
+    "change": "none"
+  },
+  {
+    "source": "V4_FDI_V4_NOISE_REVIEW_2026-12-03/CONCLUSION.md",
+    "target": "research/historical_recipes/V4_FDI_V4_NOISE_REVIEW_2026-12-03/CONCLUSION.md",
+    "source_sha256": "cf3e120d322b7d910358039ca1477bbad77d4760bd5ea44f93a866d6cca38f90",
+    "target_sha256": "cf3e120d322b7d910358039ca1477bbad77d4760bd5ea44f93a866d6cca38f90",
+    "change": "none"
+  },
+  {
+    "source": "V4_FDI_V4_NOISE_REVIEW_2026-12-03/common.py",
+    "target": "research/historical_recipes/V4_FDI_V4_NOISE_REVIEW_2026-12-03/common.py",
+    "source_sha256": "67af6c789ad38b3826ab21e7c2ec56538cb647372ad8e2cfa4eedb000917977e",
+    "target_sha256": "67af6c789ad38b3826ab21e7c2ec56538cb647372ad8e2cfa4eedb000917977e",
+    "change": "none"
+  },
+  {
+    "source": "V4_FDI_V4_NOISE_REVIEW_2026-12-03/kernels.py",
+    "target": "research/historical_recipes/V4_FDI_V4_NOISE_REVIEW_2026-12-03/kernels.py",
+    "source_sha256": "d70df5825803fb765c2949748e7f1ded7cc3de60c83b9895129ac85dce26264d",
+    "target_sha256": "d70df5825803fb765c2949748e7f1ded7cc3de60c83b9895129ac85dce26264d",
+    "change": "none"
+  },
+  {
+    "source": "V4_FOURIER_WAVELET_COMMON_NULL_2026-12-05/analysis.py",
+    "target": "research/historical_recipes/V4_FOURIER_WAVELET_COMMON_NULL_2026-12-05/analysis.py",
+    "source_sha256": "a9f273f8633d8ab6d0ec430f4e06a80bb01d3841d916be8de6591a828c46b5b8",
+    "target_sha256": "a9f273f8633d8ab6d0ec430f4e06a80bb01d3841d916be8de6591a828c46b5b8",
+    "change": "none"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/engine.py",
+    "target": "research/historical_recipes/V4_MATCHED_FOURIER_WAVELET_2026-12-06/engine.py",
+    "source_sha256": "ccecccbf16abc6a732ad614d486abf44a7b24fa3b8444ee9f58ff52eeb815bc2",
+    "target_sha256": "ccecccbf16abc6a732ad614d486abf44a7b24fa3b8444ee9f58ff52eeb815bc2",
+    "change": "none"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/exact_sign.py",
+    "target": "research/historical_recipes/V4_MATCHED_FOURIER_WAVELET_2026-12-06/exact_sign.py",
+    "source_sha256": "c4a4af3f5cf727bc751183be7384233f2c936d25269b809e2c07b5cd2c91a51d",
+    "target_sha256": "c4a4af3f5cf727bc751183be7384233f2c936d25269b809e2c07b5cd2c91a51d",
+    "change": "none"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/inference.py",
+    "target": "research/historical_recipes/V4_MATCHED_FOURIER_WAVELET_2026-12-06/inference.py",
+    "source_sha256": "eb86253425b013e91ff17cd2a3a1ed80b7dd6fcb57d23f269afab24edf668fe5",
+    "target_sha256": "eb86253425b013e91ff17cd2a3a1ed80b7dd6fcb57d23f269afab24edf668fe5",
+    "change": "none"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/replay_results.py",
+    "target": "research/historical_recipes/V4_MATCHED_FOURIER_WAVELET_2026-12-06/replay_results.py",
+    "source_sha256": "25029402f6fb36b178be8546e39d504b4d95cbac942dcbb691f2426a5013e765",
+    "target_sha256": "25029402f6fb36b178be8546e39d504b4d95cbac942dcbb691f2426a5013e765",
+    "change": "none"
+  },
+  {
+    "source": "V4_PURE_TONES_2026-12-05/scoring.py",
+    "target": "research/historical_recipes/V4_PURE_TONES_2026-12-05/scoring.py",
+    "source_sha256": "4ec5ed1ba8eeea3b781d265e6e8ae112406899b93f0bf87738aeb9469dd2f952",
+    "target_sha256": "4ec5ed1ba8eeea3b781d265e6e8ae112406899b93f0bf87738aeb9469dd2f952",
+    "change": "none"
+  },
+  {
+    "source": "V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/simulation.py",
+    "target": "research/historical_recipes/V4_SHAREABLE_RESEARCH_v0_2_2026-12-04/src/brain_emg/simulation.py",
+    "source_sha256": "9d02663e487d0c221e65694b35f7e9b4faa12dd09c69c210b5ae21df167ace07",
+    "target_sha256": "9d02663e487d0c221e65694b35f7e9b4faa12dd09c69c210b5ae21df167ace07",
+    "change": "none"
+  },
+  {
+    "source": "V4_THREE_MODEL_BENCHMARK_2026-12-04/bench.py",
+    "target": "research/historical_recipes/V4_THREE_MODEL_BENCHMARK_2026-12-04/bench.py",
+    "source_sha256": "02b10a23f749e7ec52a6a08b2ddc4213badfe667356b0203a18cc0b22e6a40c3",
+    "target_sha256": "02b10a23f749e7ec52a6a08b2ddc4213badfe667356b0203a18cc0b22e6a40c3",
+    "change": "none"
+  },
+  {
+    "source": "V4_THREE_MODEL_BENCHMARK_2026-12-04/infer.py",
+    "target": "research/historical_recipes/V4_THREE_MODEL_BENCHMARK_2026-12-04/infer.py",
+    "source_sha256": "72ddef8423afb2a258d56dc572cad11a39ae0b76b491f4a92fa6771050174e4a",
+    "target_sha256": "72ddef8423afb2a258d56dc572cad11a39ae0b76b491f4a92fa6771050174e4a",
+    "change": "none"
+  },
+  {
+    "source": "V4_THREE_MODEL_BENCHMARK_2026-12-04/runtime_myogen.py",
+    "target": "research/historical_recipes/V4_THREE_MODEL_BENCHMARK_2026-12-04/runtime_myogen.py",
+    "source_sha256": "e1a53cefdbde95b7607f8b7cdcbc662ae9222344e966119b623d95666e5f030b",
+    "target_sha256": "e1a53cefdbde95b7607f8b7cdcbc662ae9222344e966119b623d95666e5f030b",
+    "change": "none"
+  },
+  {
+    "source": "V4_WAVELET20_GAMMA40_2026-12-06/diagnostic.py",
+    "target": "research/historical_recipes/V4_WAVELET20_GAMMA40_2026-12-06/diagnostic.py",
+    "source_sha256": "47779093f2352111a4d1b087398544963fb6f8f63321444181a15eed6c274a42",
+    "target_sha256": "47779093f2352111a4d1b087398544963fb6f8f63321444181a15eed6c274a42",
+    "change": "none"
+  },
+  {
+    "source": "V4_WAVELET_BOUNDARY_N30_2026-12-05/experiment.py",
+    "target": "research/historical_recipes/V4_WAVELET_BOUNDARY_N30_2026-12-05/experiment.py",
+    "source_sha256": "26a47419e5377f95a238cc7549a5a06f4918a21fee7cf4cb4dab67f687334acc",
+    "target_sha256": "26a47419e5377f95a238cc7549a5a06f4918a21fee7cf4cb4dab67f687334acc",
+    "change": "none"
+  },
+  {
+    "source": "V4_THREE_MODEL_BENCHMARK_2026-12-04/PROTOCOL.md",
+    "target": "research/stages/V4_THREE_MODEL_BENCHMARK_2026-12-04/PROTOCOL.md",
+    "source_sha256": "9133487464208b9993aa996b72bae5a716bd67838957ffa72fbdb0f988df25d8",
+    "target_sha256": "9133487464208b9993aa996b72bae5a716bd67838957ffa72fbdb0f988df25d8",
+    "change": "none"
+  },
+  {
+    "source": "V4_THREE_MODEL_BENCHMARK_2026-12-04/CONCLUSION.md",
+    "target": "research/stages/V4_THREE_MODEL_BENCHMARK_2026-12-04/CONCLUSION.md",
+    "source_sha256": "bb5167369d7a0ec69e78ae2ac1d5b188512af8d1950922531cd116977bab0488",
+    "target_sha256": "bb5167369d7a0ec69e78ae2ac1d5b188512af8d1950922531cd116977bab0488",
+    "change": "none"
+  },
+  {
+    "source": "V4_EMG_OBSERVER_DIAGNOSTIC_2026-12-04/PROTOCOL.md",
+    "target": "research/stages/V4_EMG_OBSERVER_DIAGNOSTIC_2026-12-04/PROTOCOL.md",
+    "source_sha256": "7d80fc5911e71739a841edfc6a666b660a1bd1201af1c0cbdcf44e72a5ee878e",
+    "target_sha256": "7d80fc5911e71739a841edfc6a666b660a1bd1201af1c0cbdcf44e72a5ee878e",
+    "change": "none"
+  },
+  {
+    "source": "V4_EMG_OBSERVER_DIAGNOSTIC_2026-12-04/CONCLUSION.md",
+    "target": "research/stages/V4_EMG_OBSERVER_DIAGNOSTIC_2026-12-04/CONCLUSION.md",
+    "source_sha256": "85cc2565e476a43c8975f107c8f3774d0d96e70e618927cd736f71cfee7417db",
+    "target_sha256": "85cc2565e476a43c8975f107c8f3774d0d96e70e618927cd736f71cfee7417db",
+    "change": "none"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/PROTOCOL.md",
+    "target": "research/stages/V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/PROTOCOL.md",
+    "source_sha256": "5f4b9287c36d84c0f23c38e062c147064bda0a8fa75eff74fe16629c20221574",
+    "target_sha256": "5f4b9287c36d84c0f23c38e062c147064bda0a8fa75eff74fe16629c20221574",
+    "change": "none"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/CONCLUSION.md",
+    "target": "research/stages/V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/CONCLUSION.md",
+    "source_sha256": "5d1cd301f0e0aa3f49f06107ff7bc808401068856e499ef9f4b3a10efd0a016e",
+    "target_sha256": "5d1cd301f0e0aa3f49f06107ff7bc808401068856e499ef9f4b3a10efd0a016e",
+    "change": "none"
+  },
+  {
+    "source": "V4_PURE_TONES_2026-12-05/PROTOCOL.md",
+    "target": "research/stages/V4_PURE_TONES_2026-12-05/PROTOCOL.md",
+    "source_sha256": "c76a4f738ef3204f48e6f8ced88d394a6614edf7aa561724924b60cf287cc63a",
+    "target_sha256": "c76a4f738ef3204f48e6f8ced88d394a6614edf7aa561724924b60cf287cc63a",
+    "change": "none"
+  },
+  {
+    "source": "V4_PURE_TONES_2026-12-05/CONCLUSION.md",
+    "target": "research/stages/V4_PURE_TONES_2026-12-05/CONCLUSION.md",
+    "source_sha256": "7ad168e84b43867ed3b65d4db36deed8d77fbcd86582c9a7bc14be907d5a02ba",
+    "target_sha256": "7ad168e84b43867ed3b65d4db36deed8d77fbcd86582c9a7bc14be907d5a02ba",
+    "change": "none"
+  },
+  {
+    "source": "V4_WAVELET20_GAMMA40_2026-12-06/PROTOCOL.md",
+    "target": "research/stages/V4_WAVELET20_GAMMA40_2026-12-06/PROTOCOL.md",
+    "source_sha256": "0f3cd7a77b0ea1518534344eb4f0ad0fc1ecbabf96e6741d87cc353cf684e7f1",
+    "target_sha256": "0f3cd7a77b0ea1518534344eb4f0ad0fc1ecbabf96e6741d87cc353cf684e7f1",
+    "change": "none"
+  },
+  {
+    "source": "V4_WAVELET20_GAMMA40_2026-12-06/CONCLUSION.md",
+    "target": "research/stages/V4_WAVELET20_GAMMA40_2026-12-06/CONCLUSION.md",
+    "source_sha256": "580ee4fa524be9237ed6a4742a70e7ed6e9f4302fe617271555d97ce03a07e72",
+    "target_sha256": "580ee4fa524be9237ed6a4742a70e7ed6e9f4302fe617271555d97ce03a07e72",
+    "change": "none"
+  },
+  {
+    "source": "V4_GAMMA40_SMOOTHING_2026-12-06/PROTOCOL.md",
+    "target": "research/stages/V4_GAMMA40_SMOOTHING_2026-12-06/PROTOCOL.md",
+    "source_sha256": "c8b857b103dcfcf3350e9cea0f1c522a259e7e66332a05cccbf938d945d37aca",
+    "target_sha256": "c8b857b103dcfcf3350e9cea0f1c522a259e7e66332a05cccbf938d945d37aca",
+    "change": "none"
+  },
+  {
+    "source": "V4_GAMMA40_SMOOTHING_2026-12-06/CONCLUSION.md",
+    "target": "research/stages/V4_GAMMA40_SMOOTHING_2026-12-06/CONCLUSION.md",
+    "source_sha256": "0df45d10c7c196693ee0953146f5b479e3e3aa522a9093e83c334767a33c7dc9",
+    "target_sha256": "0df45d10c7c196693ee0953146f5b479e3e3aa522a9093e83c334767a33c7dc9",
+    "change": "none"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/PROTOCOL.md",
+    "target": "research/stages/V4_MATCHED_FOURIER_WAVELET_2026-12-06/PROTOCOL.md",
+    "source_sha256": "1a24ae29eccc06c13dc7cd22f81438081f21146efd4d68e12a2ee88bc9b2e438",
+    "target_sha256": "1a24ae29eccc06c13dc7cd22f81438081f21146efd4d68e12a2ee88bc9b2e438",
+    "change": "none"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/CONCLUSION.md",
+    "target": "research/stages/V4_MATCHED_FOURIER_WAVELET_2026-12-06/CONCLUSION.md",
+    "source_sha256": "5e0cb16f2aa24386359248991cdea0aa6674f860fc2dc89fa20544fab1d020d9",
+    "target_sha256": "5e0cb16f2aa24386359248991cdea0aa6674f860fc2dc89fa20544fab1d020d9",
+    "change": "none"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/engine.py",
+    "source_sha256": "ccecccbf16abc6a732ad614d486abf44a7b24fa3b8444ee9f58ff52eeb815bc2",
+    "target": "src/brain_emg/matched.py",
+    "target_sha256": "53ead423e791d8cefcaf10145d5a192fd325db64bcd632442566890fb6e58a8d",
+    "change": "specified function extraction, resource loader isolation, explicit public-domain wrapper; see CODE_PARITY.json"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/replay_results.py",
+    "source_sha256": "25029402f6fb36b178be8546e39d504b4d95cbac942dcbb691f2426a5013e765",
+    "target": "research/replay_matched/replay_results.py",
+    "target_sha256": "25029402f6fb36b178be8546e39d504b4d95cbac942dcbb691f2426a5013e765",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/exact_sign.py",
+    "source_sha256": "c4a4af3f5cf727bc751183be7384233f2c936d25269b809e2c07b5cd2c91a51d",
+    "target": "research/replay_matched/exact_sign.py",
+    "target_sha256": "c4a4af3f5cf727bc751183be7384233f2c936d25269b809e2c07b5cd2c91a51d",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/ALL_240_TESTS.csv",
+    "source_sha256": "b4c791fbcd560141497d27e1a2ca5e52f147a847bf209ab3f6983a289d4a67c4",
+    "target": "research/replay_matched/ALL_240_TESTS.csv",
+    "target_sha256": "b4c791fbcd560141497d27e1a2ca5e52f147a847bf209ab3f6983a289d4a67c4",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/INFERENCE_VECTORS.npz",
+    "source_sha256": "2989669944ada2a4bcc8565ce60dde82b76f2307de6c820d4ac6a15ed3b38f8b",
+    "target": "research/replay_matched/INFERENCE_VECTORS.npz",
+    "target_sha256": "2989669944ada2a4bcc8565ce60dde82b76f2307de6c820d4ac6a15ed3b38f8b",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/scores/20_11.npz",
+    "source_sha256": "d79693f57329f1e37385b62466093d3e6bf0af9c8c075ff7380c061eed8766b7",
+    "target": "research/replay_matched/scores/20_11.npz",
+    "target_sha256": "d79693f57329f1e37385b62466093d3e6bf0af9c8c075ff7380c061eed8766b7",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/scores/20_110.npz",
+    "source_sha256": "bc1e3b3df8684d44acaa69d3b8df9dbfc511aa5f3fc4af4df6ddb73c568cbe02",
+    "target": "research/replay_matched/scores/20_110.npz",
+    "target_sha256": "bc1e3b3df8684d44acaa69d3b8df9dbfc511aa5f3fc4af4df6ddb73c568cbe02",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/scores/20_20.npz",
+    "source_sha256": "5abf25b2ac8f40a40c65d3497ee1abe7fd0170286e57fe537e52d226a185b6aa",
+    "target": "research/replay_matched/scores/20_20.npz",
+    "target_sha256": "5abf25b2ac8f40a40c65d3497ee1abe7fd0170286e57fe537e52d226a185b6aa",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/scores/20_50.npz",
+    "source_sha256": "bd4ead8f72927589542a7ef6ac879ce324200256c2dd419a597e6d165b808da4",
+    "target": "research/replay_matched/scores/20_50.npz",
+    "target_sha256": "bd4ead8f72927589542a7ef6ac879ce324200256c2dd419a597e6d165b808da4",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/scores/20_6.5.npz",
+    "source_sha256": "835d919ff16c268a4f2415774a968a15a86415f8af35facabe05e04bcc05c026",
+    "target": "research/replay_matched/scores/20_6.5.npz",
+    "target_sha256": "835d919ff16c268a4f2415774a968a15a86415f8af35facabe05e04bcc05c026",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/scores/40_11.npz",
+    "source_sha256": "0f4137f7f578563f6489e182d333ce7685ef243c8a2edd7347d278d349a556e4",
+    "target": "research/replay_matched/scores/40_11.npz",
+    "target_sha256": "0f4137f7f578563f6489e182d333ce7685ef243c8a2edd7347d278d349a556e4",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/scores/40_110.npz",
+    "source_sha256": "783f5b788afca1e66313d3523558bfe2d9f046120f9a7d3f5bc8ed5584aa5a85",
+    "target": "research/replay_matched/scores/40_110.npz",
+    "target_sha256": "783f5b788afca1e66313d3523558bfe2d9f046120f9a7d3f5bc8ed5584aa5a85",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/scores/40_20.npz",
+    "source_sha256": "fb0a538b79445a18cefc00d21e391bf85a09b56626828cd9ad6ea574fe84565d",
+    "target": "research/replay_matched/scores/40_20.npz",
+    "target_sha256": "fb0a538b79445a18cefc00d21e391bf85a09b56626828cd9ad6ea574fe84565d",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/scores/40_50.npz",
+    "source_sha256": "631c131c9f7134d91fd2b2510ea0dee1d5439caed5f063ad09b3b019c0e87703",
+    "target": "research/replay_matched/scores/40_50.npz",
+    "target_sha256": "631c131c9f7134d91fd2b2510ea0dee1d5439caed5f063ad09b3b019c0e87703",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_MATCHED_FOURIER_WAVELET_2026-12-06/scores/40_6.5.npz",
+    "source_sha256": "ac3467b3829b445cfffe70008f1df50d08ad99f324f852dc651e54eef4f1988c",
+    "target": "research/replay_matched/scores/40_6.5.npz",
+    "target_sha256": "ac3467b3829b445cfffe70008f1df50d08ad99f324f852dc651e54eef4f1988c",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/replay_results.py",
+    "source_sha256": "dd8abdb062f199c363dca28237437e2032e0bc351cdac57002d27ba4d362d13e",
+    "target": "research/replay_observed/replay_results.py",
+    "target_sha256": "dd8abdb062f199c363dca28237437e2032e0bc351cdac57002d27ba4d362d13e",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/exact_sign.py",
+    "source_sha256": "c4a4af3f5cf727bc751183be7384233f2c936d25269b809e2c07b5cd2c91a51d",
+    "target": "research/replay_observed/exact_sign.py",
+    "target_sha256": "c4a4af3f5cf727bc751183be7384233f2c936d25269b809e2c07b5cd2c91a51d",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/ALL_1152_TESTS.csv",
+    "source_sha256": "aed9415b570fcf86c0bff4cba05a9c49eb65397fa12d86d3d13e358100fa5391",
+    "target": "research/replay_observed/ALL_1152_TESTS.csv",
+    "target_sha256": "aed9415b570fcf86c0bff4cba05a9c49eb65397fa12d86d3d13e358100fa5391",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/INFERENCE_VECTORS.npz",
+    "source_sha256": "a2c507b4254c6813c3a2e6266986ae3481ecf94f535fd572909ac9e11aed8cce",
+    "target": "research/replay_observed/INFERENCE_VECTORS.npz",
+    "target_sha256": "a2c507b4254c6813c3a2e6266986ae3481ecf94f535fd572909ac9e11aed8cce",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEG_EMG_alpha_11.npz",
+    "source_sha256": "d823eea25035d4261004711ec887e855a9e6af908cd87d5344fd8ff9e067f1ca",
+    "target": "research/replay_observed/scores/EEG_EMG_alpha_11.npz",
+    "target_sha256": "d823eea25035d4261004711ec887e855a9e6af908cd87d5344fd8ff9e067f1ca",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEG_EMG_alpha_110.npz",
+    "source_sha256": "2d8559d1d3c4f891e28a20596b711b253df5f07cb43911d1540b81e3ffe8c61a",
+    "target": "research/replay_observed/scores/EEG_EMG_alpha_110.npz",
+    "target_sha256": "2d8559d1d3c4f891e28a20596b711b253df5f07cb43911d1540b81e3ffe8c61a",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEG_EMG_alpha_20.npz",
+    "source_sha256": "b44e41815ca2ffca26d880cf092989310bcaf7d6a903d1b2f31302950de46d04",
+    "target": "research/replay_observed/scores/EEG_EMG_alpha_20.npz",
+    "target_sha256": "b44e41815ca2ffca26d880cf092989310bcaf7d6a903d1b2f31302950de46d04",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEG_EMG_alpha_50.npz",
+    "source_sha256": "300f22a64da05759dad9805e64e67eb3296957b261c06d1548bdc6a83cebd89c",
+    "target": "research/replay_observed/scores/EEG_EMG_alpha_50.npz",
+    "target_sha256": "300f22a64da05759dad9805e64e67eb3296957b261c06d1548bdc6a83cebd89c",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEG_EMG_alpha_6.5.npz",
+    "source_sha256": "d6371aad0068aaa65e5d713f5a6e88f2d20ebd0e4e816029833248912fc2ee99",
+    "target": "research/replay_observed/scores/EEG_EMG_alpha_6.5.npz",
+    "target_sha256": "d6371aad0068aaa65e5d713f5a6e88f2d20ebd0e4e816029833248912fc2ee99",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEG_EMG_beta_11.npz",
+    "source_sha256": "4fce89c78bc0273070aaa061ff321d0344df769e24fda2d31fa944f6204a7c25",
+    "target": "research/replay_observed/scores/EEG_EMG_beta_11.npz",
+    "target_sha256": "4fce89c78bc0273070aaa061ff321d0344df769e24fda2d31fa944f6204a7c25",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEG_EMG_beta_110.npz",
+    "source_sha256": "b25b5c6a8c28ebaefd4cb44b47f86672eceec24524c4e82a02ea418a9345c931",
+    "target": "research/replay_observed/scores/EEG_EMG_beta_110.npz",
+    "target_sha256": "b25b5c6a8c28ebaefd4cb44b47f86672eceec24524c4e82a02ea418a9345c931",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEG_EMG_beta_20.npz",
+    "source_sha256": "ff29bf2db1c641241adddae7374bb7a617c7c2a0d33c7e30d8600b05f320a70b",
+    "target": "research/replay_observed/scores/EEG_EMG_beta_20.npz",
+    "target_sha256": "ff29bf2db1c641241adddae7374bb7a617c7c2a0d33c7e30d8600b05f320a70b",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEG_EMG_beta_50.npz",
+    "source_sha256": "200a0d3313c7a41ab77be0af15aae6d77c946b2ebe6d0610b3fb66edd82ee0df",
+    "target": "research/replay_observed/scores/EEG_EMG_beta_50.npz",
+    "target_sha256": "200a0d3313c7a41ab77be0af15aae6d77c946b2ebe6d0610b3fb66edd82ee0df",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEG_EMG_beta_6.5.npz",
+    "source_sha256": "864a8513282307de6d7886091de7a113d9bac816b650fe955dd7a514047ed70f",
+    "target": "research/replay_observed/scores/EEG_EMG_beta_6.5.npz",
+    "target_sha256": "864a8513282307de6d7886091de7a113d9bac816b650fe955dd7a514047ed70f",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEGclean_EMG_alpha_11.npz",
+    "source_sha256": "0a7912e0f78d17ab30fba6630b855ca416d8dce76beed80f3b4c6f3453475fa9",
+    "target": "research/replay_observed/scores/EEGclean_EMG_alpha_11.npz",
+    "target_sha256": "0a7912e0f78d17ab30fba6630b855ca416d8dce76beed80f3b4c6f3453475fa9",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEGclean_EMG_alpha_110.npz",
+    "source_sha256": "11833deb306c26651be84c365b7362b72fa9656993e4daa6ba61c2c707c030db",
+    "target": "research/replay_observed/scores/EEGclean_EMG_alpha_110.npz",
+    "target_sha256": "11833deb306c26651be84c365b7362b72fa9656993e4daa6ba61c2c707c030db",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEGclean_EMG_alpha_20.npz",
+    "source_sha256": "d7b5c50d287321ca1bc3ea5a204f91423229a2469addecff5fc02ceda03f1f2b",
+    "target": "research/replay_observed/scores/EEGclean_EMG_alpha_20.npz",
+    "target_sha256": "d7b5c50d287321ca1bc3ea5a204f91423229a2469addecff5fc02ceda03f1f2b",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEGclean_EMG_alpha_50.npz",
+    "source_sha256": "2e0b7c6a015be07eb898b16d97820f31915610021edeaf333ca606948ccbc7ab",
+    "target": "research/replay_observed/scores/EEGclean_EMG_alpha_50.npz",
+    "target_sha256": "2e0b7c6a015be07eb898b16d97820f31915610021edeaf333ca606948ccbc7ab",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEGclean_EMG_alpha_6.5.npz",
+    "source_sha256": "ff2503231a87a626ebd2f99fabcd3852d0071a237c2acdda474012cd9a792fd2",
+    "target": "research/replay_observed/scores/EEGclean_EMG_alpha_6.5.npz",
+    "target_sha256": "ff2503231a87a626ebd2f99fabcd3852d0071a237c2acdda474012cd9a792fd2",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEGclean_EMG_beta_11.npz",
+    "source_sha256": "b8ea1a89a7e05129ff2fa0752361485dd6898dc8002588cc5a13c66eb9d0dd1e",
+    "target": "research/replay_observed/scores/EEGclean_EMG_beta_11.npz",
+    "target_sha256": "b8ea1a89a7e05129ff2fa0752361485dd6898dc8002588cc5a13c66eb9d0dd1e",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEGclean_EMG_beta_110.npz",
+    "source_sha256": "144f7be774c705105e44dbc5c56b99d038321c9aad9aa976072764bf4b27b844",
+    "target": "research/replay_observed/scores/EEGclean_EMG_beta_110.npz",
+    "target_sha256": "144f7be774c705105e44dbc5c56b99d038321c9aad9aa976072764bf4b27b844",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEGclean_EMG_beta_20.npz",
+    "source_sha256": "52d7b4266b229497019ed6bffb4c7eb172fe9084c5740089d20cbb36e821ae04",
+    "target": "research/replay_observed/scores/EEGclean_EMG_beta_20.npz",
+    "target_sha256": "52d7b4266b229497019ed6bffb4c7eb172fe9084c5740089d20cbb36e821ae04",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEGclean_EMG_beta_50.npz",
+    "source_sha256": "b910d43c7da87d2c7b9db7eb5230392fa4f4c2ecbdde0b295e87d1ec1e77b4f0",
+    "target": "research/replay_observed/scores/EEGclean_EMG_beta_50.npz",
+    "target_sha256": "b910d43c7da87d2c7b9db7eb5230392fa4f4c2ecbdde0b295e87d1ec1e77b4f0",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EEGclean_EMG_beta_6.5.npz",
+    "source_sha256": "84db4fb7edf1ee7e734af7bb705c95957af2dc1958d0c4a05235b87036ce4600",
+    "target": "research/replay_observed/scores/EEGclean_EMG_beta_6.5.npz",
+    "target_sha256": "84db4fb7edf1ee7e734af7bb705c95957af2dc1958d0c4a05235b87036ce4600",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EMG_EMG_alpha_11.npz",
+    "source_sha256": "3cb3fe23006029df504fcdf88f1ad8774a6f4c5a9e6314507347adeda285f11b",
+    "target": "research/replay_observed/scores/EMG_EMG_alpha_11.npz",
+    "target_sha256": "3cb3fe23006029df504fcdf88f1ad8774a6f4c5a9e6314507347adeda285f11b",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EMG_EMG_alpha_110.npz",
+    "source_sha256": "9f203f7dd2192dcbac54b41fe7b1a83ff4177ffef6f87ea8a19679a4f00eb1a1",
+    "target": "research/replay_observed/scores/EMG_EMG_alpha_110.npz",
+    "target_sha256": "9f203f7dd2192dcbac54b41fe7b1a83ff4177ffef6f87ea8a19679a4f00eb1a1",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EMG_EMG_alpha_20.npz",
+    "source_sha256": "a51d4511ad7395eae9e80b49633a85cfbdeab9398a4ea3c5ce0997801fd9a432",
+    "target": "research/replay_observed/scores/EMG_EMG_alpha_20.npz",
+    "target_sha256": "a51d4511ad7395eae9e80b49633a85cfbdeab9398a4ea3c5ce0997801fd9a432",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EMG_EMG_alpha_50.npz",
+    "source_sha256": "56b1b55a8e4daac8a4d648518a3cb8f37e3ea1fafb083baeb38e55e36ec702fa",
+    "target": "research/replay_observed/scores/EMG_EMG_alpha_50.npz",
+    "target_sha256": "56b1b55a8e4daac8a4d648518a3cb8f37e3ea1fafb083baeb38e55e36ec702fa",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EMG_EMG_alpha_6.5.npz",
+    "source_sha256": "b0608f865c73dc9e3eba924ff01f1c1a4862bbab254c98c3d2d6d44432a3df54",
+    "target": "research/replay_observed/scores/EMG_EMG_alpha_6.5.npz",
+    "target_sha256": "b0608f865c73dc9e3eba924ff01f1c1a4862bbab254c98c3d2d6d44432a3df54",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EMG_EMG_beta_11.npz",
+    "source_sha256": "f5ae27d55ce778d52c16f94a67877b6171f275d8ff828bcd00b6ecf6ec6826ba",
+    "target": "research/replay_observed/scores/EMG_EMG_beta_11.npz",
+    "target_sha256": "f5ae27d55ce778d52c16f94a67877b6171f275d8ff828bcd00b6ecf6ec6826ba",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EMG_EMG_beta_110.npz",
+    "source_sha256": "4c9c2ff6994f1bf6f2c997d95919b232facf560e249ff8770ebdbb0dd98683e8",
+    "target": "research/replay_observed/scores/EMG_EMG_beta_110.npz",
+    "target_sha256": "4c9c2ff6994f1bf6f2c997d95919b232facf560e249ff8770ebdbb0dd98683e8",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EMG_EMG_beta_20.npz",
+    "source_sha256": "c44d72a847cc3cf38377773a8bd7510bf09a4deaf40e0b34f32a4958ce0ae3dc",
+    "target": "research/replay_observed/scores/EMG_EMG_beta_20.npz",
+    "target_sha256": "c44d72a847cc3cf38377773a8bd7510bf09a4deaf40e0b34f32a4958ce0ae3dc",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EMG_EMG_beta_50.npz",
+    "source_sha256": "f604083f4432c0c3b2a88bfabdf2ba784b69f44e344e277e432fed4704214d68",
+    "target": "research/replay_observed/scores/EMG_EMG_beta_50.npz",
+    "target_sha256": "f604083f4432c0c3b2a88bfabdf2ba784b69f44e344e277e432fed4704214d68",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/scores/EMG_EMG_beta_6.5.npz",
+    "source_sha256": "d3158803604579b1545074ec6b51040b3fd6f3cf34993dacd4eb115569a86682",
+    "target": "research/replay_observed/scores/EMG_EMG_beta_6.5.npz",
+    "target_sha256": "d3158803604579b1545074ec6b51040b3fd6f3cf34993dacd4eb115569a86682",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/sensitivity/EEG_EMG_alpha_11.npz",
+    "source_sha256": "a1f71ed4c36a531c31418a6b25b2a9a34418909db21016b187415fa761222010",
+    "target": "research/replay_observed/sensitivity/EEG_EMG_alpha_11.npz",
+    "target_sha256": "a1f71ed4c36a531c31418a6b25b2a9a34418909db21016b187415fa761222010",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/sensitivity/EEG_EMG_beta_11.npz",
+    "source_sha256": "6fdbe55aa1779f506c6a721273671719123df036a73d2e803fbe4b67102f1db2",
+    "target": "research/replay_observed/sensitivity/EEG_EMG_beta_11.npz",
+    "target_sha256": "6fdbe55aa1779f506c6a721273671719123df036a73d2e803fbe4b67102f1db2",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/sensitivity/EMG_EMG_alpha_11.npz",
+    "source_sha256": "9b9073a291239b1001ffd46bb30a0cfb499015cebdcc3bb8de919829ca2dc1f1",
+    "target": "research/replay_observed/sensitivity/EMG_EMG_alpha_11.npz",
+    "target_sha256": "9b9073a291239b1001ffd46bb30a0cfb499015cebdcc3bb8de919829ca2dc1f1",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  },
+  {
+    "source": "V4_EEG_EMG_PAIRED_MUSCLES_2026-12-05/sensitivity/EMG_EMG_beta_11.npz",
+    "source_sha256": "b4d99619ff8f13729731716565fe707f3447580684375bd43fb55b0e0bc2d73e",
+    "target": "research/replay_observed/sensitivity/EMG_EMG_beta_11.npz",
+    "target_sha256": "b4d99619ff8f13729731716565fe707f3447580684375bd43fb55b0e0bc2d73e",
+    "change": "none; portable saved-score replay inputs copied, not executed"
+  }
+]

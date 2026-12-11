@@ -1,0 +1,9 @@
+{
+  "target_ENBW_Hz": 1.5,
+  "gaussian_ENBW_Hz": 1.5000000000000004,
+  "gaussian_sigma_s": 0.18806319519685974,
+  "gaussian_truncation_sigma": 6,
+  "Morlet_w0_at20": 23.632718097643114,
+  "Morlet_w0_at40": 47.26543619528623,
+  "parameter_choice": "deterministic Hann ENBW, not evaluation or CAL fit"
+}

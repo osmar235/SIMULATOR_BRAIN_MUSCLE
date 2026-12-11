@@ -1,0 +1,48 @@
+{
+  "both_operating_range_accepted": true,
+  "both_max_relative_rate_difference": 0.006617339992621707,
+  "counts_both110_Holm18": {
+    "M1": {
+      "CST": {
+        "V4": 12,
+        "c216": 12,
+        "MyoGen72": 12
+      },
+      "raw5": {
+        "V4": 12,
+        "c216": 12,
+        "MyoGen72": 12
+      },
+      "rect5": {
+        "V4": 12,
+        "c216": 11,
+        "MyoGen72": 11
+      }
+    },
+    "PMRF": {
+      "CST": {
+        "V4": 12,
+        "c216": 12,
+        "MyoGen72": 12
+      },
+      "raw5": {
+        "V4": 12,
+        "c216": 12,
+        "MyoGen72": 10
+      },
+      "rect5": {
+        "V4": 0,
+        "c216": 0,
+        "MyoGen72": 0
+      }
+    }
+  },
+  "PMRF_retified_no_detections_all_profiles": true,
+  "actual_absent_corrected_rejections_110": 1,
+  "actual_absent_tests_110": 432,
+  "conditional_off_FWER_range_110": [
+    0.01953125,
+    0.05078125
+  ],
+  "no_global_validity_or_MVC_claim": true
+}

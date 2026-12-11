@@ -1,0 +1,18 @@
+{
+  "source_sha256": "0aaf110c0ce9fc36929686ac0adb6c4fd3ea855162bf98a950b834da63c55f19",
+  "source_internal_version": "3.3.0 (folder name Version3.3.1_EMGSim)",
+  "functions": [
+    "_require_pycwt",
+    "smoothwavelet",
+    "_wct_from_cwt",
+    "compute_cwt_for_coherence",
+    "coherence_from_cached_cwts",
+    "compute_wavelet_coherence"
+  ],
+  "function_bodies_AST_identical": true,
+  "target_sha256": "cf4d536b4f3894e94bbfa725dec8f01aa041ae9182d8d4d7b3b01d243f6ec0c5",
+  "paper_doi": "10.1016/j.cmpb.2026.109657",
+  "software_doi": "10.5281/zenodo.19703513",
+  "repository": "https://github.com/osmar235/EMG_Simulator_WaveletCoherence",
+  "license": "MIT; retain both bundled notices; local V4 blanket licensing remains separate"
+}

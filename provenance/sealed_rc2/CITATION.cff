@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "Local V4 release candidate. Cite the final versioned release when published and the reused EMGSim sources below; their DOIs do not identify V4."
+title: "Brain to EMG research simulator"
+type: software
+license: MIT
+version: 0.4.0rc2
+date-released: 2026-12-10
+authors:
+  - family-names: "Pinto Neto"
+    given-names: "Osmar"
+references:
+  - type: article
+    title: "A computational framework for EMG simulation and coherence-based biomarker analysis on neural crosstalk in bimanual coordination"
+    authors:
+      - family-names: "Pinto Neto"
+        given-names: "Osmar"
+      - family-names: "Pinho"
+        given-names: "Tatiana O. R."
+      - family-names: "Wang"
+        given-names: "Yiyu"
+      - family-names: "Balbinot"
+        given-names: "Gustavo"
+      - family-names: "Kennedy"
+        given-names: "Deanna M."
+    doi: 10.1016/j.cmpb.2026.109657
+    year: 2027
+    journal: "Computer Methods and Programs in Biomedicine"
+    volume: "288"
+    start: "109657"
+    notes: "Available online 25 September 2026; January 2027 issue."
+  - type: software
+    title: "EMG_Simulator_WaveletCoherence"
+    authors:
+      - family-names: "Pinto Neto"
+        given-names: "Osmar"
+    doi: 10.5281/zenodo.19703513
+    version: "v.1.0.4"
+    year: 2026

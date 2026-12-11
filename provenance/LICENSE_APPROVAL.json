@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-10",
+  "source": "explicit author confirmation in this chat",
+  "confirmation": "Confirmo, pode usar MIT para os novos componentes V4 e derivados sintéticos, mantendo os avisos existentes.",
+  "license": "MIT",
+  "new_copyright_notice": "Copyright (c) 2026 Osmar Pinto Neto",
+  "scope": [
+    "new V4 components",
+    "physical observer and synthetic kernel bank",
+    "new release adapters/documentation",
+    "synthetic derived numerical/figure assets"
+  ],
+  "existing_notices": "retained byte-identically",
+  "public_upload_authorized_or_performed_by_this_step": false
+}

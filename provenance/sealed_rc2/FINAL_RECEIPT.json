@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-10",
+  "version": "0.4.0rc2",
+  "status": "MIT_AUTHORIZED_INSTALLATION_VERIFIED",
+  "license": "MIT",
+  "scope": "new V4 components and synthetic derived assets; existing notices retained",
+  "public_upload": false,
+  "draft_version": "0.4",
+  "manifest_sha256": "8563de392289d740097c713d5e75fe929e347ca819e1e8cee5ea7d3f522b42de",
+  "source_files": 232,
+  "tests_per_final_installation": 8,
+  "installed_file_hashes_checked": 59,
+  "installed_license_notices_checked": 4,
+  "protected_original_files_unchanged": 534,
+  "new_scientific_analyses": 0,
+  "force_MVC": "experimental",
+  "replays": "provided, not executed in this revision",
+  "artifacts": {
+    "brain_emg_research-0.4.0rc2-py3-none-any.whl": {
+      "sha256": "26e45082c7d629e8828447dbad5bd8f55422bb85b3eabf6268d602a8705b5daa",
+      "bytes": 1516864
+    },
+    "brain_emg_research-0.4.0rc2.tar.gz": {
+      "sha256": "1a41398bfd0bfe6cef8375f55189eaf3e18d79b9c3f85cb15dc28e11a91345f7",
+      "bytes": 14108511
+    }
+  }
+}

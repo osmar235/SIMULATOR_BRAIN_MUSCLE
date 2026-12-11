@@ -1,0 +1,52 @@
+{
+  "native_PMRF_rect_sum_hits": [
+    0,
+    0,
+    0
+  ],
+  "native_PMRF_sum_rect_hits": [
+    12,
+    12,
+    12
+  ],
+  "common_identical_PMRF_rect_sum_hits": [
+    1,
+    0,
+    0
+  ],
+  "common_weighted_PMRF_rect_sum_hits": [
+    0,
+    0,
+    0
+  ],
+  "all_banks_PMRF_sum_rect_hits": {
+    "H": [
+      12,
+      12,
+      12
+    ],
+    "C": [
+      12,
+      12,
+      12
+    ],
+    "W": [
+      12,
+      12,
+      12
+    ]
+  },
+  "native_PMRF_raw_hits": [
+    12,
+    12,
+    10
+  ],
+  "same_saved_rasters": 144,
+  "new_neural_simulations": 0,
+  "new_nulls": 0,
+  "old_nominal_statistics_reproduced": 864,
+  "separate_family_union_conditional_FWER_range": [
+    0.056640625,
+    0.099609375
+  ]
+}
