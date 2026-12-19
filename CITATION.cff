@@ -1,12 +1,22 @@
 cff-version: 1.2.0
-message: "Cite this versioned V4 software and the reused EMGSim sources below; their DOIs do not identify V4."
-title: "Brain to EMG research simulator"
+message: "Please cite BrainEMG 1.0.0 and credit the reused software listed in the references."
+title: "BrainEMG: a brain-to-muscle simulator for EEG and surface EMG"
 type: software
+abstract: >-
+  BrainEMG links cortical and brainstem activity to motor unit discharges,
+  simulated scalp EEG and surface EMG in two ipsilateral agonists.
+  This release includes an interactive notebook and a companion archive
+  for reproducing study figures and selected analyses from saved observations.
+  Individual human data and the MyoGen solver are excluded.
+keywords:
+  - electromyography
+  - electroencephalography
+  - coherence
+  - motor units
+  - simulation
 repository-code: "https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE"
-url: "https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/releases/tag/v0.4.0rc2"
 license: MIT
-version: 0.4.0rc2
-date-released: 2026-12-10
+version: 1.0.0
 authors:
   - family-names: "Pinto Neto"
     given-names: "Osmar"

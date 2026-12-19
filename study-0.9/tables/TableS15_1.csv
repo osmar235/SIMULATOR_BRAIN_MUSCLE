@@ -1,0 +1,21 @@
+Pair,Band,Time (s),Fourier,Mean wavelet,Area
+EEG–EMG,alpha,4.5,–,–,–
+EEG–EMG,alpha,9,–,–,–
+EEG–EMG,alpha,18,–,–,–
+EEG–EMG,alpha,48,–,–,–
+EEG–EMG,alpha,108,–,–,–
+EEG–EMG,beta,4.5,–,–,–
+EEG–EMG,beta,9,–,–,–
+EEG–EMG,beta,18,5,–,–
+EEG–EMG,beta,48,Both,–,–
+EEG–EMG,beta,108,Both,–,–
+EMG–EMG,alpha,4.5,–,–,–
+EMG–EMG,alpha,9,–,–,–
+EMG–EMG,alpha,18,–,5,5
+EMG–EMG,alpha,48,5,5,Both
+EMG–EMG,alpha,108,5,5,Both
+EMG–EMG,beta,4.5,–,–,–
+EMG–EMG,beta,9,–,–,–
+EMG–EMG,beta,18,5,–,–
+EMG–EMG,beta,48,5,–,5
+EMG–EMG,beta,108,Both,–,Both

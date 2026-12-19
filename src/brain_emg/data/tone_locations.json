@@ -1,0 +1,770 @@
+{
+  "0_A_gain": [
+    6,
+    true
+  ],
+  "0_A_adapt": [
+    6,
+    true
+  ],
+  "0_B_gain": [
+    6,
+    true
+  ],
+  "0_B_adapt": [
+    6,
+    true
+  ],
+  "1_A_gain": [
+    5,
+    true
+  ],
+  "1_A_adapt": [
+    6,
+    true
+  ],
+  "1_B_gain": [
+    6,
+    true
+  ],
+  "1_B_adapt": [
+    5,
+    true
+  ],
+  "2_A_gain": [
+    6,
+    true
+  ],
+  "2_A_adapt": [
+    6,
+    true
+  ],
+  "2_B_gain": [
+    7,
+    true
+  ],
+  "2_B_adapt": [
+    7,
+    true
+  ],
+  "3_A_gain": [
+    5,
+    true
+  ],
+  "3_A_adapt": [
+    5,
+    true
+  ],
+  "3_B_gain": [
+    5,
+    true
+  ],
+  "3_B_adapt": [
+    5,
+    true
+  ],
+  "4_A_gain": [
+    7,
+    true
+  ],
+  "4_A_adapt": [
+    7,
+    true
+  ],
+  "4_B_gain": [
+    7,
+    true
+  ],
+  "4_B_adapt": [
+    7,
+    true
+  ],
+  "5_A_gain": [
+    6,
+    true
+  ],
+  "5_A_adapt": [
+    6,
+    true
+  ],
+  "5_B_gain": [
+    5,
+    true
+  ],
+  "5_B_adapt": [
+    5,
+    true
+  ],
+  "6_A_gain": [
+    7,
+    true
+  ],
+  "6_A_adapt": [
+    7,
+    true
+  ],
+  "6_B_gain": [
+    6,
+    true
+  ],
+  "6_B_adapt": [
+    6,
+    true
+  ],
+  "7_A_gain": [
+    6,
+    true
+  ],
+  "7_A_adapt": [
+    6,
+    true
+  ],
+  "7_B_gain": [
+    6,
+    true
+  ],
+  "7_B_adapt": [
+    6,
+    true
+  ],
+  "8_A_gain": [
+    7,
+    true
+  ],
+  "8_A_adapt": [
+    7,
+    true
+  ],
+  "8_B_gain": [
+    6,
+    true
+  ],
+  "8_B_adapt": [
+    6,
+    true
+  ],
+  "9_A_gain": [
+    5,
+    true
+  ],
+  "9_A_adapt": [
+    5,
+    true
+  ],
+  "9_B_gain": [
+    6,
+    true
+  ],
+  "9_B_adapt": [
+    6,
+    true
+  ],
+  "10_A_gain": [
+    6,
+    true
+  ],
+  "10_A_adapt": [
+    6,
+    true
+  ],
+  "10_B_gain": [
+    7,
+    true
+  ],
+  "10_B_adapt": [
+    7,
+    true
+  ],
+  "11_A_gain": [
+    5,
+    true
+  ],
+  "11_A_adapt": [
+    5,
+    true
+  ],
+  "11_B_gain": [
+    6,
+    true
+  ],
+  "11_B_adapt": [
+    6,
+    true
+  ],
+  "12_A_gain": [
+    7,
+    true
+  ],
+  "12_A_adapt": [
+    7,
+    true
+  ],
+  "12_B_gain": [
+    6,
+    true
+  ],
+  "12_B_adapt": [
+    6,
+    true
+  ],
+  "13_A_gain": [
+    5,
+    true
+  ],
+  "13_A_adapt": [
+    5,
+    true
+  ],
+  "13_B_gain": [
+    5,
+    true
+  ],
+  "13_B_adapt": [
+    5,
+    true
+  ],
+  "14_A_gain": [
+    6,
+    true
+  ],
+  "14_A_adapt": [
+    6,
+    true
+  ],
+  "14_B_gain": [
+    7,
+    true
+  ],
+  "14_B_adapt": [
+    7,
+    true
+  ],
+  "15_A_gain": [
+    5,
+    true
+  ],
+  "15_A_adapt": [
+    5,
+    true
+  ],
+  "15_B_gain": [
+    5,
+    true
+  ],
+  "15_B_adapt": [
+    5,
+    true
+  ],
+  "16_A_gain": [
+    7,
+    true
+  ],
+  "16_A_adapt": [
+    7,
+    true
+  ],
+  "16_B_gain": [
+    6,
+    true
+  ],
+  "16_B_adapt": [
+    6,
+    true
+  ],
+  "17_A_gain": [
+    5,
+    true
+  ],
+  "17_A_adapt": [
+    5,
+    true
+  ],
+  "17_B_gain": [
+    5,
+    true
+  ],
+  "17_B_adapt": [
+    5,
+    true
+  ],
+  "18_A_gain": [
+    6,
+    true
+  ],
+  "18_A_adapt": [
+    6,
+    true
+  ],
+  "18_B_gain": [
+    7,
+    true
+  ],
+  "18_B_adapt": [
+    7,
+    true
+  ],
+  "19_A_gain": [
+    5,
+    true
+  ],
+  "19_A_adapt": [
+    5,
+    true
+  ],
+  "19_B_gain": [
+    6,
+    true
+  ],
+  "19_B_adapt": [
+    6,
+    true
+  ],
+  "20_A_gain": [
+    7,
+    true
+  ],
+  "20_A_adapt": [
+    7,
+    true
+  ],
+  "20_B_gain": [
+    6,
+    true
+  ],
+  "20_B_adapt": [
+    6,
+    true
+  ],
+  "21_A_gain": [
+    5,
+    true
+  ],
+  "21_A_adapt": [
+    5,
+    true
+  ],
+  "21_B_gain": [
+    6,
+    true
+  ],
+  "21_B_adapt": [
+    6,
+    true
+  ],
+  "22_A_gain": [
+    7,
+    true
+  ],
+  "22_A_adapt": [
+    7,
+    true
+  ],
+  "22_B_gain": [
+    7,
+    true
+  ],
+  "22_B_adapt": [
+    7,
+    true
+  ],
+  "23_A_gain": [
+    6,
+    true
+  ],
+  "23_A_adapt": [
+    6,
+    true
+  ],
+  "23_B_gain": [
+    5,
+    true
+  ],
+  "23_B_adapt": [
+    5,
+    true
+  ],
+  "24_A_gain": [
+    6,
+    true
+  ],
+  "24_A_adapt": [
+    6,
+    true
+  ],
+  "24_B_gain": [
+    6,
+    true
+  ],
+  "24_B_adapt": [
+    6,
+    true
+  ],
+  "25_A_gain": [
+    5,
+    true
+  ],
+  "25_A_adapt": [
+    5,
+    true
+  ],
+  "25_B_gain": [
+    5,
+    true
+  ],
+  "25_B_adapt": [
+    5,
+    true
+  ],
+  "26_A_gain": [
+    6,
+    true
+  ],
+  "26_A_adapt": [
+    6,
+    true
+  ],
+  "26_B_gain": [
+    7,
+    true
+  ],
+  "26_B_adapt": [
+    6,
+    true
+  ],
+  "27_A_gain": [
+    6,
+    true
+  ],
+  "27_A_adapt": [
+    6,
+    true
+  ],
+  "27_B_gain": [
+    5,
+    true
+  ],
+  "27_B_adapt": [
+    5,
+    true
+  ],
+  "28_A_gain": [
+    6,
+    true
+  ],
+  "28_A_adapt": [
+    6,
+    true
+  ],
+  "28_B_gain": [
+    7,
+    true
+  ],
+  "28_B_adapt": [
+    7,
+    true
+  ],
+  "29_A_gain": [
+    5,
+    true
+  ],
+  "29_A_adapt": [
+    5,
+    true
+  ],
+  "29_B_gain": [
+    5,
+    true
+  ],
+  "29_B_adapt": [
+    5,
+    true
+  ],
+  "30_A_gain": [
+    6,
+    true
+  ],
+  "30_A_adapt": [
+    6,
+    true
+  ],
+  "30_B_gain": [
+    7,
+    true
+  ],
+  "30_B_adapt": [
+    7,
+    true
+  ],
+  "31_A_gain": [
+    6,
+    true
+  ],
+  "31_A_adapt": [
+    6,
+    true
+  ],
+  "31_B_gain": [
+    6,
+    true
+  ],
+  "31_B_adapt": [
+    6,
+    true
+  ],
+  "32_A_gain": [
+    7,
+    true
+  ],
+  "32_A_adapt": [
+    7,
+    true
+  ],
+  "32_B_gain": [
+    6,
+    true
+  ],
+  "32_B_adapt": [
+    6,
+    true
+  ],
+  "33_A_gain": [
+    6,
+    true
+  ],
+  "33_A_adapt": [
+    6,
+    true
+  ],
+  "33_B_gain": [
+    5,
+    true
+  ],
+  "33_B_adapt": [
+    5,
+    true
+  ],
+  "34_A_gain": [
+    6,
+    true
+  ],
+  "34_A_adapt": [
+    6,
+    true
+  ],
+  "34_B_gain": [
+    7,
+    true
+  ],
+  "34_B_adapt": [
+    7,
+    true
+  ],
+  "35_A_gain": [
+    6,
+    true
+  ],
+  "35_A_adapt": [
+    6,
+    true
+  ],
+  "35_B_gain": [
+    5,
+    true
+  ],
+  "35_B_adapt": [
+    5,
+    true
+  ],
+  "36_A_gain": [
+    7,
+    true
+  ],
+  "36_A_adapt": [
+    7,
+    true
+  ],
+  "36_B_gain": [
+    6,
+    true
+  ],
+  "36_B_adapt": [
+    6,
+    true
+  ],
+  "37_A_gain": [
+    5,
+    true
+  ],
+  "37_A_adapt": [
+    5,
+    true
+  ],
+  "37_B_gain": [
+    5,
+    true
+  ],
+  "37_B_adapt": [
+    5,
+    true
+  ],
+  "38_A_gain": [
+    7,
+    true
+  ],
+  "38_A_adapt": [
+    7,
+    true
+  ],
+  "38_B_gain": [
+    6,
+    true
+  ],
+  "38_B_adapt": [
+    6,
+    true
+  ],
+  "39_A_gain": [
+    5,
+    true
+  ],
+  "39_A_adapt": [
+    5,
+    true
+  ],
+  "39_B_gain": [
+    6,
+    true
+  ],
+  "39_B_adapt": [
+    6,
+    true
+  ],
+  "40_A_gain": [
+    7,
+    true
+  ],
+  "40_A_adapt": [
+    7,
+    true
+  ],
+  "40_B_gain": [
+    7,
+    true
+  ],
+  "40_B_adapt": [
+    7,
+    true
+  ],
+  "41_A_gain": [
+    6,
+    true
+  ],
+  "41_A_adapt": [
+    6,
+    true
+  ],
+  "41_B_gain": [
+    6,
+    true
+  ],
+  "41_B_adapt": [
+    6,
+    true
+  ],
+  "42_A_gain": [
+    6,
+    true
+  ],
+  "42_A_adapt": [
+    6,
+    true
+  ],
+  "42_B_gain": [
+    7,
+    true
+  ],
+  "42_B_adapt": [
+    7,
+    true
+  ],
+  "43_A_gain": [
+    6,
+    true
+  ],
+  "43_A_adapt": [
+    6,
+    true
+  ],
+  "43_B_gain": [
+    5,
+    true
+  ],
+  "43_B_adapt": [
+    5,
+    true
+  ],
+  "44_A_gain": [
+    6,
+    true
+  ],
+  "44_A_adapt": [
+    6,
+    true
+  ],
+  "44_B_gain": [
+    6,
+    true
+  ],
+  "44_B_adapt": [
+    6,
+    true
+  ],
+  "45_A_gain": [
+    5,
+    true
+  ],
+  "45_A_adapt": [
+    5,
+    true
+  ],
+  "45_B_gain": [
+    6,
+    true
+  ],
+  "45_B_adapt": [
+    6,
+    true
+  ],
+  "46_A_gain": [
+    6,
+    true
+  ],
+  "46_A_adapt": [
+    6,
+    true
+  ],
+  "46_B_gain": [
+    6,
+    true
+  ],
+  "46_B_adapt": [
+    6,
+    true
+  ],
+  "47_A_gain": [
+    5,
+    true
+  ],
+  "47_A_adapt": [
+    5,
+    true
+  ],
+  "47_B_gain": [
+    6,
+    true
+  ],
+  "47_B_adapt": [
+    6,
+    true
+  ]
+}

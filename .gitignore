@@ -7,5 +7,26 @@ __pycache__/
 build/
 dist/
 outputs/
+first_recording/
+first_recording_*/
+example.npz
+example.json
+demo.npz
 .pytest_cache/
 .DS_Store
+.ipynb_checkpoints/
+BrainEMG_seed*.zip
+*.whl
+BrainEMG_Notebook_*.zip
+
+# Never track private inputs or replay outputs
+local_only/
+private/
+local-run/
+figure-run/
+polarity-run/
+shapley-run/
+**/source/people.csv
+**/source/joint.csv
+**/source/matched.csv
+**/inputs/EEG.csv

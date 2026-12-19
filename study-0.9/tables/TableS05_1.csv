@@ -1,0 +1,4 @@
+Parameter set,Before matching,After matching,After matching minus MyoGen (95% interval)
+Noise gain,−0.0361,−0.0108,−0.0031 (−0.0272 to 0.0210)
+Threshold adaptation,−0.0415,−0.0082,−0.0004 (−0.0243 to 0.0234)
+Adapted MyoGen,−0.0078,−0.0078,Reference

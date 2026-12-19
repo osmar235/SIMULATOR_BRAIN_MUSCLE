@@ -1,0 +1,10 @@
+EEG condition,Estimate (s),Lower 95% limit (s)
+Projected source alone,60,120
++5 dB,60,120
+0 dB,120,180
+−5 dB,180,240
+Calibrated mixture,300,NR
+−10 dB,NR,NR
+−15 dB,NR,NR
+−20 dB,NR,NR
+Background alone,NR,NR

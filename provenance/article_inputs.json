@@ -1,0 +1,25 @@
+{
+  "manuscript": "0.7",
+  "synthetic": {
+    "article_archived_tests.csv": {
+      "source": "archived_tests.csv",
+      "sha256": "aed9415b570fcf86c0bff4cba05a9c49eb65397fa12d86d3d13e358100fa5391"
+    },
+    "article_direction.csv": {
+      "source": "direction.csv",
+      "sha256": "e6ca0a4e595c4d3c01cf6f222dafa33097a24aedb55166942b14604337d813d7"
+    },
+    "article_processing_summary.csv": {
+      "source": "processing_summary.csv",
+      "sha256": "5cf735d7b8906064f2c355ce78a9eb96bb2a4a4a11403d16dcd5156ab9e36183"
+    },
+    "article_sources.csv": {
+      "source": "sources.csv",
+      "sha256": "810ccff49d565c2aa8144631c7b6c78de9f789d47b36b41c1fa7d009f370225b"
+    },
+    "article_trials.csv": {
+      "source": "trials.csv",
+      "sha256": "ae089acb6cc4bf68d9c9bdc4632de826934ea8cf2bf0ee5c837131ad28538ddd"
+    }
+  }
+}

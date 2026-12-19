@@ -1,0 +1,4 @@
+# Preserve byte-level verification across checkout platforms.
+* -text
+*.png binary
+*.npz binary

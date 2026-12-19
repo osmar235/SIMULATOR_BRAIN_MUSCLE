@@ -4,15 +4,16 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "brain-emg-research"
-version = "0.4.0rc2"
-description = "Frozen brain-to-EMG research simulator and archived evidence aligned with manuscript v0.4"
+version = "1.0.0"
+description = "Brain-to-muscle research simulator for scalp EEG and paired surface EMG"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = ["numpy>=2.0,<3", "scipy>=1.14,<2", "numba>=0.61,<1"]
 license = {file = "LICENSE"}
-classifiers = ["Development Status :: 3 - Alpha", "License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering"]
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering"]
 
 [project.optional-dependencies]
+plot = ["matplotlib>=3.9,<4"]
 wavelet = ["pycwt==0.5.0b0"]
 
 [project.scripts]
@@ -22,7 +23,7 @@ brain-emg = "brain_emg.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-brain_emg = ["data/*.npz", "data/*.json", "data/evidence/*"]
+brain_emg = ["data/*.npz", "data/article_*.csv", "data/*.json", "data/evidence/*"]
 
 [tool.setuptools]
 license-files = ["LICENSE", "LICENSE_STATUS.md", "licenses/*.txt"]

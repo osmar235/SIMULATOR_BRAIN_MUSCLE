@@ -1,0 +1,11 @@
+Quantity,BrainEMG,Equal,Fixed
+Pooled discharge coherence,0.975,0.975,0.975
+Central EMG coherence,0.200,0.197,0.185
+"Central, signs aligned",0.962,0.960,0.961
+Outer EMG coherence,0.952,0.953,0.959
+Central polarity contribution,−0.779,−0.777,−0.789
+Outer polarity contribution,−0.016,−0.015,−0.010
+"Central, input withheld, polarity",−0.003,−0.003,−0.003
+"Polarity, outer minus center",0.763,0.762,0.780
+10th percentile of difference,0.553,0.603,0.639
+90th percentile of difference,0.900,0.889,0.905

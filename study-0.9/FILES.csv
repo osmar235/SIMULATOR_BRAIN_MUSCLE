@@ -1,0 +1,104 @@
+path,bytes,sha256,csv_rows,columns_or_arrays
+alpha/bank00000.npz,13664537,44fd287da49e708d4f8857dc1f8c23cece109bfadf2f5efd0123c4fee135cc79,,"H (1024, 72, 12) complex128"
+alpha/bank01024.npz,13666494,af710aa844e76a3eeee86cabf5a9c3bc26d83d06546195c8c77ba5c3a762cc36,,"H (1024, 72, 12) complex128"
+alpha/bank02048.npz,13670706,6b6898841af4ede8d86bee38224b47a3727308c7ece40be0fca93b4cdf8e26e5,,"H (1024, 72, 12) complex128"
+alpha/bank03072.npz,13667641,4b1e7a1b71e454c67305fae0437b93ef431cbaaf10bd8ed393b43475fe374930,,"H (1024, 72, 12) complex128"
+alpha/bank04096.npz,13662481,f9d33d6ab9a25a0e82261918a780d6328395d5805813e49d87c1e0ec4a4f6051,,"H (1024, 72, 12) complex128"
+alpha/bank05120.npz,13671264,dbd1d93904fad18cbb9e41cca8396c7f55de049315d2c71f99fe9f498e33645c,,"H (1024, 72, 12) complex128"
+alpha/bank06144.npz,13664310,fbd9e33fb694105d514b808ccf5db746b8430dc74bc1ed2f649e2a0ad6829fd6,,"H (1024, 72, 12) complex128"
+alpha/bank07168.npz,2363736,164f7419e21010c59b4896225a1f599991fae849b8cf97b273066d2e669c6af3,,"H (177, 72, 12) complex128"
+alpha/decompose.py,7018,eb53d3c222566e2377962751219c2c833d37d380529e96c3546d8e9f18699104,,
+alpha/index.csv,149625,b8e7f003810809fb7591d6176cf50e15c0da23452ee52a61cdc3b08020ee46b1,7345,study | model | anatomy | gap | offset
+alpha/pair01.npz,965647,f49919f37c70ac2b734dad5bcbfbee2ba448e3554a576749b5b43ee5731c3514,,"A_events (2, 128262) int32 | B_events (2, 128172) int32 | reference (60000,) float32"
+alpha/pair02.npz,966216,00068d4789706362cc069d7f464fe9cb80d6988bd0cc9c8bade9adf08c87c352,,"A_events (2, 128258) int32 | B_events (2, 128162) int32 | reference (60000,) float32"
+alpha/pair03.npz,966223,1b59184486af3b1fd3d2b9813ec7d260fef0c2cd0543752b50e49a2641ea26c5,,"A_events (2, 128281) int32 | B_events (2, 128192) int32 | reference (60000,) float32"
+alpha/pair04.npz,965902,1035ee788cd4cc130d3d8653fde08af326372712936862b74d49e832c05cb0cb,,"A_events (2, 128254) int32 | B_events (2, 128164) int32 | reference (60000,) float32"
+alpha/pair05.npz,965730,ef5a4d81d442288ceb2c91252338f2287f547a8bf824aa5774ed6b33e9ae1056,,"A_events (2, 128246) int32 | B_events (2, 128154) int32 | reference (60000,) float32"
+alpha/pair06.npz,966094,d613f55baa30afecb5fc60919ed1c132eab3b3252cf3637cca41338b00715a1f,,"A_events (2, 128265) int32 | B_events (2, 128167) int32 | reference (60000,) float32"
+alpha/pair07.npz,965690,70bc825686cb288fde6e3ef2848d1681ab15c415714f9fe08949ea50a1742e89,,"A_events (2, 128260) int32 | B_events (2, 128161) int32 | reference (60000,) float32"
+alpha/pair08.npz,965886,b950dba85c94d12d55aceab981544789b3b3650d08216d155aeb8a9029576f48,,"A_events (2, 128265) int32 | B_events (2, 128178) int32 | reference (60000,) float32"
+alpha/pair09.npz,966033,c6775bcb748e820c1b015f2a0be0d347c18b05cccd4b5571fa8d698bdec77515,,"A_events (2, 128263) int32 | B_events (2, 128164) int32 | reference (60000,) float32"
+alpha/pair10.npz,966231,a9800c21eb3ce163af4a01dc51b5a2da0792f30ba67591a89c385012015503ca,,"A_events (2, 128256) int32 | B_events (2, 128162) int32 | reference (60000,) float32"
+alpha/pair11.npz,965951,75a0eca97ed09d1ef97a6902d513cd00aa96572974d8e0036482c4ba13f3de7a,,"A_events (2, 128273) int32 | B_events (2, 128174) int32 | reference (60000,) float32"
+alpha/pair12.npz,966242,20ffe8d2ebae6647403084e73581011da18ccf3b7a27ac3067eb599396c0e124,,"A_events (2, 128262) int32 | B_events (2, 128173) int32 | reference (60000,) float32"
+alpha/pair13.npz,965425,ebcf80102844736bb6a0604d473b1ee80288ff42c032072943eba8b04c67031a,,"A_events (2, 128260) int32 | B_events (2, 128169) int32 | reference (60000,) float32"
+alpha/pair14.npz,966395,ffd0f03f249dbc5dc8b13f887d478b7367516f735874b55156480f3a3555bdd2,,"A_events (2, 128265) int32 | B_events (2, 128168) int32 | reference (60000,) float32"
+alpha/pair15.npz,966164,2ae77dd37a63afa50fbc27b1f5dcb005b1a91f58cf0ad6aa91fc9d26c9a4894e,,"A_events (2, 128260) int32 | B_events (2, 128174) int32 | reference (60000,) float32"
+alpha/pair16.npz,966062,0b405f0c9dd3df922cd3641d0b8fc1cd78b2824344e5f14692e62f20aa9e9f11,,"A_events (2, 128267) int32 | B_events (2, 128164) int32 | reference (60000,) float32"
+alpha/pair17.npz,965877,c06ebb9162dce033045547ac738a2356818feb0af23ad1d004de587741061685,,"A_events (2, 128246) int32 | B_events (2, 128168) int32 | reference (60000,) float32"
+alpha/pair18.npz,965939,872d51c92ecce290dc7f25efd2ea77eb89939a05660ef9742f8621d73cbacb70,,"A_events (2, 128262) int32 | B_events (2, 128168) int32 | reference (60000,) float32"
+alpha/pair19.npz,965989,8236d31f0b6dbc2fd8fafe268b5ee75964c44a8e48a4ae82d7c3906592242bcd,,"A_events (2, 128252) int32 | B_events (2, 128160) int32 | reference (60000,) float32"
+alpha/pair20.npz,966211,30c274db964f3c260f3f0d9979f54e7539909f210e1a987818563f5272f8abb2,,"A_events (2, 128263) int32 | B_events (2, 128168) int32 | reference (60000,) float32"
+alpha/pair21.npz,966467,e9c692bbf1da459a03ed57bbdb13f46c886339760749bbcb5852bfe7e03e5f95,,"A_events (2, 128262) int32 | B_events (2, 128176) int32 | reference (60000,) float32"
+alpha/pair22.npz,966298,492b2d5e29ccca900140a6ed3be57c2f0b12a78531d800b8ed4a7ee4e117f18d,,"A_events (2, 128258) int32 | B_events (2, 128167) int32 | reference (60000,) float32"
+alpha/pair23.npz,966253,ceec879770059289dc8fc5634b90c6b27714d6926ed983994d86c0e99c1b3722,,"A_events (2, 128252) int32 | B_events (2, 128171) int32 | reference (60000,) float32"
+alpha/pair24.npz,966016,21723feeb3afa42a0cd421db339f74edaabfc5b087273b757a2a077bd6c5488e,,"A_events (2, 128260) int32 | B_events (2, 128172) int32 | reference (60000,) float32"
+alpha/polarity.py,3292,c3b64afa9102f35733de0cc086241f26cebfc5a77bbc45a621579e9401062a08,,
+alpha/responses.npy,44480,fb5365f90dc1056e793961884dbc25e225904509c8432e445530445b3d58e7d3,,
+alpha/summaries.py,2125,7d65441bb109ffb8a0f0682c5ce9f07463b8bd57dfba3eaa9a7e46c0f6374f28,,
+audit.py,3794,e94f9a57167a7a1a430c63457f76bfecbec16f43223ebcbc45cb65e09c5d1b8e,,
+INDEX.csv,11162,69e8e0a45d383d27647385961115ed082fcdd009e8e73f4de95482a0b349f081,51,figure | title | panels | renderer | input_or_check | observation | access | sha256
+inputs/archived_tests.csv,256761,aed9415b570fcf86c0bff4cba05a9c49eb65397fa12d86d3d13e358100fa5391,1152,arm | band | effective_s | readout | kind | method_or_comparison | condition | alternative | estimable | scope | n_seeds | mean | ci025 | ci975 | p_exact | p_Holm1152 | reject | family
+inputs/by_seed.csv,5719588,d36192b90b35480d5babc6799a45b916696efff5b93aefcae25e0cc36ba34ccc,23400,pair | scope | stim | seconds | emg | method | seed | set | base | loss25 | loss5 | sham | D25 | D5 | D25_other | D5_other | D0
+inputs/contrast.csv,39459,6173bb4bac6680e695a201e847fdc51aaad6d2f92eb2a3ea8e5d304e6ea6906f,111,study | model | gap | arm | MSC_polarity | MSC_total | MSC_alt | MSC_flip | D_common | D_polarity | MSC_weight | MSC_residual | MSC_polarity_positive | MSC_polarity_10 | MSC_polarity_90 | MSC_alt_positive | MSC_alt_10 | MSC_alt_90 | MSC_total_positive | MSC_total_10 | MSC_total_90 | MSC_flip_positive | MSC_flip_10 | MSC_flip_90
+inputs/direction.csv,2016128,e6ca0a4e595c4d3c01cf6f222dafa33097a24aedb55166942b14604337d813d7,11700,pair | scope | stim | seconds | emg | method | loss_pct | noise | subset | n | down | up | neutral | down_low | down_high | up_low | up_high | mean | median | median_abs
+inputs/discharge.csv,1329,d5cd2bb559d31d125ebd2152910ab0aea32b1c791b10fdfefba939b488c11b24,8,study | source_key | primary | seconds | n_labels | count_unit | baseline_joint | c216_joint | relative_joint_reduction | CI95_low | CI95_high | improved | worsened
+inputs/endpoint_by_anatomy.csv,37797,74d7470673334baf7bf3c346766e8bb5cd39cbdda42fee7d14c78ef37f26ee52,432,model | arm | idx | G0 | G12 | delta | reversal | strict
+inputs/event_by_root.csv,1617434,9c95374a70b87ae668907d98aaf7873c0cf5300b5545fd0827f728864634edc6,15840,duration | trials | method | dose | cut | root | alarm | loss | opposite | tie | oriented_change | correct | wrong | abstain
+inputs/event_contrasts.csv,1428,869581adae735495d30b941102d16f007efa8da3098381fa35da600881e66ed1,10,duration | method | difference | low | high | t | p | n_lower | n_higher | holm
+inputs/event_seeds.csv,26781,557413353c9a4fb8acc084dab1e9019366b900bf0ca2e5f2dddefc5643638a64,1200,root | j | seed
+inputs/grouped.csv,431284,6c4a1b346c2e1840e6deee0af7cc5be5ae8c4c210f1aed8935ecf5c78388c3c2,462,study | model | gap | offset | arm | different_units | minority | D_common | D_weight | D_polarity | D_residual | D_population | D_observer | D_aligned | D_total | D_order_min | D_order_max | D_alt | D_flip | D_worst_order_seed | MSC_common | MSC_weight | MSC_polarity | MSC_residual | MSC_population | MSC_observer | MSC_aligned | MSC_total | MSC_order_min | MSC_order_max | MSC_alt | MSC_flip | MSC_worst_order_seed | negative | consistent | strict | largest | alt_negative | power | nonzero | alt_disagree | alt_diff | flip_pos | flip_dom | MSC_polarity10 | MSC_polarity50 | MSC_polarity90 | MSC_total10 | MSC_total50 | MSC_total90 | MSC_flip10 | MSC_flip50 | MSC_flip90 | D_polarity10 | D_polarity50 | D_polarity90 | D_common10 | D_common50 | D_common90 | MSC_alt10 | MSC_alt50 | MSC_alt90
+inputs/polarity/comparison.csv,16680,6e20e48e63098af7363a3defa7a5d83755447b29d8fd64b4e00ad4d4b5bb3886,48,seed | pair | arm | reference_D | reference_aligned_D | reference_gain | reference_MSC | reference_aligned_MSC | reference_delta | brainemg_D | brainemg_aligned_D | brainemg_gain | brainemg_MSC | brainemg_aligned_MSC | brainemg_delta | difference_D | difference_aligned_D | difference_gain | difference_MSC | difference_aligned_MSC | difference_delta
+inputs/polarity/spectra.csv,255062,f08a88a2551d39861e0af20c6599e0df0bd62c7bbe136c853e6eccc2efe7d7da,4944,seed | arm | Hz | native | oriented
+inputs/processing.csv,22690,6174072e66f811c54180d75b78139d2c6cc0d9c7f872071be0daa5fcc57d33eb,240,seed | arm | representation | control | MSC | EEG_band_MSC | analytic | rms
+inputs/processing_seeds.csv,608,2356c1603778a7316d26d56391097bbc8a8b895bfd1686d92702cbd14178114b,30,seeds | donors
+inputs/sources.csv,425686,810ccff49d565c2aa8144631c7b6c78de9f789d47b36b41c1fa7d009f370225b,3456,seed | model | condition | bank | source | present | readout | N | MSC | null_mean | excess | p_nominal | p_Holm24
+inputs/sum.npz,7980,df30f20cff2fc111a4a6ddb88479db7fa0e3d888cfe5cbc6e1aa04baf9366215,,"interference (300,) float64 | rectified (300,) float64 | individual (300,) float64"
+inputs/traces.npz,108653,1e7d571e9eb12b1c88b39381e457d8486f4ac61391e2c280e0c8817da79123c1,,"M1 (2000,) float64 | PMRF (2000,) float64 | source (1000,) float64 | EEG (1000,) float64 | spikes (72, 10000) uint8 | A (1000,) float64 | Ar (1000,) float64 | B (1000,) float64 | Br (1000,) float64 | e_beta (1000,) float64 | analytic (1000,) float64 | rms (1000,) float64"
+inputs/trials.csv,147134,ae089acb6cc4bf68d9c9bdc4632de826934ea8cf2bf0ee5c837131ad28538ddd,560,duration | trials | method | dose | cut | loss | opposite | tie | oriented_change | correct | wrong | abstain | alarm | loss_low | loss_high | correct_low | correct_high | wrong_low | wrong_high | alarm_low | alarm_high | abstain_low | abstain_high
+pixels.json,1977,4f98cd52c3ca05f4ca9589ac6383701935c5352a0cfe49ec7965d45d162d2af1,,
+README.md,3960,a48b9210cefdf2a2968c2721e689cd32e38ce63bca97867b4fb4c5956d6688cb,,
+replay.py,2041,ca53c85f9ee992fa72cebc06fbddfadeefb06a683b5e818a3c3e07eaeac22f91,,
+requirements.txt,75,03d6d785a1278a3aead0872a0545c89d003c23d7a2d002d0fbab0cb7d2044cbf,,
+scripts/art.py,9809,9d997fc88d3a213d3ce3790ed7ef60dec52c822f5c19c091197e708ec077e0be,,
+scripts/evaluation.py,4083,676bf578385c4cfae634238330d78ee22d24c1b1884aad8fb90c485f93625583,,
+scripts/other.py,2104,aa974d17f0a59528c1ae1f86f7dbbdc3c108f496f5e0125623659e3c7ca07dd3,,
+scripts/panels.py,6838,2bced1c1d13e2f219f16e4af6255fcb6a7ff9c69879600aef4bc6b183786ab13,,
+scripts/panels_1.py,4204,415344128f85ff3aec09929e92fd8e4c4c699379da4a9e28942ac3d5f2c40ae3,,
+scripts/panels_2.py,3850,d5f71e7973f0a6fbdcb21f001f908686d3841631405be1a65cc0e136b6061c02,,
+scripts/plots.py,11184,d0d3a4657d30264684611ab52f63b5aab9bc63ebedf265cc72fae35c313170fa,,
+scripts/polarity.py,3249,99ca5ab4d007c21243ef1df46904d6be805dc5f3978c089ffad5bbd18825c5f3,,
+scripts/shapley_plots.py,6801,153de991a7cc3475e215adf8f8fd7247702d46cb9b4d26b22985debb559f391b,,
+scripts/summation.py,2043,eed90e6affc9fa6c73c4dd17f19384a989428bc35943d8a9ec0ae5ed5399b564,,
+source/cross_summary.csv,1871,fdba30729ba2ee305ca3862d852dd102d3c411fcb5a6d3679a37493d9b5c2949,32,center | span | model | sec | rho | mean | flip
+source/example.npz,1111838,5799f51fd32d9e3f0d8fb15fde32468e45cad61ef28b6ecc85d34d1ea058f5d5,,"original_3 (1500,) float64 | h_original_3 (72, 300) float64 | original_6 (1500,) float64 | h_original_6 (72, 300) float64 | matched_3 (1500,) float64 | h_matched_3 (72, 300) float64 | matched_6 (1500,) float64 | h_matched_6 (72, 300) float64 | fixed_3 (1500,) float64 | h_fixed_3 (72, 300) float64 | fixed_6 (1500,) float64 | h_fixed_6 (72, 300) float64"
+source/human_summary.csv,2188,f7df3483b8abc950d3d5edc5346f73b655c896c687dc8006bcab03d001feb8df,24,source | method | rep | span | band | metric | D_n | D_mean | D_lo | D_hi
+source/joint_model.csv,9631,afa0c76f9403826667b9bccba114e2737de298421d22bbabbe7236e4067696ce,192,sec | model | span | Ad | D
+source/model_summary.csv,452974,a12d025751489d80bfb884a1b4365d20fb37c488b9f26448ee035635f3771b09,384,model | center | hz | sec | link | span | metric | flip | reverse | D_n | D_mean | D_lo | D_hi | D_median | D_pos | D_omin | D_omax | cG_n | cG_mean | cG_lo | cG_hi | cG_median | cG_pos | cG_omin | cG_omax | fG_n | fG_mean | fG_lo | fG_hi | fG_median | fG_pos | fG_omin | fG_omax | DI_n | DI_mean | DI_lo | DI_hi | DI_median | DI_pos | DI_omin | DI_omax | DR_n | DR_mean | DR_lo | DR_hi | DR_median | DR_pos | DR_omin | DR_omax | cI_n | cI_mean | cI_lo | cI_hi | cI_median | cI_pos | cI_omin | cI_omax | fI_n | fI_mean | fI_lo | fI_hi | fI_median | fI_pos | fI_omin | fI_omax | cR_n | cR_mean | cR_lo | cR_hi | cR_median | cR_pos | cR_omin | cR_omax | fR_n | fR_mean | fR_lo | fR_hi | fR_median | fR_pos | fR_omin | fR_omax
+source/p22_curves.csv,11265,4c2cdd799f66584a49ac322415b725831d095e3d7172a97dec54bf4f3017661b,36,model | arm | mm | G | G_lo | G_hi | I | I_lo | I_hi | R | R_lo | R_hi | cancel | cancel_lo | cancel_hi | align | align_lo | align_hi
+source/p22_long_gate.csv,92624,a63c7685e8f835765369a65c61cfe52f7af0cfb4de0a8611687bd2d21536bc5b,162,distance | sec | model | condition | I | I_lo | I_hi | R | R_lo | R_hi | choice | choice_lo | choice_hi | gainI | gainI_lo | gainI_hi | gainR | gainR_lo | gainR_hi | swap | swap_lo | swap_hi | prevalence | prevalence_lo | prevalence_hi | repR | repR_lo | repR_hi | repI | repI_lo | repI_hi | gainI_lo_ctrl | gainR_lo_ctrl | pass_both_ctrl
+source/p9_main.csv,5586,d188ae6628e257703c9f681c0afd3020570be1f679242153ae28b0d947c26252,24,group | family | contrast | effect | lo | hi | sd | critical | n | positive | negative | min | p10 | median | p90 | max
+source/pinch_summary.csv,4016,1c994994e3eb58a3572a8e9556f973982edd816b12df6b784a9fce6b48c225f8,42,pair | measure | band | metric | trials | n | mean | lo | hi
+source/rank_counts.csv,68,cdf44c7758824ce1f30fe3a5c7033040c842f8db698682cc8eb5726366226ea6,4,offset_mm | changes | pairs
+source/sides.csv,1665,7084291d27c7c42f74773786432f533684e53e9313dc910e2215eb13dc49ca3a,10,metric | n | center | far | delta | lo | hi | pos | flip | opp | loo_lo | loo_hi
+source/summary.csv,491062,8950d97390eac847b0d2851955c7a48deabf2c61ebd0c32fa9a3c80d686859f4,576,window | arm | dist | level | sec | any_R | any_I | boot_R | flip | flip_lo | flip_hi | rect | rect_lo | rect_hi | rr | rr_lo | rr_hi | ii | ii_lo | ii_hi | mae | mae_lo | mae_hi | G | G_lo | G_hi | I | I_lo | I_hi | R | R_lo | R_hi | vs_clean | vs_clean_lo | vs_clean_hi | observer_only | observer_only_lo | observer_only_hi | observer_rect | observer_rect_lo | observer_rect_hi | observer_joint | observer_joint_lo | observer_joint_hi | excess_R | excess_R_lo | excess_R_hi | balance | balance_lo | balance_hi | excess_agreement | excess_agreement_lo | excess_agreement_hi
+SOURCES.md,4700,b2c2387b6604ceee06762ab7d9611e5d595ade58c6852cafcf8ff33638a9514f,,
+tables/INDEX.csv,2528,194d630102261014ef2a25eaa49c67aa0fa135ab3a888d969e806fce1fcb2dd6,18,table | block | title | file | rows | sha256
+tables/TableS01_1.csv,182,f1ce2a41c1e964cafe0ef42e799ae2ef83cbc64145cab8f0c2b1b603db76c3eb,4,Offset | Records with $R>I$ | Pairs changing rank | Repeat of $R>I$
+tables/TableS02_1.csv,241,8d69b9e148ae70b6ab357662ba9df92a2881499e3ac36fbdacc30f706ef9785d,4,Time (s) | Repeat of $R>I$ (95% interval) | Repeat of $I>R$ | Rank change | New background only
+tables/TableS03_1.csv,223,6b10016bd7b9c73b96b96dcc9a8613b1b740c7dbb94fbbf54690bf6da6538920,9,EEG condition | Estimate (s) | Lower 95% limit (s)
+tables/TableS04_1.csv,148,93a71d7f6df6f5c2670f95830def40a08cc239f9af35052ce3a9942723328d66,5,Time (s) | Motor cortex | All 72 units | Seven units
+tables/TableS05_1.csv,273,0065472d1a126170a079b87873fc6a30d56f4795ef39a2fb6434330b0a875759,3,Parameter set | Before matching | After matching | After matching minus MyoGen (95% interval)
+tables/TableS06_1.csv,265,39e0ed4ae23a83b3982cb43671debdfa3095558cf8fad88c1316e1760a95cfb3,3,Surface model | Center | 12 mm | Change (95% interval) | Reversals
+tables/TableS07_1.csv,252,005346fdb05e18459bc2594f79d55aabb780c6d5a318bbcf230f90d9c7516a9c,3,Discharge model | −15 mm | Center | +15 mm | Change (95% interval)
+tables/TableS08_1.csv,606,f023c87fa8f4d3ffc9602c9bc82c072c7fe6d8057e3404ad573b1e9675944792,12,Positions | Model | Time (s) | Gain I | Gain R | Adj. low I | Adj. low R
+tables/TableS09_1.csv,678,f17ccc7683b51d958bcef9e517900cc2dd3cd25e521bb36eb1cec18c3c12e219,12,Reference | Model | Hz | Center | Outer | 48 s | Rev. | 108 s | Rev.
+tables/TableS10_1.csv,433,4a4a3d8061381e0a843e4da70d1e48201a542e2df52e646b275710ff07d9760c,6,Signal pair | Spacing | Center | Outer | Change | 95% interval
+tables/TableS11_1.csv,392,b8425eda5ab268bec3b3659d582683ef6ab171b3cf45469edf62ef5da2030ded,6,First measure | Second measure | 8 mm | 16 mm
+tables/TableS12_1.csv,413,d5de72a83f71653710d5be1aef3ef6becde85b07ff05e1e631b6cd8b29699b5c,10,Event | Estimate | 1 | 5 | 10 | 20 | 40
+tables/TableS12_2.csv,421,8f13a2e6a06fd5dac7d22c8b2ee37bb03b449c74b22ca79adb4527639b99b878,10,Event | Estimate | 1 | 5 | 10 | 20 | 40
+tables/TableS13_1.csv,589,85339c0987968b04d9a7de3c6f50ecd54a8d2252654263f5db2d33d2c530ae09,10,Event | Estimate | Change | 95% interval | $t$ | Adjusted $P$
+tables/TableS14_1.csv,367,945f6118f43f5d1962feefd6323f82cf80e296435687569de0970ec50ff179d5,10,Event | Estimate | Cutoff | Correct | Wrong | Unclear | Alarms
+tables/TableS15_1.csv,666,99267f6f8b6b167fdfd472d235af7896dda66d98437b255c3599d60baa20f8a9,20,Pair | Band | Time (s) | Fourier | Mean wavelet | Area
+tables/TableS16_1.csv,873,68d3d7a579524a43249160d12eb0c94300935c19b1136c2e02f19dc9a62179a7,14,Pair | Measure | Paired | Donor | Difference [quartiles]
+tables/TableS17_1.csv,527,4a7917c0d7e5f79cf0fcfd5f5372e98057fceea2eca131cedac88b6b1f83c53a,10,Quantity | BrainEMG | Equal | Fixed

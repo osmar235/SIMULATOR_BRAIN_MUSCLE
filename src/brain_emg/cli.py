@@ -3,8 +3,8 @@ import argparse,json
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description='Frozen simulator and archived evidence aligned with draft v0.4')
-    parser.add_argument('--version',action='version',version='0.4.0rc2')
+    parser = argparse.ArgumentParser(description='BrainEMG simulator and research tools')
+    parser.add_argument('--version',action='version',version='1.0.0')
     sub = parser.add_subparsers(dest='command',required=True)
     sub.add_parser('verify',help='Check installed file hashes; no scientific execution')
     sub.add_parser('configurations',help='List explicit native and controlled operating points')
@@ -18,9 +18,13 @@ def main(argv=None):
     sim.add_argument('--duration',type=int,default=30)
     sim.add_argument('--condition',choices=['off','m1','pmrf','both'],default='both')
     sim.add_argument('--output',required=True)
+    from .commands import register,execute
+    register(sub)
     args = parser.parse_args(argv)
     try:
-        if args.command=='verify':
+        if args.command in ('record','analyze','task','article'):
+            result=execute(args)
+        elif args.command=='verify':
             from .verification import verify_installation
             result=verify_installation()
         elif args.command=='configurations':

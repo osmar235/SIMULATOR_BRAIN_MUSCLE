@@ -1,0 +1,19 @@
+table,block,title,file,rows,sha256
+1,1,Position and repeatability at 300 s,TableS01_1.csv,4,f1ce2a41c1e964cafe0ef42e799ae2ef83cbc64145cab8f0c2b1b603db76c3eb
+2,1,Longer recordings with the calibrated EEG,TableS02_1.csv,4,8d69b9e148ae70b6ab357662ba9df92a2881499e3ac36fbdacc30f706ef9785d
+3,1,First tested duration reaching 90% conditional repeatability for rectification,TableS03_1.csv,9,6b10016bd7b9c73b96b96dcc9a8613b1b740c7dbb94fbbf54690bf6da6538920
+4,1,Disagreement with alternative reference signals,TableS04_1.csv,5,93a71d7f6df6f5c2670f95830def40a08cc239f9af35052ce3a9942723328d66
+5,1,Motor neuron transmission in a separate comparison with MyoGen,TableS05_1.csv,3,0065472d1a126170a079b87873fc6a30d56f4795ef39a2fb6434330b0a875759
+6,1,Spatial contrasts with identical motor unit discharges,TableS06_1.csv,3,39e0ed4ae23a83b3982cb43671debdfa3095558cf8fad88c1316e1760a95cfb3
+7,1,Changing the discharge generator with a common recording model,TableS07_1.csv,3,005346fdb05e18459bc2594f79d55aabb780c6d5a318bbcf230f90d9c7516a9c
+8,1,Coherence gained by selecting the signal in another recording,TableS08_1.csv,12,f023c87fa8f4d3ffc9602c9bc82c072c7fe6d8057e3404ad573b1e9675944792
+9,1,Imposed oscillations and estimated centers,TableS09_1.csv,12,f17ccc7683b51d958bcef9e517900cc2dd3cd25e521bb36eb1cec18c3c12e219
+10,1,Beta coherence at human electrode locations,TableS10_1.csv,6,4a4a3d8061381e0a843e4da70d1e48201a542e2df52e646b275710ff07d9760c
+11,1,Alignment and coherence at the same and different plateaus,TableS11_1.csv,6,b8425eda5ab268bec3b3659d582683ef6ab171b3cf45469edf62ef5da2030ded
+12,1,Errors in the direction of beta amplitude changes,TableS12_1.csv,10,d5de72a83f71653710d5be1aef3ef6becde85b07ff05e1e631b6cd8b29699b5c
+12,2,Errors in the direction of beta amplitude changes,TableS12_2.csv,10,8f13a2e6a06fd5dac7d22c8b2ee37bb03b449c74b22ca79adb4527639b99b878
+13,1,Effect of increasing the number of trials,TableS13_1.csv,10,85339c0987968b04d9a7de3c6f50ecd54a8d2252654263f5db2d33d2c530ae09
+14,1,Decisions with 40 trials,TableS14_1.csv,10,945f6118f43f5d1962feefd6323f82cf80e296435687569de0970ec50ff179d5
+15,1,Attenuations detected with interference EMG,TableS15_1.csv,20,99267f6f8b6b167fdfd472d235af7896dda66d98437b255c3599d60baa20f8a9
+16,1,Beta coherence and amplitude correlations,TableS16_1.csv,14,68d3d7a579524a43249160d12eb0c94300935c19b1136c2e02f19dc9a62179a7
+17,1,Relative polarity and coherence with an external alpha input,TableS17_1.csv,10,4a7917c0d7e5f79cf0fcfd5f5372e98057fceea2eca131cedac88b6b1f83c53a
