@@ -1,8 +1,19 @@
 # Selective projections
 
-The exploration folder contains numerical results from 30 simulated commands used for selecting the measure. The original 30 commands form the training set for the subsequent beta comparison. The test folder contains the training and test tables in separate files. The 30 test commands were unseen when the classifier was fixed. All observations here are synthetic. The archive DOI in the paper identifies BrainEMG 1.0.0. These additional results accompany the manuscript.
+The exploration folder contains numerical results from 30 simulated commands used for selecting the measure. The original 30 commands form the training set for the subsequent beta comparison. The test folder contains the training and test tables in separate files. The 30 test commands were unseen when the classifier was fixed. All observations here are synthetic. The simulator is version 1.0.0. These analyses form part of study materials 1.0.2.
 
-For plotting, run python selective/plot.py in the extracted Source Data directory. To reproduce the numerical tables for Fig. 9, Supplementary Fig. 24 and Supplementary Table 20 from coherence values, run python selective/test/evaluate.py in a working copy before plotting. This replaces the classification, prediction, difference, power and coherence effect summaries. It checks the training and rule hashes. The frozen field of training_lock.json records a checksum of the original local project inventory. The inventory is excluded and the portable script omits its check. Supplementary Fig. 23 is drawn directly from the exploratory estimates. Neither script generates new motor unit activity.
+In a working copy of the Source Data directory, recalculate the derived tables before rendering the plots. The first command overwrites derived tables and checks the training inputs and saved classification parameters. The inventory behind the frozen field of training_lock.json is local to the original project. Supplementary Fig. 23 uses the exploratory estimates directly.
+
+    python -B selective/test/evaluate.py
+    python -B selective/plot.py
+
+## Reading Figure 9
+
+Subtract the reference coherence from the observed coherence. For each condition, average the two repetitions within a training command, then average the 30 command means with equal weights. Assign each test change to the closer of the two training means. Ties receive half credit. The three binary comparisons are M1 versus control, PMRF versus control and M1 versus PMRF assuming one reduction occurred. Each decision uses one change only.
+
+For the two 10% reductions with interference EMG, the training means were −0.03445 and +0.00020. Their midpoint, calculated before rounding, was approximately −0.017126. In Fig. 9a the vertical line is at −17.13 on the axis in thousandths. Smaller values favor M1 and larger values favor PMRF. Controls are excluded from this comparison. The pooled boundary of −0.012957 in Supplementary Fig. 24d combines doses and is never transferred to Fig. 10e.
+
+The threshold field stores the midpoint and sign records orientation. The classifier parameters are in rules.json. Holm correction applies separately to the two families of six tests. Resampling and label exchanges retain both repetitions within each command. The scalar explanation applies to the single coherence measure in Figs. 9 and 10.
 
 ## Reading the columns
 

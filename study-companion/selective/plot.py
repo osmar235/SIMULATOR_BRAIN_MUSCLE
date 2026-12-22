@@ -109,7 +109,7 @@ def detail():
   a.barh(y,z['mean'],.22,color=c,label=src)
   for yy,val in zip(y,z['mean']):a.text(val+.38,yy,format(val,'.2f' if val>1 else '.3f'),fontsize=8,va='center',color=c)
  a.legend(loc='upper right',borderpad=0,handlelength=1.1,ncol=2)
- a=aa[3];header(a,'d','One decision rule for all reductions')
+ a=aa[3];header(a,'d','One boundary for all reductions')
  y=r.query("task=='pooled' and design=='nominal' and emg=='I'").sort_values('dose')
  guide(a)
  for name,c,m,dy,lab in [('sensitivity',green,'o',-.045,'M1'),('specificity',purple,'s',.045,'PMRF'),('mean',blue,'D',0,'Mean')]:

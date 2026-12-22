@@ -12,7 +12,7 @@ In Supplementary Figs. 19 and 20 a decrease is reference minus intervention cohe
 
 ## Provenance
 
-The parent INDEX.csv connects each item to its original inputs and code. The archive is BrainEMG 1.0.0, https://doi.org/10.5281/zenodo.25402453. Its Fig7 is Supplementary Fig. 18 here. The parent README.md describes plotting and use of the archive. The text files are views of the numerical results. For exact figure rendering, use the original arrays, scripts and environment described there. Human results are group summaries. See the parent README.md for attribution and access conditions. The MIT license does not cover original human data or manuscript text.
+The parent INDEX.csv connects each item to its original inputs and code. The historical study-0.9 directory is included with [study materials 1.0.2](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/tree/1.0.2/study-0.9). Its Fig7 is Supplementary Fig. 18 here. The parent README.md describes plotting and use of the archive. The text files are views of the numerical results. For exact figure rendering, use the original arrays, scripts and environment described there. Human results are group summaries. See the parent README.md for attribution and access conditions. The MIT license does not cover original human data or manuscript text.
 
 In Fig. 9 and Supplementary Figs. 23 and 24 the change is intervention minus reference. Percentages in the dose column specify the nominal amplitude reduction. See ../selective/README.md for the matching rule and class labels.
 

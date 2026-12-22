@@ -1,6 +1,7 @@
 # Figure 10. Relative beta power and identification of the affected projection
 # BrainEMG | Synthetic observations | Osmar Pinto Neto
 # See ../mix/README.md for units and column definitions.
+# Panel e compares the same test observations with mixture-specific means and with the two training means from Fig. 9c. The original input differs from 90/10. Transfer is descriptive.
 
 # Block 1 | a | Loss in combined power
 m1	source	variable	mean	lo	hi
@@ -56,7 +57,7 @@ m1	emg	task	mean	lo	hi	class1	class2	sign	threshold	p	p_holm
 10	I	PMRF_zero	81.66666666666667	74.16666666666667	88.33333333333333	71.66666666666667	91.66666666666666	-1	-0.016140547392838055		
 10	R	M1_PMRF	50.833333333333336	43.333333333333336	58.333333333333336	45.0	56.666666666666664	-1	1.2955464278327352e-05		
 
-# Block 4 | e | Original and mixture-specific rules
+# Block 4 | e | Original and mixture-specific training means
 m1	emg	task	mean	lo	hi	class1	class2	sign	threshold	p	p_holm
 90	I	M1_PMRF	78.33333333333333	72.50000000000001	84.16666666666666	71.66666666666667	85.0	-1	-0.018585287608098584		
 90	I	transfer	79.16666666666667	73.33333333333334	85.0	76.66666666666667	81.66666666666667	-1	-0.017125752680625703		

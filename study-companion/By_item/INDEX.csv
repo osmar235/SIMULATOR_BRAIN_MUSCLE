@@ -48,13 +48,13 @@ TableS16,Beta coherence and amplitude correlations,TableS16.txt,1,14,d091602f08a
 TableS17,Relative polarity and coherence with an external alpha input,TableS17.txt,1,10,c0e25f02ed835b5a34f1e3d67da10c6c89d06fca3ba362343be9befbccd04bca
 TableS18,Recovery of beta amplitude with new noise,TableS18.txt,4,42,7487b64b2a954d32ac57199f989345ef2d04094f59c4c7ff5e9eedcc0f696f5b
 TableS19,Does the larger baseline coherence identify the more informative signal?,TableS19.txt,3,12,7a28c600db617f33e292e1cbf80aeec825aa4755f7437502062213fb15434169
-Fig9,Identifying which descending input changed using two surface EMGs,Fig09.txt,3,142,08ddff40ad90671e5d9316e8c8a3413ed99fbd8860708a2be057c2e3a81eb62b
+Fig9,Identifying which descending input changed using two surface EMGs,Fig09.txt,3,142,7bfbe1755050ecf094156a0e021104a0d97a4d7ab81fa7ea693d875e18008675
 FigS23,Exploratory classification of descending inputs,FigS23.txt,2,26,430674ade5999ccc35b479c238baf13d8aa69fb4b3bb9a3d9683ef1324ec625c
-FigS24,Smaller reductions and a common decision rule,FigS24.txt,4,278,e79a53d1b77e1ea4c86b03a0d64f5e93c806ae6727bf11579045c8dbb2332bbd
+FigS24,Smaller reductions and a common classification boundary,FigS24.txt,4,278,e5fe9878d8a2c7c6e39dd83fecc8b7242bc8ae8125a7ef0e294e93718ab34cd5
 TableS20,Selective reductions in descending beta amplitude,TableS20.txt,4,75,94715b79c64c4f32ec312e7b34784b031ec09bd321d467bd20ca4b6ecbcd1160
-Fig10,Relative beta power and identification of the affected projection,Fig10.txt,4,55,b77e0779b672e81cdd0b3268e255899b5768c8545f01c921b8bd66e1caea6642
-FigS25,Paired responses and the effect of rectification,FigS25.txt,4,43,0a0d586fdf4030e0bc3a4b3d6366223c88cad811c8d50f699053bad41cd29ae0
-TableS21,Detection and identification across mixtures,TableS21.txt,4,3055,fc4ca84589e471432e815d2cd7a26f6c5beae9a17cb827f79c4704af58ba5e81
+Fig10,Relative beta power and identification of the affected projection,Fig10.txt,4,55,1be661afcdb8cc25ab8672265608d04689adcac0c5470d7a7c370c3a1b1bc8a2
+FigS25,Paired responses and the effect of rectification,FigS25.txt,4,43,22b655b849ae4a874dd635047a701cb331a00f1daf0b98f545a9735a6d345074
+TableS21,Detection and identification across mixtures,TableS21.txt,4,3055,49e37f923fdbffe639acd8ebc405c2847174402cf4b7e2689df94b617f40647c
 FigS26,Contribution of alpha coherence to identification of the affected projection,FigS26.txt,2,16,d8e93b1d3228ff2db0227b72b759799be35f23b358b3ee3a0ec839908ada0a39
 FigS27,Detection of a change in each projection and identification of its origin,FigS27.txt,1,24,fdf3696cfa99117bb3cde2fb72726d8363286887bbe4d41774189eee305c9e8e
 FigS28,Identification with intermuscular and corticomuscular coherence,FigS28.txt,1,80,1c5b224aa4f4dda9e34610d6ea1dcb6bac9e6c212758373067f716c6d2f342ec

@@ -1,9 +1,10 @@
 # Supplementary Table 21. Detection and identification across mixtures
 # BrainEMG | Synthetic observations | Osmar Pinto Neto
 # See ../mix/README.md for units and column definitions.
+# Original uses the two means from Fig. 9c at 10%. Mixture uses means estimated at each ratio. Transfer uses the same interference EMG observations and is descriptive.
 
 # Block 1 | Printed results
-M1/PMRF	Decision	EMG	Rule	Accuracy	95% interval
+M1/PMRF	Decision	EMG	Means	Accuracy	95% interval
 90/10	M1 or control	I	Mixture	82.5	76.7 to 88.3
 90/10	PMRF or control	I	Mixture	56.7	51.7 to 61.7
 90/10	M1 or PMRF	I	Mixture	78.3	72.5 to 84.2

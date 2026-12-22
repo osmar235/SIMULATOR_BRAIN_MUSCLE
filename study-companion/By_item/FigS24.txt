@@ -1,6 +1,7 @@
-# Supplementary Figure 24. Smaller reductions and a common decision rule
+# Supplementary Figure 24. Smaller reductions and a common classification boundary
 # BrainEMG | Synthetic observations | Osmar Pinto Neto
 # See ../selective/README.md for the column definitions and units.
+# Panel d pools the three reductions. The boundary is −0.012957.
 
 # Block 1 | a,b | Observations at 5% and 7.5%
 seed	dose	design	source	idx	reduced_pct	power_loss_pct	rep	emg	coherence	reference	delta	sham

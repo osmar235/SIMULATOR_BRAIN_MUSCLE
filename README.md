@@ -1,10 +1,12 @@
-# BrainEMG 1.0.0
+# BrainEMG
 
-[Study guide](study-companion/README.md) · [Data by figure and table](study-companion/By_item/INDEX.csv) · [Simulator release](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/releases/tag/v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.25402453)
+**Study materials 1.0.2 · Manuscript 0.22 · Simulator 1.0.0**
+
+[Study release 1.0.2](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/releases/tag/1.0.2) · [Data by figure and table](study-companion/By_item/INDEX.csv) · [Simulator 1.0.0](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/releases/tag/v1.0.0) · [Zenodo series](https://doi.org/10.5281/zenodo.25402452)
 
 Can coherence between two muscles identify which descending input changed? BrainEMG lets you vary cortical and brainstem inputs independently and trace their effects through motor unit discharges to EEG and EMG recordings.
 
-**To reproduce the study**, use a working copy of this checkout. [study-0.9](study-0.9/README.md) is the original 1.0.0 archive and renders 21 figures. Its Figure 7 is now Supplementary Figure 18. [study-companion](study-companion/README.md) adds 17 figures and the current index for all 38 figures and 22 supplementary tables. Human results are group summaries. The companion is distributed here separately from the archived simulator.
+**Reproduce the 38 figures** from a working copy of the full repository. The historical directory [study-0.9](study-0.9/README.md) renders 21 figures. Its Fig7 corresponds to FigS18 in manuscript 0.22. Keep that output separate from the 17 figures generated in [study-companion](study-companion/README.md), including the current Fig7. If combining them, rename the historical Fig7 to FigS18 first. The [current index](study-companion/INDEX.csv) maps all figures and 22 supplementary tables to their sources. Human data are group summaries. The original recordings and additional processing are needed to recalculate human estimates.
 
 For Figures 9 and 10 and Supplementary Figures 23–25, run these commands from the repository root with Python 3.14 in a fresh environment. The evaluation steps rewrite derived tables from stored coherence estimates. Preserve the downloaded copy for comparison.
 

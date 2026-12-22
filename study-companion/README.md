@@ -1,25 +1,38 @@
-# BrainEMG | Source Data for manuscript 0.20
+# BrainEMG | Source Data for manuscript 0.22
 
-Start with By_item/INDEX.csv. It points to 60 individual text files, one per figure or supplementary table. Each file contains labeled blocks with tab-separated columns. Read By_item/README.md for the data conventions.
+[Study materials 1.0.2](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/releases/tag/1.0.2) · [Full study tree](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/tree/1.0.2) · [Simulator 1.0.0](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/releases/tag/v1.0.0)
 
-The separate root INDEX.csv maps 38 figures and 22 supplementary tables to the shared inputs used for reproduction. For study-0.9 paths, use the [BrainEMG 1.0.0 archive](https://doi.org/10.5281/zenodo.25402453). Run python replay.py figures-out in study-0.9 and read its Fig7 as FigS18. For companion paths, use the present folder. The two sources together support figure reproduction from stored observations. They do not regenerate every simulation or preprocess original participant recordings.
+Start with [By_item/INDEX.csv](By_item/INDEX.csv) for the 60 tab-delimited files. [INDEX.csv](INDEX.csv) maps 38 figures and 22 supplementary tables to shared inputs and scripts. The directory called companion in that index is this directory. Human results are group summaries. Reproducing the human estimates from raw signals requires access to the original studies and further preprocessing.
+
+## Historical figures
+
+In a working copy of the full repository, follow [the historical study instructions](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/tree/1.0.2/study-0.9) to render 21 figures from study-0.9. Its Fig7 corresponds to FigS18 here. Keep historical plots in a separate output directory. If you combine the results, rename both historical Fig7 files to FigS18 before copying in the current Fig7.
 
 ## Seventeen companion figures
 
-Use Python 3.14 with python -m pip install -r requirements.txt and run the following in the extracted directory without optimization. Work on a copy because evaluation replaces derived tables. Check SHA256SUMS.txt before evaluation.
+Use Python 3.14 in a fresh environment. Check SHA256SUMS.txt before running any scripts. Run these commands from a working copy of the extracted Source Data directory. Evaluation scripts overwrite derived tables. Preserve the original files for comparison.
 
-1. python plots.py renders Fig. 6 and Supplementary Figs. 4, 5 and 13 from data/.
-2. python beta/verify.py checks individual synthetic contrasts and intervals against saved spectral products.
-3. python beta/plot_beta.py renders Supplementary Figs. 19 and 20 using the checked summaries.
-4. python fidelity/plot.py renders Fig. 7 and Supplementary Figs. 21 and 22.
+    python -m pip install -r requirements.txt
+    python -B plots.py
+    python -B beta/verify.py
+    python -B beta/plot_beta.py
+    python -B fidelity/position_metrics.py
+    python -B fidelity/checks.py
+    python -B fidelity/plot.py
+    python -B selective/test/evaluate.py
+    python -B selective/plot.py
+    python -B mix/evaluate_mix.py
+    python -B mix/plot.py
+    python -B multiband/score.py
+    python -B multiband/verify_tables.py
+    python -B multiband/plot.py
 
-5. Run `python selective/test/evaluate.py` in a working copy to recompute the classification tables. Then run `python selective/plot.py`. This renders Fig. 9 and Supplementary Figs. 23 and 24. See selective/README.md for inputs to Supplementary Table 20.
+The figures directory receives PDF and PNG files. See [captions.md](captions.md) for the 17 legends. Study estimates are supplied for replay. No new simulation is required.
 
-6. Run `python mix/evaluate_mix.py` to recalculate the mixture results. Then run `python mix/plot.py`. This renders Fig. 10 and Supplementary Fig. 25. See mix/README.md for the classification tables, Supplementary Table 21 and the recalculation from saved coherences.
-
-7. python multiband/plot.py renders Supplementary Figs. 26 to 28. The multiband folder also includes the data for Supplementary Table 22 and scripts for reproducing the decisions from coherence changes.
-
-The figures directory receives both PDF and PNG files. See captions.md for the seventeen legends. No individual human observations are included.
+- plots.py renders Fig. 6 and Supplementary Figs. 4, 5 and 13.
+- beta renders Supplementary Figs. 19 and 20. fidelity renders Fig. 7 and Supplementary Figs. 21 and 22.
+- [selective](selective/README.md) covers Fig. 9 and Supplementary Figs. 23 and 24. [mix](mix/README.md) covers Fig. 10 and Supplementary Fig. 25.
+- [multiband](multiband/README.md) covers Supplementary Figs. 26–28 and Table 22. Its multivariate comparison uses scaled distances to class means.
 
 ## Estimating command amplitude
 
@@ -46,7 +59,7 @@ Rows in different blocks use different fields. Empty cells are inapplicable. Sec
 
 ## Sources and changes
 
-Human observations were summarized across participants for display. Cite the original repositories and retain applicable attribution and license terms. This companion contains group summaries, simulated data and plotting materials. Use it alongside the BrainEMG 1.0.0 archive for the 21 other figures. Further use of third-party data remains subject to the original terms.
+Human observations were summarized across participants for display. Cite the original repositories and retain applicable attribution and license terms. This companion contains group summaries, simulated data and plotting materials. Use study-0.9 in this release for the other 21 figures. Further use of third-party data remains subject to the original terms.
 
 - Darendeli, Soto, Tunik and Yarossi, 2026. [Common inputs to motor units are modulated by force profile and muscle length](https://doi.org/10.6084/m9.figshare.32509461.v1). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). FDI site selection, coherence, alignment, discharge summaries and contrasts.
 - Zicher, McGeady, Farina, Murks and Divjak, 2025. [HybridNeuro London](https://dk.um.si/IzpisGradiva.php?id=96397&lang=eng). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tibialis anterior recordings, site selection and coherence summaries.

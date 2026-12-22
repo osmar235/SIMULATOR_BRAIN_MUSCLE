@@ -1,13 +1,7 @@
-# BrainEMG 1.0.0
+# BrainEMG study materials 1.0.2
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/osmar235/SIMULATOR_BRAIN_MUSCLE/blob/v1.0.0/notebooks/BrainEMG.ipynb)
+[Release and downloads](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/releases/tag/1.0.2) · [Source Data](study-companion/README.md) · [Study series on Zenodo](https://doi.org/10.5281/zenodo.25402452)
 
-[Download the versioned files](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/releases/tag/v1.0.0) or [read the notebook guide](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/blob/v1.0.0/notebooks/README.md).
+The study materials follow manuscript 0.22. Figure 9 explains the classification boundary. Figure 10e compares the training means for each mixture with the fixed means from Figure 9c. Supplementary Figure 24d shows the pooled boundary. Supplementary Figure 25d compares interference and rectified EMG. The numerical observations and decisions are unchanged.
 
-- Use **Run all** in Colab to generate synthetic scalp EEG and surface EMG from two ipsilateral agonists. The notebook retrieves the wheel from this specific release and verifies SHA-256 before installation.
-- Inspect M1 and PMRF projections and motor unit activity. Compare EEG–EMG and EMG–EMG coherence with interference and rectified EMG. Export the recording, figures, spectra, settings and scores.
-- For local Jupyter use `BrainEMG_Notebook_1.0.0.zip`. The Python examples and the original installation guides are in `BrainEMG_1.0.0.zip`. The GitHub tree adds the interactive notebook, new landing pages and release instructions to that tested source. The wheel and source distributions retain their original hashes.
-- The original examples and their selected 0.7 tables remain available. The repository now includes the [0.9 study companion](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/tree/v1.0.0/study-0.9) with its own figure index and evidence checks. Force and MVC remain experimental. Human recordings and the MyoGen solver are excluded. See [scope and verification](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/blob/v1.0.0/docs/VALIDATION.md).
-- Use [the prior tag](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/tree/v0.4.0rc2) for the earlier manuscript and release. See [citation](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/blob/v1.0.0/CITATION.cff), [license](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/blob/v1.0.0/LICENSE_STATUS.md) and [third-party notices](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/blob/v1.0.0/THIRD_PARTY_NOTICES.md).
-
-The release file `SHA256SUMS.txt` covers the four original distribution packages. See the release notes for the checksums of the three companion archives.
+The [1.0.0 simulator](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/releases/tag/v1.0.0), its wheel, source distribution and [notebook](notebooks/README.md) retain their original versions and checksums. Download the wheel and SHA256SUMS.txt from the study release. The wheel is distributed separately from the repository archive. See [the study guide](study-companion/README.md) for the order of evaluation and plotting. See [validation](docs/VALIDATION.md) for scope and limitations.

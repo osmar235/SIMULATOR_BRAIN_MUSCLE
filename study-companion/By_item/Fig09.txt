@@ -1,6 +1,7 @@
 # Figure 9. Identifying which descending input changed using two surface EMGs
 # BrainEMG | Synthetic observations | Osmar Pinto Neto
 # See ../selective/README.md for the column definitions and units.
+# Training means at 10% (M1, PMRF): −0.03445, +0.00020. Boundary −0.01713. Smaller changes favor M1. The axis in panel a uses thousandths. Controls are excluded from this classification.
 
 # Block 1 | a | Observations at 10%
 seed	dose	design	source	idx	reduced_pct	power_loss_pct	rep	emg	coherence	reference	delta	sham

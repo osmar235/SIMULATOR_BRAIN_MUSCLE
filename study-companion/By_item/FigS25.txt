@@ -1,6 +1,7 @@
 # Supplementary Figure 25. Paired responses and the effect of rectification
 # BrainEMG | Synthetic observations | Osmar Pinto Neto
 # See ../mix/README.md for units and column definitions.
+# Panel d reports interference minus rectified accuracy in percentage points. See Fig. 10e for transfer.
 
 # Block 1 | a | Paired responses
 seed	m1	emg	M1	PMRF	zero	D
