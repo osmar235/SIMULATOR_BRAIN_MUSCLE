@@ -1,0 +1,12 @@
+# TableS1 | Position and repeatability at 300 s
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS1 in ../INDEX.csv. See README.md for conventions and sources.
+# The calibrated EEG model was used throughout. At 4 mm the 95% interval for conditional repeatability was 59.5 to 79.5%. At 8 mm the estimate depends on only six initial observations. At 12 mm the conditional denominator was zero. The central position has one derivation and each nonzero offset has two.
+
+# Block 1 | Reported values, block 1
+Offset	Records with $R>I$	Pairs changing rank	Repeat of $R>I$
+0 mm	384/384	0/576	100%
+4 mm	174/768	152/1,152	70.9%
+8 mm	6/768	12/1,152	33.3%
+12 mm	0/768	0/1,152	Undefined

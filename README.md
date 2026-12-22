@@ -1,8 +1,23 @@
 # BrainEMG 1.0.0
 
-[Study companion 0.9](study-0.9/README.md) · [Data by figure](study-0.9/INDEX.csv) · [Tables](study-0.9/tables/INDEX.csv)
+[Study guide](study-companion/README.md) · [Data by figure and table](study-companion/By_item/INDEX.csv) · [Simulator release](https://github.com/osmar235/SIMULATOR_BRAIN_MUSCLE/releases/tag/v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.25402453)
 
-The study companion runs directly from this checkout. It includes a simulation-free replay of 21 figures, checks of paired effects and trial summaries, and an event-based alpha analysis. Four complete figures require private individual summaries. The notebook badge and release downloads below require the published v1.0.0 tag. For use before publication, follow the local instructions below.
+Can coherence between two muscles identify which descending input changed? BrainEMG lets you vary cortical and brainstem inputs independently and trace their effects through motor unit discharges to EEG and EMG recordings.
+
+**To reproduce the study**, use a working copy of this checkout. [study-0.9](study-0.9/README.md) is the original 1.0.0 archive and renders 21 figures. Its Figure 7 is now Supplementary Figure 18. [study-companion](study-companion/README.md) adds 17 figures and the current index for all 38 figures and 22 supplementary tables. Human results are group summaries. The companion is distributed here separately from the archived simulator.
+
+For Figures 9 and 10 and Supplementary Figures 23–25, run these commands from the repository root with Python 3.14 in a fresh environment. The evaluation steps rewrite derived tables from stored coherence estimates. Preserve the downloaded copy for comparison.
+
+    cd study-companion
+    python -m pip install -r requirements.txt
+    python selective/test/evaluate.py
+    python selective/plot.py
+    python mix/evaluate_mix.py
+    python mix/plot.py
+
+Find the PNG and PDF files in the figures directory inside study-companion. To run the simulator itself, start in the repository root or use the notebook below.
+
+## Run the simulator
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/osmar235/SIMULATOR_BRAIN_MUSCLE/blob/v1.0.0/notebooks/BrainEMG.ipynb)
 

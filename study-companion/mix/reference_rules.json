@@ -1,0 +1,222 @@
+[
+ {
+  "design": "matched",
+  "emg": "I",
+  "dose": 5,
+  "target": "source",
+  "center1": -0.0005431360730536243,
+  "center2": -0.0006632653705533375,
+  "threshold": -0.0006032007218034808,
+  "sign": 1
+ },
+ {
+  "design": "matched",
+  "emg": "I",
+  "dose": 7.5,
+  "target": "source",
+  "center1": -0.0006769624142003753,
+  "center2": -0.00036361021928091645,
+  "threshold": -0.0005202863167406459,
+  "sign": -1
+ },
+ {
+  "design": "matched",
+  "emg": "I",
+  "dose": 10,
+  "target": "source",
+  "center1": -0.0007762050876950967,
+  "center2": 0.0001965336309529035,
+  "threshold": -0.0002898357283710966,
+  "sign": -1
+ },
+ {
+  "design": "matched",
+  "emg": "I",
+  "dose": 0,
+  "target": "source",
+  "center1": -0.000665434524983032,
+  "center2": -0.00027678065296045,
+  "threshold": -0.00047110758897174097,
+  "sign": -1
+ },
+ {
+  "design": "matched",
+  "emg": "R",
+  "dose": 5,
+  "target": "source",
+  "center1": -0.0009817456317067887,
+  "center2": -0.0011570035958252808,
+  "threshold": -0.0010693746137660346,
+  "sign": 1
+ },
+ {
+  "design": "matched",
+  "emg": "R",
+  "dose": 7.5,
+  "target": "source",
+  "center1": -0.0012291422721995584,
+  "center2": -0.0006544752728460353,
+  "threshold": -0.0009418087725227969,
+  "sign": -1
+ },
+ {
+  "design": "matched",
+  "emg": "R",
+  "dose": 10,
+  "target": "source",
+  "center1": -0.0010070519782272485,
+  "center2": -0.0005732504348635194,
+  "threshold": -0.0007901512065453839,
+  "sign": -1
+ },
+ {
+  "design": "matched",
+  "emg": "R",
+  "dose": 0,
+  "target": "source",
+  "center1": -0.001072646627377865,
+  "center2": -0.0007949097678449452,
+  "threshold": -0.000933778197611405,
+  "sign": -1
+ },
+ {
+  "design": "nominal",
+  "emg": "I",
+  "dose": 5,
+  "target": "source",
+  "center1": -0.01680282664299939,
+  "center2": -0.0006632653705533375,
+  "threshold": -0.008733046006776364,
+  "sign": -1
+ },
+ {
+  "design": "nominal",
+  "emg": "I",
+  "dose": 5,
+  "target": "M1_zero",
+  "center1": -0.01680282664299939,
+  "center2": -0.00035762348454763303,
+  "threshold": -0.008580225063773511,
+  "sign": -1
+ },
+ {
+  "design": "nominal",
+  "emg": "I",
+  "dose": 5,
+  "target": "PMRF_zero",
+  "center1": -0.0006632653705533375,
+  "center2": -0.00035762348454763303,
+  "threshold": -0.0005104444275504852,
+  "sign": -1
+ },
+ {
+  "design": "nominal",
+  "emg": "I",
+  "dose": 7.5,
+  "target": "source",
+  "center1": -0.025660575902268036,
+  "center2": -0.00036361021928091645,
+  "threshold": -0.013012093060774476,
+  "sign": -1
+ },
+ {
+  "design": "nominal",
+  "emg": "I",
+  "dose": 7.5,
+  "target": "M1_zero",
+  "center1": -0.025660575902268036,
+  "center2": -0.00035762348454763303,
+  "threshold": -0.013009099693407834,
+  "sign": -1
+ },
+ {
+  "design": "nominal",
+  "emg": "I",
+  "dose": 7.5,
+  "target": "PMRF_zero",
+  "center1": -0.00036361021928091645,
+  "center2": -0.00035762348454763303,
+  "threshold": -0.0003606168519142747,
+  "sign": -1
+ },
+ {
+  "design": "nominal",
+  "emg": "I",
+  "dose": 10,
+  "target": "source",
+  "center1": -0.03444803899220431,
+  "center2": 0.0001965336309529035,
+  "threshold": -0.017125752680625703,
+  "sign": -1
+ },
+ {
+  "design": "nominal",
+  "emg": "I",
+  "dose": 10,
+  "target": "M1_zero",
+  "center1": -0.03444803899220431,
+  "center2": -0.00035762348454763303,
+  "threshold": -0.017402831238375972,
+  "sign": -1
+ },
+ {
+  "design": "nominal",
+  "emg": "I",
+  "dose": 10,
+  "target": "PMRF_zero",
+  "center1": 0.0001965336309529035,
+  "center2": -0.00035762348454763303,
+  "threshold": -8.054492679736477e-05,
+  "sign": 1
+ },
+ {
+  "design": "nominal",
+  "emg": "I",
+  "dose": 0,
+  "target": "source",
+  "center1": -0.02563714717915725,
+  "center2": -0.00027678065296045,
+  "threshold": -0.01295696391605885,
+  "sign": -1
+ },
+ {
+  "design": "nominal",
+  "emg": "R",
+  "dose": 5,
+  "target": "source",
+  "center1": -0.0008398822571015261,
+  "center2": -0.0011570035958252808,
+  "threshold": -0.0009984429264634034,
+  "sign": 1
+ },
+ {
+  "design": "nominal",
+  "emg": "R",
+  "dose": 7.5,
+  "target": "source",
+  "center1": -0.0012972186443458362,
+  "center2": -0.0006544752728460353,
+  "threshold": -0.0009758469585959358,
+  "sign": -1
+ },
+ {
+  "design": "nominal",
+  "emg": "R",
+  "dose": 10,
+  "target": "source",
+  "center1": -0.0004994274353215329,
+  "center2": -0.0005732504348635194,
+  "threshold": -0.0005363389350925261,
+  "sign": 1
+ },
+ {
+  "design": "nominal",
+  "emg": "R",
+  "dose": 0,
+  "target": "source",
+  "center1": -0.0008788427789229651,
+  "center2": -0.0007949097678449452,
+  "threshold": -0.0008368762733839551,
+  "sign": -1
+ }
+]

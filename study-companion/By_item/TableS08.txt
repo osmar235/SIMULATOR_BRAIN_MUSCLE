@@ -1,0 +1,22 @@
+# TableS8 | Coherence gained by selecting the signal in another recording
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS8 in ../INDEX.csv. See README.md for conventions and sources.
+# All entries after duration are in units of $10^{-3}$ magnitude-squared coherence. Gain I and Gain R are unadjusted gains that compare the selection rule with always using interference or rectified EMG, respectively. Adj. low I and Adj. low R give the lower limits of the pointwise 95% intervals for each gain after subtracting the corresponding gain with EEG background alone. Six positions exclude the central pair. Equal and Fixed denote the two MyoGen configurations in Supplementary Table 6.
+# **Joint criterion.** The lower limits for both unadjusted gains and both differences from background had to exceed zero. With seven positions at 60 s, the 95% intervals for Gain I in table order were 0.461 to 0.911, 0.278 to 0.689 and 0.184 to 0.626 in the units of the table. All three models met the joint criterion at 60, 120, 180, 240 and 300 s. None met it at 6, 12, 16 or 30 s. With six positions none met it at any duration. For the isotropic model at 300 s the unadjusted gain over interference EMG was positive but its difference from the control had a negative lower limit.
+# **Dependence.** Each comparison used two different records at the same position and parameter setting. All four records contributed to both selection and evaluation through distinct ordered pairs. These pairs were kept together in each of 10,000 anatomy resamples. Durations were nested. The criterion describes the tested configurations and gives no estimate of the minimum duration in humans.
+
+# Block 1 | Reported values, block 1
+Positions	Model	Time (s)	Gain I	Gain R	Adj. low I	Adj. low R
+Seven	Isotropic	60	0.687	14.378	0.372	12.986
+Seven	Equal	60	0.489	14.548	0.198	13.246
+Seven	Fixed	60	0.412	16.161	0.099	14.935
+Seven	Isotropic	300	1.228	15.185	1.091	13.888
+Seven	Equal	300	1.113	15.351	0.988	14.227
+Seven	Fixed	300	1.030	17.018	0.933	16.065
+Six	Isotropic	60	−0.344	16.983	−0.650	15.320
+Six	Equal	60	−0.443	17.238	−0.730	15.658
+Six	Fixed	60	−0.507	19.112	−0.818	17.643
+Six	Isotropic	300	0.121	17.716	−0.017	16.205
+Six	Equal	300	0.034	17.910	−0.087	16.598
+Six	Fixed	300	−0.024	19.854	−0.109	18.740

@@ -1,0 +1,13 @@
+# TableS7 | Changing the discharge generator with a common recording model
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS7 in ../INDEX.csv. See README.md for conventions and sources.
+# **Outcome.** Each position gives the response difference $D$ defined in Supplementary Table 5. For each signal I subtracted partial coherence without descending modulation from that with both modulations present, controlling for the pontomedullary signal. The last column is the mean of the outer values minus the central value of $D$. The mean response favored rectification at the center and interference EMG on both sides in 47, 48 and 47 of 48 anatomies, respectively. All 24 new draws from the initial distribution showed the reversal under all three conditions. The two series were kept separate.
+# **Design.** In the varied series the half-width of the uniform distribution of unit endplate centers ranged from 5 to 16 mm. Central depth ranged from 5 to 8 mm, fiber length from 40 to 60 mm and central conduction velocity from 3.5 to 4.5 m/s. Each anatomy was crossed with the same 48 neural seeds. The 72 units, five levels of discharge variability and adapted MyoGen thresholds followed the comparison in Supplementary Table 5. I averaged over seeds and gave the five levels equal weight. The center was defined by the nominal distribution. I used two 4 mm contacts separated by 15 mm, applied a 180 Hz low-pass filter at 5 kHz, resampled to 1 kHz and filtered from 5 to 180 Hz in both directions. Partial coherence was calculated from 22 segments as in Supplementary Table 5.
+# **Intervals.** I resampled anatomy and seed indices independently 5,000 times, retaining their crossed structure and all paired conditions. The 95th percentile of the largest absolute standardized deviation across the three positions and the contrast for each condition gave simultaneous intervals for 12 estimates within a series. Reversal counts are descriptive.
+
+# Block 1 | Reported values, block 1
+Discharge model	−15 mm	Center	+15 mm	Change (95% interval)
+Noise gain	0.1438	−0.0309	0.1444	0.1750 (0.1641 to 0.1858)
+Adaptation	0.1445	−0.0298	0.1454	0.1748 (0.1643 to 0.1852)
+Adapted MyoGen	0.1372	−0.0416	0.1375	0.1790 (0.1694 to 0.1885)

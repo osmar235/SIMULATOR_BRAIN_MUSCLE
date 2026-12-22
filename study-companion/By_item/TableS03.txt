@@ -1,0 +1,18 @@
+# TableS3 | First tested duration reaching 90% conditional repeatability for rectification
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS3 in ../INDEX.csv. See README.md for conventions and sources.
+# NR indicates that the value remained below 90% at every tested duration through 300 s. All limits are pointwise. A crossing is descriptive and can depend on the tested durations.
+# Increasing the ratio from −10 to −5 dB raised the conditional repeatability of a rectification advantage from 88.7% to 94.0% at 300 s, a paired difference of 5.30 percentage points (95% confidence interval, 3.22 to 7.36). At −5 dB the point estimate reached 90% at 180 s and the lower confidence limit reached 90% at 240 s. At −10 dB neither reached 90% at any duration tested.
+
+# Block 1 | Reported values, block 1
+EEG condition	Estimate (s)	Lower 95% limit (s)
+Projected source alone	60	120
++5 dB	60	120
+0 dB	120	180
+−5 dB	180	240
+Calibrated mixture	300	NR
+−10 dB	NR	NR
+−15 dB	NR	NR
+−20 dB	NR	NR
+Background alone	NR	NR

@@ -1,8 +1,8 @@
 # BrainEMG 1.0.0 | Primeiro uso
 
-[Pacote científico 0.9](study-0.9/README.md) · [Dados por figura](study-0.9/INDEX.csv) · [Tabelas](study-0.9/tables/INDEX.csv)
+[Guia do estudo](study-companion/README.md) · [Dados por figura e tabela](study-companion/By_item/INDEX.csv) · [BrainEMG 1.0.0 no Zenodo](https://doi.org/10.5281/zenodo.25402453)
 
-Os dados públicos permitem reconstruir 21 figuras completas e conferir as análises de polaridade e Shapley a partir dos eventos salvos. Quatro figuras exigem medidas individuais mantidas em separado. Os links de instalação pelo Colab dependem da publicação da tag v1.0.0.
+O arquivo original [study-0.9](study-0.9/README.md) reproduz 21 figuras. A Figura 7 desse arquivo corresponde à Figura Suplementar 18. O [complemento científico](study-companion/README.md) acrescenta 17 figuras, dados humanos agregados e um índice para todas as 38 figuras e 22 tabelas suplementares. Ele é distribuído aqui separadamente do depósito original. Execute os [comandos de reprodução](README.md) em uma cópia de trabalho. Os scripts recalculam tabelas a partir dos resultados salvos.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/osmar235/SIMULATOR_BRAIN_MUSCLE/blob/v1.0.0/notebooks/BrainEMG.ipynb)
 

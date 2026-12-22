@@ -1,0 +1,13 @@
+# TableS4 | Disagreement with alternative reference signals
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS4 in ../INDEX.csv. See README.md for conventions and sources.
+# Entries are percentages of pairs with different rankings in the earlier 120 s series. I used the simulated excitatory motor cortical activity before projection, the summed discharges of 72 units or the summed discharges of seven units drawn without replacement and held fixed within anatomy. The EMG included all 72 units in each case. I compared corresponding nonoverlapping blocks across realizations. The change from the full to the restricted sum increased disagreement at 120 s by 4.66 percentage points (95% interval, 2.80 to 6.50). A small sample of simulated units does not reproduce the selection and errors of human motor unit decomposition.
+
+# Block 1 | Reported values, block 1
+Time (s)	Motor cortex	All 72 units	Seven units
+6	22.85	8.39	35.42
+12	13.25	4.74	22.41
+30	6.40	2.83	12.98
+60	3.78	2.07	8.90
+120	2.65	1.59	6.25

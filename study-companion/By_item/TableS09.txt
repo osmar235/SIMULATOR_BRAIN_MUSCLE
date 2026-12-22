@@ -1,0 +1,21 @@
+# TableS9 | Imposed oscillations and estimated centers
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS9 in ../INDEX.csv. See README.md for conventions and sources.
+# **Outcome.** Center and outer values give the difference between the responses of interference and rectified EMG at 48 s. The columns labeled 48 s and 108 s report the spatial contrast (outer minus center before rounding) for each nested interval. Each adjacent Rev. column gives the number of reversals out of the same 48 realizations. Each model used its own estimated centers and 16 mm contact spacing. The first six rows use a noisy sinusoidal EEG reference. The last six rows use the first muscle as reference and the second as target. Both bipolar midpoints moved in the same direction relative to their respective centers.
+# **Interpretation.** At 48 s and 20 Hz in the intermuscular comparison, the isotropic model gave a positive mean at the center even though 34 of 48 realizations showed reversals. A positive mean can be influenced by a few large differences. These counts describe rankings of response magnitudes. They do not measure detection probability.
+
+# Block 1 | Reported values, block 1
+Reference	Model	Hz	Center	Outer	48 s	Rev. (48 s)	108 s	Rev. (108 s)
+EEG	Isotropic	10	0.0191	0.0703	0.0511	18	0.0552	20
+EEG	Isotropic	20	0.0300	0.1656	0.1356	22	0.1386	22
+EEG	Isotropic	40	0.0498	0.2108	0.1611	21	0.1644	21
+EEG	MyoGen	10	−0.0161	0.0718	0.0879	39	0.0922	41
+EEG	MyoGen	20	−0.0993	0.1693	0.2687	46	0.2667	46
+EEG	MyoGen	40	−0.1119	0.2149	0.3268	46	0.3320	46
+EMG	Isotropic	10	0.0745	0.4553	0.3807	24	0.3816	24
+EMG	Isotropic	20	0.0140	0.3279	0.3139	34	0.3215	34
+EMG	Isotropic	40	0.0274	0.2828	0.2555	25	0.2642	27
+EMG	MyoGen	10	−0.0176	0.4586	0.4762	37	0.4797	42
+EMG	MyoGen	20	−0.0652	0.3347	0.3999	48	0.4004	48
+EMG	MyoGen	40	−0.0404	0.2941	0.3345	47	0.3459	48

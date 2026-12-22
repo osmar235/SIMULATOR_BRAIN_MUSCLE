@@ -1,0 +1,14 @@
+# TableS5 | Motor neuron transmission in a separate comparison with MyoGen
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS5 in ../INDEX.csv. See README.md for conventions and sources.
+# **Outcome.** I calculated the partial magnitude-squared coherence between the primary motor cortex signal and each EMG representation while controlling for the pontomedullary signal. I subtracted the value with descending modulation off from the value with both modulations on and averaged across 15 to 30 Hz. For this control, $D$ denotes the resulting response for interference EMG minus the response for rectified EMG. The first two numerical columns report $D$ at the highest minus $D$ at the lowest coefficient of variation of the interspike intervals. The last column compares the matched contrast with the MyoGen contrast. The measure differs from the ordinary coherence difference $G$ used for repeatability.
+# **Design.** I compared 48 shared commands with distinct internal noise generators. I used 72 active units and multiplied MyoGen thresholds by 0.12. Five MyoGen conditions spanned coefficients of variation of 15.58% to 28.92% with mean discharge rates near 15 Hz. Matching included the discharge rate, interval variability and the cortical coherence of the summed discharges with modulation on and its change from the control. Both models used the same EMG recording model with 20 mm spacing. I analyzed 22 nonoverlapping 1 s segments from seconds 4 to 26 using periodic Hann windows and mean removal.
+# **Interpretation.** I calculated simultaneous intervals over seven contrasts from 5,000 paired seed resamples using the maximum absolute standardized deviation. The matching parameters remained fixed in the resamples. The change after matching was 0.0253 (−0.0011 to 0.0516) for noise gain and 0.0333 (0.0105 to 0.0561) for adaptation. The residual differences allow effects of either sign. This result establishes neither equivalence of the models nor independent replication of the electrode position effect.
+# Sîmpetru et al. described the original MyoGen implementation [@simpetru2026myogen].
+
+# Block 1 | Reported values, block 1
+Parameter set	Before matching	After matching	After matching minus MyoGen (95% interval)
+Noise gain	−0.0361	−0.0108	−0.0031 (−0.0272 to 0.0210)
+Threshold adaptation	−0.0415	−0.0082	−0.0004 (−0.0243 to 0.0234)
+Adapted MyoGen	−0.0078	−0.0078	Reference

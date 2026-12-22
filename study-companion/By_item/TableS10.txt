@@ -1,0 +1,17 @@
+# TableS10 | Beta coherence at human electrode locations
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS10 in ../INDEX.csv. See README.md for conventions and sources.
+# Spacing denotes contact separation in mm. TA denotes tibialis anterior. The first four rows use the center estimated for each column. The last two rows use a common row obtained by averaging eligible center estimates across a block of five columns with at least three eligible columns. I rounded the mean eligible row to the nearest integer, assigning ties to the smaller row index. All changes use the same midpoint displacement of 8 mm. The intervals are descriptive $t$ intervals across nine FDI or four TA participants. These rows reuse participants.
+# **Spacing.** The paired difference between contrasts at 8 and 16 mm in FDI was 0.0152 (95% interval, −0.0043 to 0.0346). At each spacing, seven of nine FDI participants had positive contrasts and one of nine showed the predicted reversal. In TA, all four participants had negative spatial contrasts at each spacing. No TA participant showed the predicted reversal. A positive contrast need not change the ranking of the two EMG representations.
+# **Common center.** The descriptive 95% interval for the human TA contrast included zero at 8 mm and remained below zero at 16 mm. These intervals describe the same four participants. They do not test the difference between spacings.
+# **Reference comparison.** The corresponding contrasts in the isotropic TA model with simulated EEG background and ongoing beta activity were 0.0162 and 0.0165 for local centers and 0.0203 and 0.0206 for common centers at 8 and 16 mm, respectively. This comparison used the same time shift procedure as the TA recordings. I did not have an equivalent ongoing-input TA comparison with the MyoGen conductor.
+
+# Block 1 | Reported values, block 1
+Signal pair	Spacing	Center	Outer	Change	95% interval
+CST and FDI	8	0.0124	0.0397	0.0273	0.0061 to 0.0485
+CST and FDI	16	0.0348	0.0469	0.0121	−0.0030 to 0.0272
+EEG and TA	8	0.0054	−0.0014	−0.0068	−0.0133 to −0.0004
+EEG and TA	16	0.0067	0.0006	−0.0062	−0.0091 to −0.0033
+EEG and TA, common	8	0.0057	−0.0002	−0.0059	−0.0119 to 0.0001
+EEG and TA, common	16	0.0060	0.0016	−0.0044	−0.0086 to −0.0002

@@ -1,0 +1,15 @@
+# TableS11 | Alignment and coherence at the same and different plateaus
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS11 in ../INDEX.csv. See README.md for conventions and sources.
+# Each entry is a Spearman rank correlation across nine participants. Alignment denotes the mean increase in beta alignment from the center to the two outer locations. Coherence denotes the spatial contrast in the effect of rectification. The 70 locations had the same estimated center and sufficient units in both plateaus. Of 88 original locations, 75 had the same eligible center in the second plateau. Five of those lacked sufficient discharges for the paired comparison. Requiring the center to recur selects a subset of the sites. The cross-plateau analysis was exploratory. Supplementary Fig. 4c,d uses these 70 sites. Fig. 6a,b and Supplementary Fig. 5c,f use all 88 eligible sites for the second plateau.
+# **Choice of contacts in simulations.** With 8 mm spacing and independent estimates of the center for each model, the rank correlations between the beta alignment contrast and the 20 Hz response contrast were 0.83 in the isotropic model and 0.30 in MyoGen. At the contacts chosen from the isotropic recordings, the corresponding correlations were 0.83 and 0.80. At the contacts chosen from the MyoGen recordings, they were 0.35 and 0.30. The distributions of alignment differed between these selections. The correlations do not establish which center was anatomically more accurate.
+
+# Block 1 | Reported values, block 1
+First measure	Second measure	8 mm	16 mm
+Alignment, plateau 1	Coherence, plateau 1	−0.05	−0.22
+Alignment, plateau 2	Coherence, plateau 2	0.57	0.42
+Alignment, plateau 1	Coherence, plateau 2	0.17	0.50
+Alignment, plateau 2	Coherence, plateau 1	0.08	−0.07
+Alignment, plateau 1	Alignment, plateau 2	0.60	0.93
+Coherence, plateau 1	Coherence, plateau 2	0.07	0.10

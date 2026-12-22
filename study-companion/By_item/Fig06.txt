@@ -1,0 +1,12 @@
+# Fig6 | Electrode position and EMG rectification in humans
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | a-d
+# Original inputs are listed under Fig6 in ../INDEX.csv. See README.md for conventions and sources.
+# I denotes interference EMG and R denotes full-wave rectified EMG. Coherence is dimensionless.
+
+# Block 1 | Human group summaries, original aggregate fields and scales
+source	span	D_n	cG_mean	fG_mean	D_mean	D_lo	D_hi	D_pos	flip
+FDI	8	9	0.012355957395004925	0.03965017832250245	0.027294220927497528	0.006066034456813189	0.048522407398181866	7	1
+FDI	16	9	0.03480315655985317	0.046912471206463545	0.01210931464661037	-0.002998696208283167	0.02721732550150391	7	1
+TA	8	4	0.005432251315097565	-0.0013964361624265178	-0.006828687477524084	-0.013265551344453518	-0.0003918236105946481	0	0
+TA	16	4	0.006747311610775887	0.0005582164380104765	-0.006189095172765412	-0.009050522324999597	-0.003327668020531227	0	0

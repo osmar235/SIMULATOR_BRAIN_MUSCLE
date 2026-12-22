@@ -1,0 +1,29 @@
+# TableS15 | Attenuations detected with interference EMG
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS15 in ../INDEX.csv. See README.md for conventions and sources.
+# Entries identify the imposed percentage reductions that yielded a mean decrease after Holm adjustment across 1,152 tests. Both indicates 2.5% and 5%. A dash indicates neither reduction. No attenuation survived adjustment for EEG with rectified EMG or for two rectified EMGs. Each test used 30 paired realizations.
+# For EMG-EMG in alpha, the standardized decrease at 2.5% was greater for area than for mean wavelet coherence at 48 and 108 s after correction. This comparison did not establish an advantage over Fourier coherence. For EEG-EMG at 108 s and 5% attenuation of beta, the standardized decrease was greater for Fourier than for mean wavelet coherence (difference 2.20, Holm-adjusted $P=0.000130$) and area (2.68, $P=0.00000399$). These contrasts depend on the calibration standard deviations. The durations are nested. These results describe the tested gains and do not estimate a minimum detectable reduction in a participant.
+
+# Block 1 | Reported values, block 1
+Pair	Band	Time (s)	Fourier	Mean wavelet	Area
+EEG–EMG	alpha	4.5	–	–	–
+EEG–EMG	alpha	9	–	–	–
+EEG–EMG	alpha	18	–	–	–
+EEG–EMG	alpha	48	–	–	–
+EEG–EMG	alpha	108	–	–	–
+EEG–EMG	beta	4.5	–	–	–
+EEG–EMG	beta	9	–	–	–
+EEG–EMG	beta	18	5	–	–
+EEG–EMG	beta	48	Both	–	–
+EEG–EMG	beta	108	Both	–	–
+EMG–EMG	alpha	4.5	–	–	–
+EMG–EMG	alpha	9	–	–	–
+EMG–EMG	alpha	18	–	5	5
+EMG–EMG	alpha	48	5	5	Both
+EMG–EMG	alpha	108	5	5	Both
+EMG–EMG	beta	4.5	–	–	–
+EMG–EMG	beta	9	–	–	–
+EMG–EMG	beta	18	5	–	–
+EMG–EMG	beta	48	5	–	5
+EMG–EMG	beta	108	Both	–	Both

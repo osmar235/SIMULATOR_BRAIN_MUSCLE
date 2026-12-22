@@ -1,0 +1,20 @@
+# TableS14 | Decisions with 40 trials
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS14 in ../INDEX.csv. See README.md for conventions and sources.
+# The control cutoff was estimated from 12 series and applied to 18 others. For each duration there were 36 paired opportunities to detect a change of ±10% and 18 unaltered controls. Counts include both signs of change. The cutoff is the magnitude of a difference in the corresponding statistic.
+# An unclear comparison fell at or below the cutoff. An alarm exceeded it without intervention. For 5 s and 40 trials the exact 95% binomial interval for 0/18 alarms was 0 to 18.5% per method, conditional on the fitted cutoff. Methods shared controls. The cutoff on area differences is distinct from the local time and scale threshold.
+# **Direction and detection.** Fourier coherence followed the 10% change for 5 s events in 59/60 comparisons overall. Restricting both outcomes to the same 18 evaluation series gave 36/36 correct signs and 13/36 correct decisions. The 23 inconclusive comparisons all had the correct sign. The two directions within a series are paired.
+
+# Block 1 | Reported values, block 1
+Event	Estimate	Cutoff	Correct	Wrong	Unclear	Alarms
+2 s	Fourier	0.02092	3	0	33	0
+2 s	Fixed Morlet	0.02093	3	0	33	0
+2 s	Morlet 6	0.01262	6	0	30	0
+2 s	Local mean	0.01229	4	0	32	1
+2 s	Area	0.01255	3	0	33	1
+5 s	Fourier	0.01367	13	0	23	0
+5 s	Fixed Morlet	0.01370	12	0	24	0
+5 s	Morlet 6	0.00818	15	0	21	0
+5 s	Local mean	0.00758	5	0	31	0
+5 s	Area	0.00796	5	0	31	0

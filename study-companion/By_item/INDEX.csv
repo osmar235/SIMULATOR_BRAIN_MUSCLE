@@ -1,0 +1,61 @@
+item,title,file,blocks,rows,sha256
+Fig1,From cortical and brainstem activity to two muscles,Fig01.txt,3,3532,a9e1b73ce87e825cc1ee0af370af6927141954826384061559a69cc096b2636e
+Fig2,Two recording pairs and the choice of signal,Fig02.txt,2,1300,f2a61537cb51dd1d236070df692eee63c954d35e699307cec6526d6c2f33c8b8
+Fig3,Detection using the known descending inputs,Fig03.txt,4,520,a9ef469e9a5c433ce73257b7730cbcf5c7e4967d8e5e6a66e3a3f46227c3e754
+Fig4,Electrode position and coherence with model cortical activity,Fig04.txt,3,56,71eb538ec72c95bbb2f93d1c5f6a8f1956c137c5b5751b8ac6c165e6c702399c
+Fig5,Relative polarity and the spatial distribution of alpha coherence,Fig05.txt,1,42,1f6f63068b6416fe3dd3693ede68ebddad6146cdc7854fd5136c8e26ff7e5821
+Fig6,Electrode position and EMG rectification in humans,Fig06.txt,1,4,ab341eafd9d0dd820e5ff0f72de60885e150d83c0ce3d72b07b46b17d7c4d8f7
+Fig7,Estimating the change in a common descending command,Fig07.txt,3,28,95936fb74554323ba4761a6b7799d72f50258ac5ab731ef00ecfd645265fbe67
+Fig8,Recovery of task-related changes with EEG and interference EMG,Fig08.txt,4,2450,cdab0cafd961b4b0b774e6fa36e257fd7034f43eef7f6ff953bbef0bb3a4de0b
+FigS1,Duration and the contribution of the cortical source to the EEG,FigS01.txt,1,72,f97324174a14d68780fb2be34638dab8eee9fbd2fb7c5cd5654a314571d2f1b7
+FigS2,Disagreement between independent recordings,FigS02.txt,1,72,bb46fa9929f9b77f85f6d3322cefbf281a05d39c25888e0a359f5f07ee5d6ad7
+FigS3,Potentials of the same motor units at two electrode positions,FigS03.txt,6,1800,23810114b40bc3ff2e2578018c415919d18217a1fffaeb3817ed3a6ac13c2be2
+FigS4,Frequency bands and repeatability across force plateaus,FigS04.txt,1,20,cc1d7577614823c89b4a6654530d6ac9f6ea096704a510a2e7da3659558e9466
+FigS5,Alignment of motor unit potentials and the spatial coherence contrast,FigS05.txt,1,198,cd644c5d625abbe69dbe31b02496d77aef4278749568b52eb964d7de639588e4
+FigS6,Coherence during thumb and index finger pinch,FigS06.txt,1,24,672519f6471123e7cf1a4a2d6e99c9d955f71154c13269d4c5a6676129d95d5b
+FigS7,Electrode position and the effect of rectification,FigS07.txt,1,32,6481737570c11e08b4e7ceaab9fb7c1beff6c177cb85290df4446af67ba33b9e
+FigS8,Repeating a ranking and changing the EEG background,FigS08.txt,1,16,f405c17f49189f9e39a566d96aed12145b23758ff6e58f02ae7a4a9ae31a7b7d
+FigS9,Repeatability and the gain from choosing a signal for a second recording,FigS09.txt,1,54,38145a5de70c51f0a7f3e1bb2c24f720b2490757d3eafac2d736167e37077f17
+FigS10,Effects of changing the surface potentials or the motor unit discharges,FigS10.txt,2,21,14299238eef30a072854ad32a5bcbb939002ab97638b1d51984c38a185188746
+FigS11,Response to a common oscillation at estimated electrode positions,FigS11.txt,2,40,9418d1ebca6c8c7e1b310c2667bf09d414def0b4acd5895aa2c703f9164473ed
+FigS12,Repeatability and selection at fixed electrode positions,FigS12.txt,3,66,538ea5ef2d451ddf508c0925e9caddcb6b3c18f36d614da92972ebb35845f211
+FigS13,Component comparisons with human recordings,FigS13.txt,1,5,8b7d27172e2d44b2e00a8f905d959a676336bc85ef1ee739be12cabf2cc48d2d
+FigS14,Coherence and covariation of beta amplitudes,FigS14.txt,2,132,9533a0e1dc4c2c63ac125f22236077060e190b100fe2913b543233a49be0b604
+FigS15,Relative polarity of motor unit potentials and coherence with a known input,FigS15.txt,4,900,fa4b8cddc296366ded806de03da338b036316060aeab9694aa15edf7f11f0dd6
+FigS16,Effects of position across 32 surface configurations,FigS16.txt,1,32,3349918caf8dbd215c9ef1828142a0fcfd4125530aa28c7d7a298ce70fb47125
+FigS17,Relative power and contact spacing,FigS17.txt,1,81,c78a3797017807539e7534dbf542117067ce22768d63ccc6d7a6e09d3ae2b157
+FigS18,Joint attenuation across two frequency bands,FigS18.txt,3,140,f570d6ea4eb7f3cadb49843c4f31fa4bdd09655f1063081c66e97f732855aca7
+FigS19,Noise and the cortical contribution to EEG,FigS19.txt,4,101,eaf3227e1780c5b49cd6f393baacb41c8c94d6028251a5e8ba227eb960024edc
+FigS20,Separate effects of the descending command and the EEG source,FigS20.txt,4,280,735768bde1232f32db539aa69cae7bfd66f4ab9f9307d115678c2fc5133bb356
+FigS21,Recovery of a change in the lower frequency band,FigS21.txt,3,28,a487a6e45e807751a89910415e68461d86c81b5b9d7c234bc747d2159b135ba7
+FigS22,Baseline coherence and recovery at different electrode positions,FigS22.txt,2,8,d7d22e4297528a54c16ec04c19694a80dbe897c3950aa81d2861b550df8ebc9e
+TableS1,Position and repeatability at 300 s,TableS01.txt,1,4,16dd374ef50e21c58c577cdac9c7ae293f84864a498ccdb3aec74bfba183990c
+TableS2,Longer recordings with the calibrated EEG,TableS02.txt,1,4,225cf3b5311790635f9d89bdf8d0fbeafa850d0d0de101966fdd7f09e35390fe
+TableS3,First tested duration reaching 90% conditional repeatability for rectification,TableS03.txt,1,9,b31bb509736bfd1fed9932804765d10e852cf445de6caf00f493864ff46c5a74
+TableS4,Disagreement with alternative reference signals,TableS04.txt,1,5,d579bdae0e7beb638e569fb0bf97d005e289ef190c42e4fddf94095852de43ad
+TableS5,Motor neuron transmission in a separate comparison with MyoGen,TableS05.txt,1,3,9e4e55e11db3b8a0285db3acd039c81951cba0f7e13c88300c4192f40d6ab929
+TableS6,Spatial contrasts with identical motor unit discharges,TableS06.txt,1,3,26193b7f6593ed83550205c60da84730d7ec37e59f1448c1fa8538ba7ef5e86f
+TableS7,Changing the discharge generator with a common recording model,TableS07.txt,1,3,aad9d05bdb78c82e14a68e7c2c70013c1a1607d4c11a7af2dac0463bfc7cceb5
+TableS8,Coherence gained by selecting the signal in another recording,TableS08.txt,1,12,53286ea27eeb4ff7b1399999a00000dc8d5b31496f7ac3f6564624c1c01872a9
+TableS9,Imposed oscillations and estimated centers,TableS09.txt,1,12,474cb9181365fde4cbf1dd33400e5b38a169e68460f9fa4c703d0407d4051969
+TableS10,Beta coherence at human electrode locations,TableS10.txt,1,6,c161dcbb9c4b33c204b9ad7d718a8f55153f7d86c0e7a9cbca177dc513ac1f3f
+TableS11,Alignment and coherence at the same and different plateaus,TableS11.txt,1,6,b746b590d5eb89b2a980d67da30906158610efa752c56dd9a46005702ce8e895
+TableS12,Errors in the direction of beta amplitude changes,TableS12.txt,2,20,8398bb51ba556fc3392a579c988a053b5195618266642c1a7c01324290e812bd
+TableS13,Effect of increasing the number of trials,TableS13.txt,1,10,51fc8d849fb07fb09b39f1cfa1216a7859d8ed4bf0a8621ccf312f4abd5d5d31
+TableS14,Decisions with 40 trials,TableS14.txt,1,10,8dd8cf445da375726a06b3c0a954c14fd35f1e6288043a2ee63430d9e2d31a27
+TableS15,Attenuations detected with interference EMG,TableS15.txt,1,20,4930a0dbe89b98aa75058fc574aad516cec9d95684780203134e317e176e60a1
+TableS16,Beta coherence and amplitude correlations,TableS16.txt,1,14,d091602f08afa6697a11e9ebd7975e9d2110daa28ab7e283506cc05427ef0264
+TableS17,Relative polarity and coherence with an external alpha input,TableS17.txt,1,10,c0e25f02ed835b5a34f1e3d67da10c6c89d06fca3ba362343be9befbccd04bca
+TableS18,Recovery of beta amplitude with new noise,TableS18.txt,4,42,7487b64b2a954d32ac57199f989345ef2d04094f59c4c7ff5e9eedcc0f696f5b
+TableS19,Does the larger baseline coherence identify the more informative signal?,TableS19.txt,3,12,7a28c600db617f33e292e1cbf80aeec825aa4755f7437502062213fb15434169
+Fig9,Identifying which descending input changed using two surface EMGs,Fig09.txt,3,142,08ddff40ad90671e5d9316e8c8a3413ed99fbd8860708a2be057c2e3a81eb62b
+FigS23,Exploratory classification of descending inputs,FigS23.txt,2,26,430674ade5999ccc35b479c238baf13d8aa69fb4b3bb9a3d9683ef1324ec625c
+FigS24,Smaller reductions and a common decision rule,FigS24.txt,4,278,e79a53d1b77e1ea4c86b03a0d64f5e93c806ae6727bf11579045c8dbb2332bbd
+TableS20,Selective reductions in descending beta amplitude,TableS20.txt,4,75,94715b79c64c4f32ec312e7b34784b031ec09bd321d467bd20ca4b6ecbcd1160
+Fig10,Relative beta power and identification of the affected projection,Fig10.txt,4,55,b77e0779b672e81cdd0b3268e255899b5768c8545f01c921b8bd66e1caea6642
+FigS25,Paired responses and the effect of rectification,FigS25.txt,4,43,0a0d586fdf4030e0bc3a4b3d6366223c88cad811c8d50f699053bad41cd29ae0
+TableS21,Detection and identification across mixtures,TableS21.txt,4,3055,fc4ca84589e471432e815d2cd7a26f6c5beae9a17cb827f79c4704af58ba5e81
+FigS26,Contribution of alpha coherence to identification of the affected projection,FigS26.txt,2,16,d8e93b1d3228ff2db0227b72b759799be35f23b358b3ee3a0ec839908ada0a39
+FigS27,Detection of a change in each projection and identification of its origin,FigS27.txt,1,24,fdf3696cfa99117bb3cde2fb72726d8363286887bbe4d41774189eee305c9e8e
+FigS28,Identification with intermuscular and corticomuscular coherence,FigS28.txt,1,80,1c5b224aa4f4dda9e34610d6ea1dcb6bac9e6c212758373067f716c6d2f342ec
+TableS22,Detection and identification across frequency bands,TableS22.txt,2,45,8d9262d254dfd0180224eabe460d16bf93cad324514a2e1de2e1a0f92d63e999

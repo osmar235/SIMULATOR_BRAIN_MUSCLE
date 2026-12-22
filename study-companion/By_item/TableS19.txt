@@ -1,0 +1,27 @@
+# TableS19 | Does the larger baseline coherence identify the more informative signal?
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | table
+# Original inputs are listed under TableS19 in ../INDEX.csv. See README.md for conventions and sources.
+# Baseline R is the percentage of recordings in which rectification yielded greater coherence at the mean endplate position with 16 mm contact spacing. Among these cases, Sign I and Sign R are the percentages of correct directions using interference and rectified EMG in a separate test. Noise differed between selection and testing and remained fixed across the five levels within a test. Each subset contained eligible observations from 21 of the 30 command and anatomy pairs. Differences in percentage points were calculated before rounding. The pointwise 95% intervals use 20,000 paired bootstrap samples. Neither interval excludes zero. Predictive $R^2$ for rectified EMG was approximately 0.004 for each pair in these subsets.
+# **Changing noise between the reference and the perturbed recording.** Across all 30 pairs without baseline selection, the predictive $R^2$ for two interference EMGs was 0.056 at the center and 0.717 at the outer sites. The corresponding estimates for rectified EMG were 0.002 and 0.006. For EEG-EMG, all four estimates were at most 0.021. The 16 mm spacing and known anatomical center in this analysis limit comparison with recordings made at estimated centers.
+
+# Block 1 | Reported values, block 1
+Pair	Baseline R (%)	Sign I (%)	Sign R (%)	I minus R (95% interval)
+EEG-EMG	33.8	56.0	52.6	3.4 (−1.3 to 7.6)
+EMG-EMG	31.7	50.4	53.1	−2.6 (−8.5 to 4.7)
+
+# Block 2 | Selected subset
+pair	larger	n_seeds	share	metric	I	I_lo	I_hi	R	R_lo	R_hi	diff	lo	hi
+EEG	rectified	21	0.3375	direction	56.035665294924556	52.860908085789205	59.418430600071225	52.64060356652949	49.058380414312616	56.71646611901732	3.3950617283950617	-1.3286231884057966	7.638888888888887
+EEG	rectified	21	0.3375	MSE	48.031440343082934	46.47841376437178	49.49856857222314	49.799267830324915	49.153498928275845	50.364835388214054	-1.767827487241987	-3.3870657119060343	-0.24847622846400788
+EEG	rectified	21	0.3375	R2	0.03937119313834126	0.010028628555537296	0.07043172471256422	0.004014643393501564	-0.007296707764281043	0.016930021434482988	0.035356549744839684	0.004969524569280094	0.06774131423812053
+EMG	rectified	21	0.31666666666666665	direction	50.43859649122807	43.51851851851851	58.75054824561399	53.07017543859649	48.03921568627451	58.333333333333336	-2.6315789473684212	-8.522727272727273	4.687499999999999
+EMG	rectified	21	0.31666666666666665	MSE	50.854498980917874	48.56771053351343	52.87083036367232	49.77828106192381	49.261298839052316	50.282723374476035	1.0762179189940626	-1.1353453032113554	3.1138643884342057
+EMG	rectified	21	0.31666666666666665	R2	-0.017089979618357468	-0.057416607273446475	0.02864578932973119	0.004434378761523784	-0.005654467489520786	0.014774023218953882	-0.021524358379881255	-0.062277287768684124	0.022706906064227112
+
+# Block 3 | Unselected comparison with new noise
+pair	site	noise	metric	I	I_lo	I_hi	R	R_lo	R_hi	I_minus_R	diff_lo	diff_hi
+EEG	center	new	R2	0.02100555560358081	0.01355783031043262	0.02943900004184175	0.00544687967409588	-0.00027234610799107254	0.011122616700052861	0.01555867592948493	0.00749148790457311	0.024241710696098775
+EEG	outer	new	R2	0.003417952324770002	0.0024164535605789954	0.00441716121831596	0.007216463296306571	0.0032708026397304853	0.011172354577099008	-0.0037985109715365692	-0.007962226221526614	0.00042475835439470164
+EMG	center	new	R2	0.055549508791018797	0.0096040396292228	0.1083312871221188	0.0019464313211222403	-0.0017782700564139007	0.005784281829152311	0.05360307746989655	0.008692615493913593	0.10498767931989592
+EMG	outer	new	R2	0.7170784391729037	0.6775333947067946	0.7532807382802599	0.005770567878494437	-0.000509132743707228	0.0117265646649665	0.7113078712944092	0.6724779532066532	0.7467283167466984

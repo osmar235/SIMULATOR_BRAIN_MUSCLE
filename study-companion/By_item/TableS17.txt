@@ -1,0 +1,22 @@
+# TableS17 | Relative polarity and coherence with an external alpha input
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS17 in ../INDEX.csv. See README.md for conventions and sources.
+# The bipolar contacts were 16 mm apart. Outer denotes the mean of the estimates at −8 and +8 mm. Equal and fixed refer to equal fiber branches and fixed fiber ends in MyoGen. The input contributed to the motor neurons unless specified otherwise.
+# Each entry summarizes 48 synthetic anatomies after averaging 24 realizations within each anatomy. Percentiles refer to the paired difference in polarity contributions. Entries were rounded independently. Only the first four rows are levels of magnitude-squared coherence. The remaining rows are Shapley contributions or contrasts in the same units.
+# In the original single 20 mm montage of Supplementary Fig. 15, the mean spectral contribution of polarity was −0.192 with the input present. Removing the polarity factor from the full spectral estimate increased coherence by 0.163. The original montage and the spatial series differ in their unit potentials and electrode geometry.
+# **Power ratio.** In the order shown in the table, the mean contributions of the common response at the center were −18.56, −16.07 and −17.45 dB. The corresponding polarity contributions were −14.96, −14.85 and −14.99 dB. The common response had the largest absolute contribution to the power ratio in 48, 42 and 46 of the 48 anatomies, respectively (Supplementary Fig. 17). A change in this ratio may reflect a change in either band.
+# **Contact spacing.** At 8 mm between contacts the mean central contributions of polarity to coherence were −0.7435, −0.7565 and −0.7641. The spatial contrast in the polarity contribution remained positive in all 48 anatomies in each configuration. The nearest two positions at 20 mm spacing were on opposite sides of the center.
+
+# Block 1 | Reported values, block 1
+Quantity	BrainEMG	Equal	Fixed
+Pooled discharge coherence	0.975	0.975	0.975
+Central EMG coherence	0.200	0.197	0.185
+Central, signs aligned	0.962	0.960	0.961
+Outer EMG coherence	0.952	0.953	0.959
+Central polarity contribution	−0.779	−0.777	−0.789
+Outer polarity contribution	−0.016	−0.015	−0.010
+Central, input withheld, polarity	−0.003	−0.003	−0.003
+Polarity, outer minus center	0.763	0.762	0.780
+10th percentile of difference	0.553	0.603	0.639
+90th percentile of difference	0.900	0.889	0.905

@@ -1,0 +1,13 @@
+# FigS13 | Component comparisons with human recordings
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | b,c (a is schematic)
+# Original inputs are listed under FigS13 in ../INDEX.csv. See README.md for conventions and sources.
+# I denotes interference EMG and R denotes full-wave rectified EMG. Coherence is dimensionless.
+
+# Block 1 | Group summaries and model comparisons
+block	condition	n	mean_squared_log_spectral_error	n_lower_with_background	study	count_unit	n_labels	relative_joint_reduction	CI95_low	CI95_high
+b	Projected source	6.0	18.118							
+b	With background	6.0	0.5082	6.0						
+c					Cabral	participant	6.0	0.2624105693598483	-0.1004748859918895	0.4880937975173953
+c					Pourreza	exported_ID_unresolved_identity	16.0	0.4261512083888917	0.3962774974726796	0.4546583741706547
+c					Darendeli	participant	10.0	0.3316548393049151	0.2569415616749374	0.398092304369859

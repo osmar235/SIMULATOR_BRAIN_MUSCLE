@@ -1,0 +1,14 @@
+# TableS6 | Spatial contrasts with identical motor unit discharges
+# BrainEMG | Osmar Pinto Neto | Source Data
+# Panels or blocks | block 1
+# Original inputs are listed under TableS6 in ../INDEX.csv. See README.md for conventions and sources.
+# **Contrast.** Entries are means of $G$ across 48 anatomies with simulated excitatory cortical activity as reference. All 48 spatial contrasts were positive in each model. Relative to the isotropic conductor, the paired change in the contrast was 0.00338 (95% interval, −0.00045 to 0.00729) for equal propagation distances and 0.00526 (0.00015 to 0.01057) for fixed ends. The difference between the latter configurations, fixed minus equal, was 0.00187 (−0.00053 to 0.00435). No equivalence margin was specified.
+# **Surface potentials.** The MyoGen routine used a Rosenfalck source and a cylinder of radius 20 mm with no bone, 1.2 mm of skin and 0.25 mm of fat. Fibers at a depth of 1.5 mm thus remained within muscle. The transverse coordinate was mapped to arc length. Conductivities in S/m were 0.09 and 0.4 across and along muscle fibers, 0.0407 for fat and 1 for skin. Eleven 3 mm contacts spaced 4 mm apart gave seven bipolar pairs with 16 mm separation. I summed the 12 fiber contributions per unit at 10 kHz and used polyphase resampling to 5 kHz before applying the discharge times. The sequential bandpass filters were fourth-order Butterworth filters applied in both directions.
+# **Numerical checks.** I used 400 longitudinal points over 159.6 mm, 48 angular harmonics and a reference velocity of 4 m/s. Among the first and shallowest fibers of each anatomy, the relative difference in bipolar waveforms reached 13.75% with 64 harmonics. I repeated the full calculation at 600 points and 64 harmonics in the first and last anatomies and the two remaining anatomies with the largest individual fiber differences on the finer grid. The spatial contrast changed by less than 0.00020 in all eight comparisons. The classification of each mean reversal was unchanged.
+# **Polarity control.** At the two 12 mm offsets, selectively reversing 36 unit potentials changed the ranking from favorable to interference EMG to favorable to rectification in 47, 46 and 45 anatomies, respectively. With fixed ends, alignment decreased by 93.5 percentage points and cancellation increased by 0.11 percentage points. The unit-specific virtual pairs in Fig. 4 used a different electrode arrangement. Supplementary Fig. 15 shows a separate test of waveform polarity with a fixed bank of potentials and an external reference.
+
+# Block 1 | Reported values, block 1
+Surface model	Center	12 mm	Change (95% interval)	Reversals
+Isotropic	−0.0369	0.1388	0.1757 (0.1630 to 0.1878)	45/48
+MyoGen, equal lengths	−0.0368	0.1423	0.1791 (0.1670 to 0.1906)	44/48
+MyoGen, fixed ends	−0.0356	0.1454	0.1810 (0.1692 to 0.1924)	45/48
